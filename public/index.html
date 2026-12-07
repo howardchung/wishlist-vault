@@ -7,7 +7,7 @@
   <title>Wishlist Vault — Persistent Item Wishlist</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
 </head>
 <body>
   <div class="app-shell">
@@ -348,24 +348,26 @@
     </div>
   </div>
 
-  <!-- Floating Unsaved Changes Bar -->
-  <div id="saveBar" class="save-bar hidden" role="region" aria-label="Unsaved changes">
-    <div class="save-bar-info">
-      <span class="save-bar-dot" aria-hidden="true"></span>
-      <span id="saveBarText">Unsaved changes</span>
-    </div>
-    <div class="save-bar-actions">
-      <button id="discardBtn" class="btn btn-savebar-ghost" title="Discard unsaved local edits and reload from GitHub">
-        Discard
-      </button>
-      <button id="saveChangesBtn" class="btn btn-savebar-primary" title="Commit all pending edits to GitHub in one commit">
-        Save Changes
-      </button>
+  <!-- Floating Unsaved Changes Overlay -->
+  <div id="saveBar" class="save-bar-overlay hidden" role="region" aria-label="Unsaved changes">
+    <div class="save-bar">
+      <div class="save-bar-info">
+        <span class="save-bar-dot" aria-hidden="true"></span>
+        <span id="saveBarText">Unsaved changes</span>
+      </div>
+      <div class="save-bar-actions">
+        <button id="discardBtn" class="btn btn-savebar-ghost" title="Discard unsaved local edits and reload from GitHub">
+          Discard
+        </button>
+        <button id="saveChangesBtn" class="btn btn-savebar-primary" title="Commit all pending edits to GitHub in one commit">
+          Save Changes
+        </button>
+      </div>
     </div>
   </div>
 
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=9"></script>
 </body>
 </html>
