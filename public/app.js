@@ -22,6 +22,8 @@ const state = {
 
 const els = {
   storageBadge: document.getElementById('storageBadge'),
+  saveBar: document.getElementById('saveBar'),
+  saveBarText: document.getElementById('saveBarText'),
   saveChangesBtn: document.getElementById('saveChangesBtn'),
   discardBtn: document.getElementById('discardBtn'),
   syncBtn: document.getElementById('syncBtn'),
@@ -364,23 +366,17 @@ async function hydratePrivateImages() {
 }
 
 function updateSaveButtonUI() {
-  if (!state.client?.canWrite) {
-    els.saveChangesBtn.classList.add('hidden');
-    els.discardBtn.classList.add('hidden');
+  if (!state.client?.canWrite || state.dirtyCount === 0) {
+    els.saveBar.classList.add('hidden');
+    els.saveChangesBtn.disabled = true;
+    els.saveChangesBtn.textContent = 'Save Changes';
     return;
   }
-  els.saveChangesBtn.classList.remove('hidden');
-  if (state.dirtyCount > 0) {
-    els.saveChangesBtn.disabled = false;
-    els.saveChangesBtn.classList.add('btn-save-dirty');
-    els.saveChangesBtn.textContent = `Save Changes (${state.dirtyCount})`;
-    els.discardBtn.classList.remove('hidden');
-  } else {
-    els.saveChangesBtn.disabled = true;
-    els.saveChangesBtn.classList.remove('btn-save-dirty');
-    els.saveChangesBtn.textContent = 'Save Changes';
-    els.discardBtn.classList.add('hidden');
-  }
+  els.saveBar.classList.remove('hidden');
+  els.saveBarText.textContent =
+    state.dirtyCount === 1 ? '1 unsaved change' : `${state.dirtyCount} unsaved changes`;
+  els.saveChangesBtn.disabled = false;
+  els.saveChangesBtn.textContent = 'Save Changes';
 }
 
 function markDirty(note) {
