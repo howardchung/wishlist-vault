@@ -157,10 +157,16 @@
                 </label>
               </div>
 
-              <label class="checkbox-field">
-                <input id="fAutoEnrich" type="checkbox" checked />
-                <span>Let GitHub Actions fill in any missing metadata &amp; archive the product image</span>
-              </label>
+              <div class="checkbox-row">
+                <label class="checkbox-field">
+                  <input id="fAutoEnrich" type="checkbox" checked />
+                  <span>Let GitHub Actions fill in missing metadata &amp; archive photo</span>
+                </label>
+                <label class="checkbox-field">
+                  <input id="fRewardEligible" type="checkbox" />
+                  <span>Eligible for reward</span>
+                </label>
+              </div>
 
               <div class="preview-actions">
                 <button type="button" id="cancelDetailsBtn" class="btn btn-ghost">Cancel</button>
@@ -203,6 +209,7 @@
             <option value="all">All Items</option>
             <option value="wanted">Wanted Only</option>
             <option value="purchased">Purchased Only</option>
+            <option value="reward">Reward Eligible Only</option>
             <option value="removed">Removed Listings Only</option>
           </select>
           <select id="sortSelect" aria-label="Sort items">
@@ -319,6 +326,10 @@
         <label class="field">
           <span>Personal Notes</span>
           <input id="editNotes" type="text" />
+        </label>
+        <label class="checkbox-field">
+          <input id="editRewardEligible" type="checkbox" />
+          <span>Eligible for reward</span>
         </label>
 
         <details class="snapshot-details">

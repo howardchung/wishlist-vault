@@ -50,6 +50,7 @@ const els = {
   fCategory: document.getElementById('fCategory'),
   fNotes: document.getElementById('fNotes'),
   fAutoEnrich: document.getElementById('fAutoEnrich'),
+  fRewardEligible: document.getElementById('fRewardEligible'),
   cancelDetailsBtn: document.getElementById('cancelDetailsBtn'),
   saveDetailsBtn: document.getElementById('saveDetailsBtn'),
 
@@ -89,6 +90,7 @@ const els = {
   editCategory: document.getElementById('editCategory'),
   editDescription: document.getElementById('editDescription'),
   editNotes: document.getElementById('editNotes'),
+  editRewardEligible: document.getElementById('editRewardEligible'),
   editSnapshotInfo: document.getElementById('editSnapshotInfo'),
   reCategorizeBtn: document.getElementById('reCategorizeBtn'),
   reEnrichBtn: document.getElementById('reEnrichBtn'),
@@ -184,6 +186,8 @@ function getFilteredItems() {
   }
   if (state.statusFilter === 'wanted' || state.statusFilter === 'purchased') {
     list = list.filter((i) => i.status === state.statusFilter);
+  } else if (state.statusFilter === 'reward') {
+    list = list.filter((i) => Boolean(i.rewardEligible));
   } else if (state.statusFilter === 'removed') {
     list = list.filter((i) => i.linkStatus === 'removed');
   }
@@ -281,7 +285,10 @@ function renderAll() {
             ${mediaHtml}
             <div class="item-badges">
               <span class="badge badge-category">${escapeHtml(item.category)}</span>
-              ${item.status === 'purchased' ? '<span class="badge badge-purchased">Purchased</span>' : ''}
+              <div class="item-badges-right">
+                ${item.rewardEligible ? '<span class="badge badge-reward">★ Reward</span>' : ''}
+                ${item.status === 'purchased' ? '<span class="badge badge-purchased">Purchased</span>' : ''}
+              </div>
             </div>
           </div>
 
@@ -307,6 +314,9 @@ function renderAll() {
             ${
               state.client?.canWrite
                 ? `<div class="item-actions-group">
+                    <button class="icon-action ${item.rewardEligible ? 'is-active-reward' : ''}" data-action="toggle-reward" data-id="${escapeHtml(item.id)}" title="Toggle reward eligibility" aria-pressed="${item.rewardEligible ? 'true' : 'false'}">
+                      ${item.rewardEligible ? '★ Reward' : '☆ Reward'}
+                    </button>
                     <button class="icon-action" data-action="toggle-status" data-id="${escapeHtml(item.id)}">
                       ${item.status === 'purchased' ? 'Unmark' : 'Bought'}
                     </button>
@@ -491,7 +501,7 @@ function clearStagedImage() {
   els.imageFileInput.value = '';
 }
 
-async function createWishlistItem({ url: rawUrl, title, description, price, currency, category, notes, autoEnrich }) {
+async function createWishlistItem({ url: rawUrl, title, description, price, currency, category, notes, autoEnrich, rewardEligible }) {
   const url = normalizeUrl(rawUrl);
   const domain = new URL(url).hostname.replace(/^www\./, '');
   const id = crypto.randomUUID();
@@ -529,6 +539,7 @@ async function createWishlistItem({ url: rawUrl, title, description, price, curr
     originalImageUrl: null,
     sourceDomain: domain,
     status: 'wanted',
+    rewardEligible: Boolean(rewardEligible),
     linkStatus: 'unknown',
     lastCheckedAt: now,
     needsEnrichment: Boolean(autoEnrich),
@@ -675,6 +686,7 @@ els.detailsForm.addEventListener('submit', async (e) => {
       category: els.fCategory.value,
       notes: els.fNotes.value,
       autoEnrich: els.fAutoEnrich.checked,
+      rewardEligible: els.fRewardEligible.checked,
     });
     els.urlInput.value = '';
     els.detailsForm.reset();
@@ -767,6 +779,24 @@ els.itemsGrid.addEventListener('click', async (e) => {
     } catch (err) {
       showToast(err.message);
     }
+  } else if (action === 'toggle-reward') {
+    const nextReward = !item.rewardEligible;
+    try {
+      const { items } = await state.client.mutateItems(
+        (current) => ({
+          nextItems: current.map((i) =>
+            i.id === id ? { ...i, rewardEligible: nextReward, updatedAt: new Date().toISOString() } : i
+          ),
+          result: true,
+        }),
+        `${nextReward ? 'Mark' : 'Unmark'} reward eligible: ${item.title.slice(0, 50)}`
+      );
+      state.allItems = items;
+      renderAll();
+      showToast(nextReward ? 'Marked as eligible for reward' : 'Removed reward eligibility');
+    } catch (err) {
+      showToast(err.message);
+    }
   } else if (action === 'toggle-status') {
     const nextStatus = item.status === 'purchased' ? 'wanted' : 'purchased';
     try {
@@ -799,6 +829,7 @@ function openEditModal(item) {
   els.editCategory.value = item.category || 'Other';
   els.editDescription.value = item.description || '';
   els.editNotes.value = item.notes || '';
+  els.editRewardEligible.checked = Boolean(item.rewardEligible);
 
   els.editSnapshotInfo.innerHTML = `
     <div><strong>Original URL:</strong> <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.url)}</a></div>
@@ -876,6 +907,7 @@ els.editForm.addEventListener('submit', async (e) => {
                 category: els.editCategory.value,
                 manualCategory: els.editCategory.value !== i.autoCategory,
                 status: els.editStatus.value,
+                rewardEligible: els.editRewardEligible.checked,
                 notes: els.editNotes.value.trim(),
                 updatedAt: new Date().toISOString(),
               }

@@ -177,6 +177,12 @@ body {
   opacity: 0.85;
 }
 
+.checkbox-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
 .checkbox-field {
   display: flex;
   align-items: center;
@@ -635,6 +641,18 @@ textarea:focus {
   color: #fff;
 }
 
+.badge-reward {
+  background: rgba(217, 119, 6, 0.92);
+  color: #fff;
+}
+
+.item-badges-right {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
 .item-body {
   padding: 16px;
   display: flex;
@@ -761,6 +779,16 @@ textarea:focus {
 .icon-action:hover {
   background: var(--surface-subtle);
   color: var(--ink);
+}
+
+.icon-action.is-active-reward {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.icon-action.is-active-reward:hover {
+  background: #fde68a;
+  color: #92400e;
 }
 
 .icon-action.danger:hover {
