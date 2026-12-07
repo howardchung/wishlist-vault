@@ -1,0 +1,17 @@
+{
+  "name": "Wishlist Vault",
+  "short_name": "Wishlist",
+  "description": "Save wishlist links with archived descriptions, prices, and images backed by your private GitHub repo.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f3",
+  "theme_color": "#18181b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

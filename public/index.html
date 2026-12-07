@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#18181b" />
+  <title>Wishlist Vault — Persistent Item Wishlist</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>Wishlist Vault</h1>
+          <p class="subtitle">Serverless PWA backed by GitHub &amp; GitHub Actions</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="storageBadge" class="storage-badge hidden" title="Connected private GitHub repository"></span>
+        <button id="syncBtn" class="btn btn-secondary hidden" title="Pull latest wishlist state from GitHub">
+          Sync
+        </button>
+        <button id="checkAllBtn" class="btn btn-secondary hidden" title="Trigger GitHub Action to check whether original links are still live">
+          Check Links
+        </button>
+        <button id="exportBtn" class="btn btn-secondary hidden">
+          Export JSON
+        </button>
+        <button id="settingsBtn" class="btn btn-secondary">
+          GitHub Setup
+        </button>
+      </div>
+    </header>
+
+    <!-- First-run / Disconnected Setup Card -->
+    <section id="setupBanner" class="card setup-card hidden" aria-label="Connect GitHub repository">
+      <h2>Connect Your GitHub Repo</h2>
+      <p class="setup-intro">
+        Wishlist Vault runs 100% in your browser with no backend server. Connect any public (or private) GitHub repo—leave the token blank for read-only viewing, or add a fine-grained token to add, edit, and archive items via GitHub Actions.
+      </p>
+      <form id="inlineSetupForm" class="setup-form">
+        <div class="field-row">
+          <label class="field flex-1">
+            <span>GitHub Owner (username or org) *</span>
+            <input id="sOwner" type="text" required placeholder="e.g. octocat" autocomplete="username" />
+          </label>
+          <label class="field flex-1">
+            <span>Repository Name *</span>
+            <input id="sRepo" type="text" required placeholder="e.g. my-wishlist-vault" />
+          </label>
+          <label class="field" style="width: 120px;">
+            <span>Branch</span>
+            <input id="sBranch" type="text" value="main" placeholder="main" />
+          </label>
+        </div>
+        <label class="field">
+          <span>Fine-Grained Personal Access Token (optional for public read-only)</span>
+          <input id="sToken" type="password" placeholder="github_pat_... (needed to add/edit items)" autocomplete="off" />
+          <small class="field-hint">
+            Stored only in this browser's localStorage. Grant <strong>Contents: Read &amp; write</strong> (and optionally <strong>Actions: Read &amp; write</strong> for the Check Links button) scoped only to this repo.
+          </small>
+        </label>
+        <div class="preview-actions">
+          <button type="submit" id="connectBtn" class="btn btn-primary">Connect &amp; Verify</button>
+        </div>
+      </form>
+    </section>
+
+    <main id="appMain" class="hidden">
+      <!-- Add Link Bar -->
+      <section id="addSection" class="add-section card" aria-label="Add wishlist item">
+        <form id="quickAddForm" class="url-bar">
+          <div class="url-input-wrap">
+            <span class="url-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+              </svg>
+            </span>
+            <input
+              id="urlInput"
+              type="text"
+              placeholder="Paste any product link — GitHub Actions will fetch title, price, description &amp; photo..."
+              autocomplete="off"
+              required
+            />
+          </div>
+          <button id="quickSaveBtn" type="submit" class="btn btn-primary">
+            Save Link
+          </button>
+          <button id="detailsToggleBtn" type="button" class="btn btn-ghost">
+            + Details / Image
+          </button>
+        </form>
+
+        <!-- Optional Manual Details / Clipboard Image Drawer -->
+        <form id="detailsForm" class="preview-panel hidden">
+          <div class="preview-grid">
+            <div class="preview-media">
+              <div id="imageDropZone" class="drop-zone" tabindex="0" title="Click to choose or paste an image (Ctrl+V)">
+                <img id="stagedImg" class="hidden" alt="Staged product image" />
+                <div id="stagedImgPlaceholder" class="drop-zone-text">
+                  <span>Paste (Ctrl+V) or click to upload image</span>
+                  <small>Optional — GitHub Actions also fetches photos automatically</small>
+                </div>
+                <input id="imageFileInput" type="file" accept="image/*" class="hidden" />
+              </div>
+              <button type="button" id="clearStagedImgBtn" class="btn btn-ghost btn-sm hidden">Remove Image</button>
+            </div>
+
+            <div class="preview-fields">
+              <div class="field-row">
+                <label class="field flex-2">
+                  <span>Item Name (optional — auto-fetched if blank)</span>
+                  <input id="fTitle" type="text" placeholder="Leave blank for GitHub Actions to fetch" />
+                </label>
+                <label class="field flex-1">
+                  <span>Price</span>
+                  <div class="price-input-group">
+                    <select id="fCurrency" aria-label="Currency">
+                      <option value="USD">USD</option>
+                      <option value="EUR">EUR</option>
+                      <option value="GBP">GBP</option>
+                      <option value="CAD">CAD</option>
+                      <option value="AUD">AUD</option>
+                      <option value="JPY">JPY</option>
+                    </select>
+                    <input id="fPrice" type="number" step="0.01" min="0" placeholder="0.00" />
+                  </div>
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Description</span>
+                <textarea id="fDescription" rows="2" placeholder="Leave blank for GitHub Actions to fetch..."></textarea>
+              </label>
+
+              <div class="field-row">
+                <label class="field flex-1">
+                  <span class="label-inline">
+                    Category
+                    <span class="auto-badge">Auto</span>
+                  </span>
+                  <select id="fCategory"></select>
+                </label>
+                <label class="field flex-1">
+                  <span>Personal Notes (optional)</span>
+                  <input id="fNotes" type="text" placeholder="Color, size, gift idea..." />
+                </label>
+              </div>
+
+              <label class="checkbox-field">
+                <input id="fAutoEnrich" type="checkbox" checked />
+                <span>Let GitHub Actions fill in any missing metadata &amp; archive the product image</span>
+              </label>
+
+              <div class="preview-actions">
+                <button type="button" id="cancelDetailsBtn" class="btn btn-ghost">Cancel</button>
+                <button type="submit" id="saveDetailsBtn" class="btn btn-primary">Save to Vault</button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Stats Strip -->
+      <section class="stats-strip" aria-label="Wishlist summary">
+        <div class="stat-card">
+          <span class="stat-label">Saved Items</span>
+          <strong id="statTotal" class="stat-value">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Wanted Total</span>
+          <strong id="statValue" class="stat-value">$0.00</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Purchased</span>
+          <strong id="statPurchased" class="stat-value">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Removed Listings Preserved</span>
+          <strong id="statRemoved" class="stat-value">0</strong>
+        </div>
+      </section>
+
+      <!-- Filters & Search -->
+      <section class="controls-section">
+        <div id="categoryPills" class="category-pills" role="tablist" aria-label="Filter by category"></div>
+
+        <div class="toolbar">
+          <div class="search-wrap">
+            <input id="searchInput" type="search" placeholder="Search title, description, notes, or store..." />
+          </div>
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="all">All Items</option>
+            <option value="wanted">Wanted Only</option>
+            <option value="purchased">Purchased Only</option>
+            <option value="removed">Removed Listings Only</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort items">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="title">Title: A–Z</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Items Grid -->
+      <section id="itemsGrid" class="items-grid" aria-live="polite"></section>
+
+      <!-- Empty State -->
+      <section id="emptyState" class="empty-state hidden">
+        <div class="empty-icon" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <h2 id="emptyTitle">Your vault is empty</h2>
+        <p id="emptyMessage">Paste any product link above — GitHub Actions will automatically archive its description, price, and photo into your private repo and categorize it by type.</p>
+      </section>
+    </main>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="settingsModalTitle">GitHub Repository Settings</h2>
+        <button id="closeSettingsBtn" class="icon-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="modalSetupForm" class="modal-body">
+        <label class="field">
+          <span>GitHub Owner</span>
+          <input id="mOwner" type="text" required />
+        </label>
+        <div class="field-row">
+          <label class="field flex-2">
+            <span>Repository Name</span>
+            <input id="mRepo" type="text" required />
+          </label>
+          <label class="field flex-1">
+            <span>Branch</span>
+            <input id="mBranch" type="text" value="main" />
+          </label>
+        </div>
+        <label class="field">
+          <span>Fine-Grained Personal Access Token (optional for read-only)</span>
+          <input id="mToken" type="password" placeholder="Leave blank for read-only mode" autocomplete="off" />
+          <small class="field-hint">Saved locally in your browser only.</small>
+        </label>
+        <div class="modal-footer modal-footer-between">
+          <button type="button" id="disconnectBtn" class="btn btn-ghost danger-text">Disconnect</button>
+          <div class="item-actions-group">
+            <button type="button" id="cancelSettingsBtn" class="btn btn-ghost">Cancel</button>
+            <button type="submit" id="saveSettingsBtn" class="btn btn-primary">Save &amp; Verify</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Edit / Snapshot Modal -->
+  <div id="editModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="editModalTitle">Edit Saved Item</h2>
+        <button id="closeModalBtn" class="icon-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="editForm" class="modal-body">
+        <input type="hidden" id="editId" />
+        <label class="field">
+          <span>Item Name</span>
+          <input id="editTitle" type="text" required />
+        </label>
+        <div class="field-row">
+          <label class="field flex-1">
+            <span>Price</span>
+            <div class="price-input-group">
+              <select id="editCurrency">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+                <option value="CAD">CAD</option>
+                <option value="AUD">AUD</option>
+                <option value="JPY">JPY</option>
+              </select>
+              <input id="editPrice" type="number" step="0.01" min="0" placeholder="0.00" />
+            </div>
+          </label>
+          <label class="field flex-1">
+            <span>Status</span>
+            <select id="editStatus">
+              <option value="wanted">Wanted</option>
+              <option value="purchased">Purchased</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span class="label-inline">
+            Category
+            <button type="button" id="reCategorizeBtn" class="link-btn">Re-run Auto-Categorize</button>
+          </span>
+          <select id="editCategory"></select>
+        </label>
+        <label class="field">
+          <span>Description</span>
+          <textarea id="editDescription" rows="3"></textarea>
+        </label>
+        <label class="field">
+          <span>Personal Notes</span>
+          <input id="editNotes" type="text" />
+        </label>
+
+        <details class="snapshot-details">
+          <summary>Archived Snapshot Metadata</summary>
+          <div id="editSnapshotInfo" class="snapshot-meta-body"></div>
+        </details>
+
+        <div class="modal-footer modal-footer-between">
+          <button type="button" id="reEnrichBtn" class="btn btn-secondary btn-sm">Re-fetch via Action</button>
+          <div class="item-actions-group">
+            <button type="button" id="cancelEditBtn" class="btn btn-ghost">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
