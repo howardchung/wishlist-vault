@@ -42,7 +42,7 @@ export async function runWishlistBot({
   repoRoot = DEFAULT_ROOT,
   mode = 'enrich',
   dataPath = 'data/wishlist.json',
-  imagesPrefix = 'data/images',
+  imagesPrefix = 'images',
 } = {}) {
   const fullDataPath = path.join(repoRoot, dataPath);
   const fullImagesDir = path.join(repoRoot, imagesPrefix);

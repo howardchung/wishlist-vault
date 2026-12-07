@@ -166,7 +166,7 @@ test('PWA github-client reads/writes wishlist, archives private images, and disp
     assert.equal(info.private, true);
 
     const imgPath = await client.uploadImage('item-1', new Uint8Array(TINY_PNG), '.png');
-    assert.equal(imgPath, 'data/images/item-1.png');
+    assert.equal(imgPath, 'images/item-1.png');
 
     await client.mutateItems(
       (items) => ({
@@ -194,7 +194,7 @@ test('PWA github-client reads/writes wishlist, archives private images, and disp
 });
 
 test('PWA github-client supports unauthenticated read-only mode on public repos', async () => {
-  const sampleItems = [{ id: 'pub-1', url: 'https://example.com', title: 'Public Item', imagePath: 'data/images/pub-1.png' }];
+  const sampleItems = [{ id: 'pub-1', url: 'https://example.com', title: 'Public Item', imagePath: 'images/pub-1.png' }];
   const payload = Buffer.from(JSON.stringify({ version: 1, items: sampleItems }), 'utf8').toString('base64');
 
   const mockPublicGithub = http.createServer((req, res) => {
@@ -228,8 +228,8 @@ test('PWA github-client supports unauthenticated read-only mode on public repos'
     assert.equal(items.length, 1);
     assert.equal(items[0].title, 'Public Item');
     assert.equal(
-      client.getPublicImageUrl('data/images/pub-1.png'),
-      'https://raw.githubusercontent.com/octocat/public-wishlist/main/data/images/pub-1.png'
+      client.getPublicImageUrl('images/pub-1.png'),
+      'https://raw.githubusercontent.com/octocat/public-wishlist/main/images/pub-1.png'
     );
   } finally {
     await new Promise((r) => mockPublicGithub.close(r));
@@ -303,7 +303,7 @@ test('GitHub Actions wishlist-bot enriches new links and preserves snapshots whe
     assert.equal(item.category, 'Electronics & Tech');
     assert.equal(item.needsEnrichment, false);
     assert.equal(item.linkStatus, 'live');
-    assert.equal(item.imagePath, 'data/images/kb-1.png');
+    assert.equal(item.imagePath, 'images/kb-1.png');
 
     const savedImg = await fs.readFile(path.join(tmpRepo, item.imagePath));
     assert.deepEqual(savedImg, TINY_PNG);
@@ -319,7 +319,7 @@ test('GitHub Actions wishlist-bot enriches new links and preserves snapshots whe
     assert.equal(item.title, 'Keychron Q1 Pro Mechanical Keyboard');
     assert.equal(item.price, 199);
     assert.equal(item.description, 'Wireless CNC aluminum mechanical keyboard.');
-    assert.equal(item.imagePath, 'data/images/kb-1.png');
+    assert.equal(item.imagePath, 'images/kb-1.png');
   } finally {
     await new Promise((r) => merchant.close(r));
     await fs.rm(tmpRepo, { recursive: true, force: true });
