@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T20:29:02.824Z",
+  "updatedAt": "2026-12-07T20:29:55.416Z",
   "items": [
     {
       "id": "4ac264cc-e973-476c-83f2-9adb2353f1b6",
@@ -17,7 +17,7 @@
       "originalImageUrl": "https://prod-global-biz.popmart.com/globalAdmin/1793069173334_a510758e66af1cd7b284d7a824e73554.jpg",
       "sourceDomain": "popmart.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-07T20:29:02.500Z",
       "needsEnrichment": false,
@@ -34,43 +34,8 @@
       },
       "notes": "",
       "createdAt": "2026-12-07T20:28:38.225Z",
-      "updatedAt": "2026-12-07T20:29:02.500Z",
+      "updatedAt": "2026-12-07T20:29:54.144Z",
       "enrichmentError": null
-    },
-    {
-      "id": "9f30d976-80d2-46f9-bc7f-791be8e865b0",
-      "url": "https://www.amazon.com/dp/B0H9SK11X1?ref=emc_p_m_5_i_atc",
-      "title": "amazon.com",
-      "titlePlaceholder": false,
-      "description": "",
-      "price": null,
-      "currency": "USD",
-      "category": "Other",
-      "autoCategory": "Other",
-      "categoryReason": "No strong category signals detected",
-      "imagePath": null,
-      "originalImageUrl": null,
-      "sourceDomain": "amazon.com",
-      "status": "wanted",
-      "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-07T20:28:02.861Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-07T20:28:02.861Z",
-        "imageArchived": false,
-        "fetchedAt": "2026-12-07T20:28:02.861Z",
-        "statusCode": 503,
-        "finalUrl": "https://www.amazon.com/dp/B0H9SK11X1?ref=emc_p_m_5_i_atc",
-        "brand": "",
-        "schemaCategory": "",
-        "schemaType": "",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-07T20:27:46.721Z",
-      "updatedAt": "2026-12-07T20:28:02.861Z",
-      "enrichmentError": "Site returned HTTP 503 (you can still fill in details manually)"
     },
     {
       "id": "6cd5708f-b591-4f9e-9230-cc6319bf5511",
