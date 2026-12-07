@@ -1,33 +1,46 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:56:39.286Z",
+  "updatedAt": "2026-12-07T13:56:50.865Z",
   "items": [
     {
       "id": "eacdee80-86ee-4090-a640-030665090476",
       "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-ultra-premium-collection-styles-may-vary/20036364.html",
-      "title": "gamestop.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Pokemon Trading Card Game: 30th Celebration Ultra-Premium Collection (Styles May Vary)",
+      "titlePlaceholder": false,
+      "description": "Celebrate the adventurous past, exciting present, and brilliant future of the Pokémon Trading Card Game with a massive collection of cards, accessories, and fun!",
+      "price": 399.99,
       "currency": "USD",
       "category": "Gaming & Hobbies",
       "autoCategory": "Gaming & Hobbies",
       "categoryReason": "Matched card game",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/eacdee80-86ee-4090-a640-030665090476.jpg",
+      "originalImageUrl": "https://media.gamestop.com/i/gamestop/20036364?$pdp$",
       "sourceDomain": "gamestop.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-07T13:56:32.247Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-07T13:56:50.593Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-07T13:56:32.247Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-07T13:56:50.593Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-07T13:56:50.593Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-ultra-premium-collection-styles-may-vary/20036364.html",
+        "brand": "The Pokemon Company International",
+        "schemaCategory": "Home > Toys & Games > Trading Cards > Pokemon Trading Card Game: 30th Celebration Ultra-Premium Collection (Styles May Vary)",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "Toys & Games",
+          "Trading Cards",
+          "Pokemon Trading Card Game: 30th Celebration Ultra-Premium Collection (Styles May Vary)"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-07T13:56:32.247Z",
-      "updatedAt": "2026-12-07T13:56:32.247Z"
+      "updatedAt": "2026-12-07T13:56:50.593Z",
+      "enrichmentError": null
     },
     {
       "id": "6abd8d55-dacc-4375-b0c2-a5a89de475cb",
