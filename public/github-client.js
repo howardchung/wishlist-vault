@@ -50,7 +50,7 @@ export function createGitHubClient({
   branch = 'main',
   isPrivate = false,
   dataPath = 'data/wishlist.json',
-  imagesPrefix = 'images',
+  imagesPrefix = 'data/images',
   workflowFile = 'wishlist-bot.yml',
   apiBase = 'https://api.github.com',
 }) {

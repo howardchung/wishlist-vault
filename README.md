@@ -4,7 +4,7 @@ A zero-server, installable **Progressive Web App (PWA)** backed by a **public Gi
 
 ## Why a Public Repo Works Great Here
 - **Free GitHub Pages Hosting**: Automatically deploys `public/` via `.github/workflows/deploy-pages.yml`.
-- **Unlimited Free GitHub Actions**: Automatically fetches titles, descriptions, prices, archives product images into `images/`, and runs weekly link-rot checks.
+- **Unlimited Free GitHub Actions**: Automatically fetches titles, descriptions, prices, archives product images into `data/images/`, and runs weekly link-rot checks.
 - **Zero-Login Sharing**: Anyone visiting your GitHub Pages URL (`https://<owner>.github.io/<repo>/`) can browse your wishlist and view archived product photos immediately in read-only mode (no token required).
 - **Edit From Any Device**: Click **Add Token to Edit** and paste a fine-grained Personal Access Token (stored only in your browser's `localStorage`) to add, edit, or delete items.
 
