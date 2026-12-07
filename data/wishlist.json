@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:13:19.784Z",
+  "updatedAt": "2026-12-07T12:55:53.609Z",
   "items": [
+    {
+      "id": "565e447a-4dc3-4b1b-903e-35788c9ef3d6",
+      "url": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night?Language=English",
+      "title": "tcgplayer.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Other",
+      "autoCategory": "Other",
+      "categoryReason": "No strong category signals detected",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "tcgplayer.com",
+      "status": "wanted",
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-07T12:55:53.232Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-07T12:55:53.232Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-07T12:55:53.232Z",
+      "updatedAt": "2026-12-07T12:55:53.232Z"
+    },
     {
       "id": "b5354aad-4699-409f-85ee-3512e47ca338",
       "url": "https://us.lovemomiji.com/products/out-of-this-world-momiji-doll-blind-box-single",
