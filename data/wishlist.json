@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:54:48.843Z",
+  "updatedAt": "2026-12-07T13:56:32.706Z",
   "items": [
+    {
+      "id": "eacdee80-86ee-4090-a640-030665090476",
+      "url": "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-30th-celebration-ultra-premium-collection-styles-may-vary/20036364.html",
+      "title": "gamestop.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Gaming & Hobbies",
+      "autoCategory": "Gaming & Hobbies",
+      "categoryReason": "Matched card game",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "gamestop.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-07T13:56:32.247Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-07T13:56:32.247Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-07T13:56:32.247Z",
+      "updatedAt": "2026-12-07T13:56:32.247Z"
+    },
     {
       "id": "6abd8d55-dacc-4375-b0c2-a5a89de475cb",
       "url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-ultra-premium-collection-night/-/A-1012850572",
