@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T20:29:55.416Z",
+  "updatedAt": "2026-12-07T20:30:02.687Z",
   "items": [
     {
       "id": "4ac264cc-e973-476c-83f2-9adb2353f1b6",
@@ -147,9 +147,9 @@
       },
       "notes": "",
       "createdAt": "2026-12-07T12:13:10.765Z",
-      "updatedAt": "2026-12-07T13:53:01.059Z",
+      "updatedAt": "2026-12-07T20:30:01.087Z",
       "enrichmentError": null,
-      "rewardEligible": true
+      "rewardEligible": false
     }
   ]
 }
