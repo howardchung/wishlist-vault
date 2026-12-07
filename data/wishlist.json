@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T14:23:41.477Z",
+  "updatedAt": "2026-12-07T20:23:19.413Z",
   "items": [
     {
       "id": "eacdee80-86ee-4090-a640-030665090476",
@@ -40,41 +40,6 @@
       "notes": "",
       "createdAt": "2026-12-07T13:56:32.247Z",
       "updatedAt": "2026-12-07T14:23:31.309Z",
-      "enrichmentError": null
-    },
-    {
-      "id": "6abd8d55-dacc-4375-b0c2-a5a89de475cb",
-      "url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-ultra-premium-collection-night/-/A-1012850572",
-      "title": "Pokémon Trading Card Game: 30th Celebration Ultra-Premium Collection- Night",
-      "titlePlaceholder": false,
-      "description": "Read reviews and buy Pokémon Trading Card Game: 30th Celebration Ultra-Premium Collection- Night at Target. Choose from contactless Same Day Delivery, Drive Up and more.",
-      "price": null,
-      "currency": "USD",
-      "category": "Gaming & Hobbies",
-      "autoCategory": "Gaming & Hobbies",
-      "categoryReason": "Matched card game",
-      "imagePath": "images/6abd8d55-dacc-4375-b0c2-a5a89de475cb.webp",
-      "originalImageUrl": "https://target.scene7.com/is/image/Target/GUEST_d4fcd0bd-c6b3-4145-983d-c5b89dc5b17c",
-      "sourceDomain": "target.com",
-      "status": "wanted",
-      "rewardEligible": false,
-      "linkStatus": "live",
-      "lastCheckedAt": "2026-12-07T13:54:48.739Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-07T13:54:48.739Z",
-        "imageArchived": true,
-        "fetchedAt": "2026-12-07T13:54:48.739Z",
-        "statusCode": 200,
-        "finalUrl": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-ultra-premium-collection-night/-/A-1012850572",
-        "brand": "",
-        "schemaCategory": "",
-        "schemaType": "",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-07T13:54:31.640Z",
-      "updatedAt": "2026-12-07T14:23:15.111Z",
       "enrichmentError": null
     },
     {
