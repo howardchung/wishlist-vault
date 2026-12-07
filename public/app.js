@@ -909,19 +909,6 @@ function detectRepoFromLocation() {
   const qRepo = hashParams.get('repo') || searchParams.get('repo');
   const qBranch = hashParams.get('branch') || searchParams.get('branch');
 
-  // Strip token from the address bar immediately after reading it
-  if (urlToken) {
-    searchParams.delete('token');
-    hashParams.delete('token');
-    const nextSearch = searchParams.toString();
-    const nextHash = hashParams.toString();
-    const cleanUrl =
-      window.location.pathname +
-      (nextSearch ? `?${nextSearch}` : '') +
-      (nextHash ? `#${nextHash}` : '');
-    window.history.replaceState(null, '', cleanUrl);
-  }
-
   let owner = qOwner;
   let repo = qRepo;
   let branch = qBranch || 'main';
