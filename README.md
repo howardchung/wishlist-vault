@@ -18,7 +18,7 @@ A zero-server, installable **Progressive Web App (PWA)** backed by a **public Gi
    - **Repository permissions**:
      - **Contents**: `Read and write` (required to add/edit/delete items & upload images)
      - **Actions**: `Read and write` (optional, enables the **Check Links** button in the PWA)
-5. Click **Add Token to Edit** in the app and paste your token.
+5. Click **Add Token to Edit** in the app and paste your token—or open the app with `#token=github_pat_...` (or `?token=github_pat_...`) in the URL, which saves the token locally and immediately strips it from the address bar.
 
 ## Testing
 

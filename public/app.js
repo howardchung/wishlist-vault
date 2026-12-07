@@ -900,20 +900,47 @@ if ('serviceWorker' in navigator) {
 }
 
 function detectRepoFromLocation() {
-  const params = new URLSearchParams(window.location.search);
-  const qOwner = params.get('owner');
-  const qRepo = params.get('repo');
-  const qBranch = params.get('branch') || 'main';
-  if (qOwner && qRepo) {
-    return { owner: qOwner, repo: qRepo, branch: qBranch, token: '' };
+  const searchParams = new URLSearchParams(window.location.search);
+  const hashRaw = window.location.hash.replace(/^#/, '');
+  const hashParams = new URLSearchParams(hashRaw.includes('=') ? hashRaw : '');
+
+  const urlToken = hashParams.get('token') || searchParams.get('token') || '';
+  const qOwner = hashParams.get('owner') || searchParams.get('owner');
+  const qRepo = hashParams.get('repo') || searchParams.get('repo');
+  const qBranch = hashParams.get('branch') || searchParams.get('branch');
+
+  // Strip token from the address bar immediately after reading it
+  if (urlToken) {
+    searchParams.delete('token');
+    hashParams.delete('token');
+    const nextSearch = searchParams.toString();
+    const nextHash = hashParams.toString();
+    const cleanUrl =
+      window.location.pathname +
+      (nextSearch ? `?${nextSearch}` : '') +
+      (nextHash ? `#${nextHash}` : '');
+    window.history.replaceState(null, '', cleanUrl);
   }
+
+  let owner = qOwner;
+  let repo = qRepo;
+  let branch = qBranch || 'main';
+
   // Auto-detect when hosted on GitHub Pages (https://<owner>.github.io/<repo>/)
-  const hostMatch = window.location.hostname.match(/^([^.]+)\.github\.io$/i);
-  if (hostMatch) {
-    const owner = hostMatch[1];
-    const pathParts = window.location.pathname.split('/').filter(Boolean);
-    const repo = pathParts[0] || `${owner}.github.io`;
-    return { owner, repo, branch: 'main', token: '' };
+  if (!owner || !repo) {
+    const hostMatch = window.location.hostname.match(/^([^.]+)\.github\.io$/i);
+    if (hostMatch) {
+      owner = owner || hostMatch[1];
+      const pathParts = window.location.pathname.split('/').filter(Boolean);
+      repo = repo || pathParts[0] || `${owner}.github.io`;
+    }
+  }
+
+  if (owner && repo) {
+    return { owner, repo, branch, token: urlToken };
+  }
+  if (urlToken) {
+    return { token: urlToken };
   }
   return null;
 }
@@ -922,12 +949,27 @@ function detectRepoFromLocation() {
 function init() {
   populateCategorySelects();
   const saved = loadConfig();
+  const detected = detectRepoFromLocation();
+
+  if (detected?.token) {
+    const merged = {
+      owner: detected.owner || saved?.owner || '',
+      repo: detected.repo || saved?.repo || '',
+      branch: detected.branch || saved?.branch || 'main',
+      token: detected.token,
+    };
+    if (merged.owner && merged.repo) {
+      connectGitHub(merged);
+      return;
+    }
+    els.sToken.value = detected.token;
+  }
+
   if (saved?.owner && saved?.repo) {
     connectGitHub(saved);
     return;
   }
-  const detected = detectRepoFromLocation();
-  if (detected) {
+  if (detected?.owner && detected?.repo) {
     connectGitHub(detected);
     return;
   }
