@@ -242,6 +242,15 @@ body {
   background: var(--accent-hover);
 }
 
+.btn-save-dirty {
+  background: #15803d;
+  color: #fff;
+}
+
+.btn-save-dirty:hover:not(:disabled) {
+  background: #166534;
+}
+
 .btn-secondary {
   background: var(--surface);
   color: var(--ink);

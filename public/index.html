@@ -24,7 +24,13 @@
         </div>
       </div>
       <div class="topbar-actions">
-        <span id="storageBadge" class="storage-badge hidden" title="Connected private GitHub repository"></span>
+        <span id="storageBadge" class="storage-badge hidden" title="Connected GitHub repository"></span>
+        <button id="saveChangesBtn" class="btn btn-primary hidden" disabled title="Commit all pending edits to GitHub in one commit">
+          Save Changes
+        </button>
+        <button id="discardBtn" class="btn btn-ghost hidden" title="Discard unsaved local edits and reload from GitHub">
+          Discard
+        </button>
         <button id="syncBtn" class="btn btn-secondary hidden" title="Pull latest wishlist state from GitHub">
           Sync
         </button>

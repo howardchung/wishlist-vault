@@ -12,12 +12,18 @@ const state = {
   statusFilter: 'all',
   sort: 'newest',
   stagedImage: null, // { bytes: Uint8Array, ext: string, previewUrl: string }
+  dirtyCount: 0,
+  pendingUploads: new Map(), // itemId -> { bytes: Uint8Array, ext: string, previewUrl: string }
+  pendingImageDeletes: new Set(), // repoPath
+  pendingNotes: [],
   pollTimer: null,
   pollAttempts: 0,
 };
 
 const els = {
   storageBadge: document.getElementById('storageBadge'),
+  saveChangesBtn: document.getElementById('saveChangesBtn'),
+  discardBtn: document.getElementById('discardBtn'),
   syncBtn: document.getElementById('syncBtn'),
   checkAllBtn: document.getElementById('checkAllBtn'),
   exportBtn: document.getElementById('exportBtn'),
@@ -275,9 +281,12 @@ function renderAll() {
             ? `<span class="link-pill link-pill-live">Live</span>`
             : `<span class="link-pill link-pill-unknown">Archived</span>`;
 
-      const mediaHtml = item.imagePath
-        ? `<img data-repo-image="${escapeHtml(item.imagePath)}" alt="${escapeHtml(item.title)}" class="hidden" /><div class="item-media-fallback"><span>Loading photo...</span></div>`
-        : `<div class="item-media-fallback"><span>${escapeHtml(item.category)}</span></div>`;
+      const localPreview = state.pendingUploads.get(item.id)?.previewUrl;
+      const mediaHtml = localPreview
+        ? `<img src="${escapeHtml(localPreview)}" alt="${escapeHtml(item.title)}" />`
+        : item.imagePath
+          ? `<img data-repo-image="${escapeHtml(item.imagePath)}" alt="${escapeHtml(item.title)}" class="hidden" /><div class="item-media-fallback"><span>Loading photo...</span></div>`
+          : `<div class="item-media-fallback"><span>${escapeHtml(item.category)}</span></div>`;
 
       return `
         <article class="item-card ${item.status === 'purchased' ? 'is-purchased' : ''}" data-id="${escapeHtml(item.id)}">
@@ -354,10 +363,98 @@ async function hydratePrivateImages() {
   }
 }
 
+function updateSaveButtonUI() {
+  if (!state.client?.canWrite) {
+    els.saveChangesBtn.classList.add('hidden');
+    els.discardBtn.classList.add('hidden');
+    return;
+  }
+  els.saveChangesBtn.classList.remove('hidden');
+  if (state.dirtyCount > 0) {
+    els.saveChangesBtn.disabled = false;
+    els.saveChangesBtn.classList.add('btn-save-dirty');
+    els.saveChangesBtn.textContent = `Save Changes (${state.dirtyCount})`;
+    els.discardBtn.classList.remove('hidden');
+  } else {
+    els.saveChangesBtn.disabled = true;
+    els.saveChangesBtn.classList.remove('btn-save-dirty');
+    els.saveChangesBtn.textContent = 'Save Changes';
+    els.discardBtn.classList.add('hidden');
+  }
+}
+
+function markDirty(note) {
+  state.dirtyCount++;
+  if (note) state.pendingNotes.push(note);
+  updateSaveButtonUI();
+}
+
+function clearPendingChanges() {
+  for (const { previewUrl } of state.pendingUploads.values()) {
+    try {
+      URL.revokeObjectURL(previewUrl);
+    } catch {
+      // Ignore
+    }
+  }
+  state.pendingUploads.clear();
+  state.pendingImageDeletes.clear();
+  state.pendingNotes = [];
+  state.dirtyCount = 0;
+  updateSaveButtonUI();
+}
+
+async function commitPendingChanges() {
+  if (!state.client?.canWrite || state.dirtyCount === 0) return;
+  els.saveChangesBtn.disabled = true;
+  els.saveChangesBtn.textContent = 'Saving...';
+  els.discardBtn.disabled = true;
+
+  try {
+    // 1. Upload any staged local images for items still in the list
+    for (const [itemId, upload] of state.pendingUploads.entries()) {
+      const target = state.allItems.find((i) => i.id === itemId);
+      if (!target) continue;
+      const repoPath = await state.client.uploadImage(itemId, upload.bytes, upload.ext);
+      target.imagePath = repoPath;
+      target.snapshotMeta = { ...(target.snapshotMeta || {}), imageArchived: true };
+    }
+
+    // 2. Commit all wishlist edits in a single commit
+    const summary =
+      state.pendingNotes.length === 1
+        ? state.pendingNotes[0]
+        : `Update wishlist (${state.dirtyCount} changes)`;
+    await state.client.saveItems(state.allItems, summary);
+
+    // 3. Delete any removed images from the repo
+    for (const repoPath of state.pendingImageDeletes) {
+      await state.client.deleteImage(repoPath);
+    }
+
+    const hasPendingEnrich = state.allItems.some((i) => i.needsEnrichment);
+    clearPendingChanges();
+    renderAll();
+
+    if (hasPendingEnrich) {
+      state.pollAttempts = 0;
+      scheduleEnrichmentPoll();
+      showToast('Saved to GitHub! GitHub Actions is fetching details & photos...');
+    } else {
+      showToast('All changes saved to GitHub');
+    }
+  } catch (err) {
+    showToast(err.message);
+    updateSaveButtonUI();
+  } finally {
+    els.discardBtn.disabled = false;
+  }
+}
+
 function scheduleEnrichmentPoll() {
   clearTimeout(state.pollTimer);
   const hasPending = state.allItems.some((i) => i.needsEnrichment);
-  if (!hasPending || state.pollAttempts >= 15) {
+  if (!hasPending || state.dirtyCount > 0 || state.pollAttempts >= 15) {
     state.pollAttempts = 0;
     return;
   }
@@ -438,6 +535,7 @@ async function connectGitHub(cfg, btnEl) {
     els.checkAllBtn.classList.toggle('hidden', !state.client.canWrite);
     els.exportBtn.classList.remove('hidden');
     els.settingsBtn.textContent = state.client.canWrite ? 'Settings' : 'Add Token to Edit';
+    clearPendingChanges();
 
     await syncFromGitHub(true);
     showToast(
@@ -464,6 +562,7 @@ function showDisconnectedState() {
   els.appMain.classList.add('hidden');
   els.setupBanner.classList.remove('hidden');
   els.storageBadge.classList.add('hidden');
+  clearPendingChanges();
   els.syncBtn.classList.add('hidden');
   els.checkAllBtn.classList.add('hidden');
   els.exportBtn.classList.add('hidden');
@@ -501,15 +600,24 @@ function clearStagedImage() {
   els.imageFileInput.value = '';
 }
 
-async function createWishlistItem({ url: rawUrl, title, description, price, currency, category, notes, autoEnrich, rewardEligible }) {
+function createWishlistItem({ url: rawUrl, title, description, price, currency, category, notes, autoEnrich, rewardEligible }) {
   const url = normalizeUrl(rawUrl);
   const domain = new URL(url).hostname.replace(/^www\./, '');
   const id = crypto.randomUUID();
   const now = new Date().toISOString();
 
-  let imagePath = null;
   if (state.stagedImage) {
-    imagePath = await state.client.uploadImage(id, state.stagedImage.bytes, state.stagedImage.ext);
+    state.pendingUploads.set(id, {
+      bytes: state.stagedImage.bytes,
+      ext: state.stagedImage.ext,
+      previewUrl: state.stagedImage.previewUrl,
+    });
+    // Ownership of previewUrl transferred to pendingUploads
+    state.stagedImage = null;
+    els.stagedImg.classList.add('hidden');
+    els.stagedImgPlaceholder.classList.remove('hidden');
+    els.clearStagedImgBtn.classList.add('hidden');
+    els.imageFileInput.value = '';
   }
 
   const autoCat = categorizeItem({
@@ -535,7 +643,7 @@ async function createWishlistItem({ url: rawUrl, title, description, price, curr
     autoCategory: autoCat.category,
     manualCategory: isManualCat,
     categoryReason: autoCat.reason,
-    imagePath,
+    imagePath: null,
     originalImageUrl: null,
     sourceDomain: domain,
     status: 'wanted',
@@ -545,28 +653,17 @@ async function createWishlistItem({ url: rawUrl, title, description, price, curr
     needsEnrichment: Boolean(autoEnrich),
     snapshotMeta: {
       archivedAt: now,
-      imageArchived: Boolean(imagePath),
+      imageArchived: state.pendingUploads.has(id),
     },
     notes: (notes || '').trim(),
     createdAt: now,
     updatedAt: now,
   };
 
-  const { items } = await state.client.mutateItems(
-    (current) => ({ nextItems: [newItem, ...current], result: newItem }),
-    `Add wishlist item: ${newItem.title.slice(0, 60)}`
-  );
-
-  state.allItems = items;
-  clearStagedImage();
+  state.allItems = [newItem, ...state.allItems];
+  markDirty(`Add wishlist item: ${newItem.title.slice(0, 60)}`);
   renderAll();
-  if (newItem.needsEnrichment) {
-    state.pollAttempts = 0;
-    scheduleEnrichmentPoll();
-    showToast('Saved! GitHub Actions is fetching details & photo...');
-  } else {
-    showToast(`Saved "${newItem.title}" to ${newItem.category}`);
-  }
+  showToast('Added locally — click Save Changes to commit to GitHub');
 }
 
 // Event listeners
@@ -621,20 +718,15 @@ els.disconnectBtn.addEventListener('click', () => {
   showToast('Disconnected from GitHub');
 });
 
-els.quickAddForm.addEventListener('submit', async (e) => {
+els.quickAddForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const url = els.urlInput.value.trim();
   if (!url) return;
-  els.quickSaveBtn.disabled = true;
-  els.quickSaveBtn.textContent = 'Saving...';
   try {
-    await createWishlistItem({ url, autoEnrich: true });
+    createWishlistItem({ url, autoEnrich: true });
     els.urlInput.value = '';
   } catch (err) {
     showToast(err.message);
-  } finally {
-    els.quickSaveBtn.disabled = false;
-    els.quickSaveBtn.textContent = 'Save Link';
   }
 });
 
@@ -666,7 +758,7 @@ document.addEventListener('paste', (e) => {
   }
 });
 
-els.detailsForm.addEventListener('submit', async (e) => {
+els.detailsForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const url = els.urlInput.value.trim();
   if (!url) {
@@ -674,10 +766,8 @@ els.detailsForm.addEventListener('submit', async (e) => {
     els.urlInput.focus();
     return;
   }
-  els.saveDetailsBtn.disabled = true;
-  els.saveDetailsBtn.textContent = 'Saving...';
   try {
-    await createWishlistItem({
+    createWishlistItem({
       url,
       title: els.fTitle.value,
       description: els.fDescription.value,
@@ -694,13 +784,23 @@ els.detailsForm.addEventListener('submit', async (e) => {
     els.detailsForm.classList.add('hidden');
   } catch (err) {
     showToast(err.message);
-  } finally {
-    els.saveDetailsBtn.disabled = false;
-    els.saveDetailsBtn.textContent = 'Save to Vault';
   }
 });
 
+els.saveChangesBtn.addEventListener('click', commitPendingChanges);
+
+els.discardBtn.addEventListener('click', async () => {
+  if (!confirm(`Discard ${state.dirtyCount} unsaved change${state.dirtyCount === 1 ? '' : 's'}?`)) return;
+  clearPendingChanges();
+  await syncFromGitHub(true);
+  showToast('Discarded unsaved changes');
+});
+
 els.syncBtn.addEventListener('click', async () => {
+  if (state.dirtyCount > 0) {
+    if (!confirm(`You have ${state.dirtyCount} unsaved change(s). Syncing will discard them. Continue?`)) return;
+    clearPendingChanges();
+  }
   els.syncBtn.disabled = true;
   els.syncBtn.textContent = 'Syncing...';
   await syncFromGitHub(false);
@@ -758,7 +858,7 @@ els.sortSelect.addEventListener('change', () => {
   renderAll();
 });
 
-els.itemsGrid.addEventListener('click', async (e) => {
+els.itemsGrid.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-action]');
   if (!btn) return;
   const { action, id } = btn.dataset;
@@ -767,54 +867,33 @@ els.itemsGrid.addEventListener('click', async (e) => {
 
   if (action === 'delete') {
     if (!confirm(`Remove "${item.title}" from your wishlist?`)) return;
-    try {
-      const { items } = await state.client.mutateItems(
-        (current) => ({ nextItems: current.filter((i) => i.id !== id), result: true }),
-        `Remove wishlist item: ${item.title.slice(0, 60)}`
-      );
-      if (item.imagePath) await state.client.deleteImage(item.imagePath);
-      state.allItems = items;
-      renderAll();
-      showToast('Item removed');
-    } catch (err) {
-      showToast(err.message);
+    state.allItems = state.allItems.filter((i) => i.id !== id);
+    if (state.pendingUploads.has(id)) {
+      try {
+        URL.revokeObjectURL(state.pendingUploads.get(id).previewUrl);
+      } catch {
+        // Ignore
+      }
+      state.pendingUploads.delete(id);
     }
+    if (item.imagePath) state.pendingImageDeletes.add(item.imagePath);
+    markDirty(`Remove wishlist item: ${item.title.slice(0, 60)}`);
+    renderAll();
+    showToast('Removed locally — click Save Changes to commit');
   } else if (action === 'toggle-reward') {
     const nextReward = !item.rewardEligible;
-    try {
-      const { items } = await state.client.mutateItems(
-        (current) => ({
-          nextItems: current.map((i) =>
-            i.id === id ? { ...i, rewardEligible: nextReward, updatedAt: new Date().toISOString() } : i
-          ),
-          result: true,
-        }),
-        `${nextReward ? 'Mark' : 'Unmark'} reward eligible: ${item.title.slice(0, 50)}`
-      );
-      state.allItems = items;
-      renderAll();
-      showToast(nextReward ? 'Marked as eligible for reward' : 'Removed reward eligibility');
-    } catch (err) {
-      showToast(err.message);
-    }
+    state.allItems = state.allItems.map((i) =>
+      i.id === id ? { ...i, rewardEligible: nextReward, updatedAt: new Date().toISOString() } : i
+    );
+    markDirty(`${nextReward ? 'Mark' : 'Unmark'} reward eligible: ${item.title.slice(0, 50)}`);
+    renderAll();
   } else if (action === 'toggle-status') {
     const nextStatus = item.status === 'purchased' ? 'wanted' : 'purchased';
-    try {
-      const { items } = await state.client.mutateItems(
-        (current) => ({
-          nextItems: current.map((i) =>
-            i.id === id ? { ...i, status: nextStatus, updatedAt: new Date().toISOString() } : i
-          ),
-          result: true,
-        }),
-        `Mark wishlist item as ${nextStatus}: ${item.title.slice(0, 50)}`
-      );
-      state.allItems = items;
-      renderAll();
-      showToast(nextStatus === 'purchased' ? 'Marked as purchased' : 'Moved back to wanted');
-    } catch (err) {
-      showToast(err.message);
-    }
+    state.allItems = state.allItems.map((i) =>
+      i.id === id ? { ...i, status: nextStatus, updatedAt: new Date().toISOString() } : i
+    );
+    markDirty(`Mark wishlist item as ${nextStatus}: ${item.title.slice(0, 50)}`);
+    renderAll();
   } else if (action === 'edit') {
     openEditModal(item);
   }
@@ -865,64 +944,49 @@ els.reCategorizeBtn.addEventListener('click', () => {
   showToast(`Suggested: ${autoCat.category} (${autoCat.reason})`);
 });
 
-els.reEnrichBtn.addEventListener('click', async () => {
+els.reEnrichBtn.addEventListener('click', () => {
   const id = els.editId.value;
   if (!id) return;
-  try {
-    const { items } = await state.client.mutateItems(
-      (current) => ({
-        nextItems: current.map((i) =>
-          i.id === id ? { ...i, needsEnrichment: true, updatedAt: new Date().toISOString() } : i
-        ),
-        result: true,
-      }),
-      `Re-fetch metadata for item ${id}`
-    );
-    state.allItems = items;
-    closeEditModal();
-    renderAll();
-    state.pollAttempts = 0;
-    scheduleEnrichmentPoll();
-    showToast('Queued GitHub Action to re-fetch metadata...');
-  } catch (err) {
-    showToast(err.message);
-  }
+  state.allItems = state.allItems.map((i) =>
+    i.id === id ? { ...i, needsEnrichment: true, updatedAt: new Date().toISOString() } : i
+  );
+  markDirty(`Re-fetch metadata for item ${id}`);
+  closeEditModal();
+  renderAll();
+  showToast('Queued re-fetch — click Save Changes to commit');
 });
 
-els.editForm.addEventListener('submit', async (e) => {
+els.editForm.addEventListener('submit', (e) => {
   e.preventDefault();
   const id = els.editId.value;
-  try {
-    const { items } = await state.client.mutateItems(
-      (current) => ({
-        nextItems: current.map((i) =>
-          i.id === id
-            ? {
-                ...i,
-                title: els.editTitle.value.trim() || i.title,
-                titlePlaceholder: false,
-                description: els.editDescription.value.trim(),
-                price: els.editPrice.value === '' ? null : Number(els.editPrice.value),
-                currency: els.editCurrency.value,
-                category: els.editCategory.value,
-                manualCategory: els.editCategory.value !== i.autoCategory,
-                status: els.editStatus.value,
-                rewardEligible: els.editRewardEligible.checked,
-                notes: els.editNotes.value.trim(),
-                updatedAt: new Date().toISOString(),
-              }
-            : i
-        ),
-        result: true,
-      }),
-      `Update wishlist item: ${els.editTitle.value.trim().slice(0, 60)}`
-    );
-    state.allItems = items;
-    closeEditModal();
-    renderAll();
-    showToast('Changes saved to GitHub');
-  } catch (err) {
-    showToast(err.message);
+  state.allItems = state.allItems.map((i) =>
+    i.id === id
+      ? {
+          ...i,
+          title: els.editTitle.value.trim() || i.title,
+          titlePlaceholder: false,
+          description: els.editDescription.value.trim(),
+          price: els.editPrice.value === '' ? null : Number(els.editPrice.value),
+          currency: els.editCurrency.value,
+          category: els.editCategory.value,
+          manualCategory: els.editCategory.value !== i.autoCategory,
+          status: els.editStatus.value,
+          rewardEligible: els.editRewardEligible.checked,
+          notes: els.editNotes.value.trim(),
+          updatedAt: new Date().toISOString(),
+        }
+      : i
+  );
+  markDirty(`Update wishlist item: ${els.editTitle.value.trim().slice(0, 60)}`);
+  closeEditModal();
+  renderAll();
+  showToast('Updated locally — click Save Changes to commit');
+});
+
+window.addEventListener('beforeunload', (e) => {
+  if (state.dirtyCount > 0) {
+    e.preventDefault();
+    e.returnValue = '';
   }
 });
 
