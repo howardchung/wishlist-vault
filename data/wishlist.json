@@ -1,32 +1,43 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:13:11.023Z",
+  "updatedAt": "2026-12-07T12:13:19.784Z",
   "items": [
     {
       "id": "b5354aad-4699-409f-85ee-3512e47ca338",
       "url": "https://us.lovemomiji.com/products/out-of-this-world-momiji-doll-blind-box-single",
-      "title": "us.lovemomiji.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Out of This World Momiji Doll | Blind Box Single",
+      "titlePlaceholder": false,
+      "description": "Each vinyl doll is approx 7cm / 2.75 inches tall. Fun Surprises: Each box reveals one Momiji Out of This World doll, who willyou discover?Secrets Kept: Each character includes a hidden fortune with space to writeyour own secret wish or messageCollectible Treasures: Includes a character card and an embroideredsticker featuring your character’s favourite sidekick Rare Character: Lucky collectors will find the rare special-edition Astro Pophiding in select boxes. The chase appears at a ratio of approximately 1:64 single blind boxes.Little Kindnesses: From hidden notes to thoughtful surprises, Momiji is all about small, thoughtful gestures and moments shared. You have the power to quietly make someone’s day.",
+      "price": 18.99,
       "currency": "USD",
-      "category": "Other",
-      "autoCategory": "Other",
-      "categoryReason": "No strong category signals detected",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "category": "Books & Media",
+      "autoCategory": "Books & Media",
+      "categoryReason": "Matched vinyl, edition",
+      "imagePath": "images/b5354aad-4699-409f-85ee-3512e47ca338.jpg",
+      "originalImageUrl": "https://us.lovemomiji.com/cdn/shop/files/Out-of-this-world-Message-dolls-1_0ca2bdb7-8875-4bbe-83ff-1040b84efcf4.jpg?v=1771070343&width=1920",
       "sourceDomain": "us.lovemomiji.com",
       "status": "wanted",
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-07T12:13:10.765Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-07T12:13:19.677Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-07T12:13:10.765Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-07T12:13:19.677Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-07T12:13:19.677Z",
+        "statusCode": 200,
+        "finalUrl": "https://us.lovemomiji.com/products/out-of-this-world-momiji-doll-blind-box-single",
+        "brand": "Tomy",
+        "schemaCategory": "Dolls, Playsets & Toy Figures > Home > Out of This World Momiji Doll | Blind Box Single",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "Out of This World Momiji Doll | Blind Box Single"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-07T12:13:10.765Z",
-      "updatedAt": "2026-12-07T12:13:10.765Z"
+      "updatedAt": "2026-12-07T12:13:19.677Z",
+      "enrichmentError": null
     }
   ]
 }
