@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T20:25:12.249Z",
+  "updatedAt": "2026-12-07T20:25:47.857Z",
   "items": [
     {
       "id": "6cd5708f-b591-4f9e-9230-cc6319bf5511",
@@ -8,7 +8,7 @@
       "title": "Your Trusted Marketplace for Collectible Trading Card Games - TCGplayer",
       "titlePlaceholder": false,
       "description": "Buy Magic: The Gathering Cards, Yu-Gi-Oh! Cards, Pokémon Cards, One Piece CCG, Digimon TCG, Flesh and Blood, Lorcana, CCG Supplies, and more.",
-      "price": null,
+      "price": 298,
       "currency": "USD",
       "category": "Gaming & Hobbies",
       "autoCategory": "Gaming & Hobbies",
@@ -17,7 +17,7 @@
       "originalImageUrl": null,
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-07T20:25:12.222Z",
       "needsEnrichment": false,
@@ -34,8 +34,9 @@
       },
       "notes": "",
       "createdAt": "2026-12-07T20:24:55.393Z",
-      "updatedAt": "2026-12-07T20:25:12.222Z",
-      "enrichmentError": null
+      "updatedAt": "2026-12-07T20:25:46.627Z",
+      "enrichmentError": null,
+      "manualCategory": false
     },
     {
       "id": "eacdee80-86ee-4090-a640-030665090476",
