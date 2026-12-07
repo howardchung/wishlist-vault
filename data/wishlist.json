@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-07T12:13:11.023Z",
+  "items": [
+    {
+      "id": "b5354aad-4699-409f-85ee-3512e47ca338",
+      "url": "https://us.lovemomiji.com/products/out-of-this-world-momiji-doll-blind-box-single",
+      "title": "us.lovemomiji.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Other",
+      "autoCategory": "Other",
+      "categoryReason": "No strong category signals detected",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "us.lovemomiji.com",
+      "status": "wanted",
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-07T12:13:10.765Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-07T12:13:10.765Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-07T12:13:10.765Z",
+      "updatedAt": "2026-12-07T12:13:10.765Z"
+    }
+  ]
+}
