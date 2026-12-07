@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:54:20.525Z",
+  "updatedAt": "2026-12-07T13:54:31.983Z",
   "items": [
+    {
+      "id": "6abd8d55-dacc-4375-b0c2-a5a89de475cb",
+      "url": "https://www.target.com/p/pok-233-mon-trading-card-game-30th-celebration-ultra-premium-collection-night/-/A-1012850572",
+      "title": "target.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Gaming & Hobbies",
+      "autoCategory": "Gaming & Hobbies",
+      "categoryReason": "Matched card game",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "target.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-07T13:54:31.640Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-07T13:54:31.640Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-07T13:54:31.640Z",
+      "updatedAt": "2026-12-07T13:54:31.640Z"
+    },
     {
       "id": "b5354aad-4699-409f-85ee-3512e47ca338",
       "url": "https://us.lovemomiji.com/products/out-of-this-world-momiji-doll-blind-box-single",
