@@ -1,32 +1,40 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:55:53.609Z",
+  "updatedAt": "2026-12-07T12:56:04.049Z",
   "items": [
     {
       "id": "565e447a-4dc3-4b1b-903e-35788c9ef3d6",
       "url": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night?Language=English",
-      "title": "tcgplayer.com",
-      "titlePlaceholder": true,
-      "description": "",
+      "title": "Your Trusted Marketplace for Collectible Trading Card Games - TCGplayer",
+      "titlePlaceholder": false,
+      "description": "Buy Magic: The Gathering Cards, Yu-Gi-Oh! Cards, Pokémon Cards, One Piece CCG, Digimon TCG, Flesh and Blood, Lorcana, CCG Supplies, and more.",
       "price": null,
       "currency": "USD",
-      "category": "Other",
-      "autoCategory": "Other",
-      "categoryReason": "No strong category signals detected",
+      "category": "Gaming & Hobbies",
+      "autoCategory": "Gaming & Hobbies",
+      "categoryReason": "Matched collectible",
       "imagePath": null,
       "originalImageUrl": null,
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-07T12:55:53.232Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-07T12:56:04.037Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-07T12:55:53.232Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-07T12:56:04.037Z",
+        "imageArchived": false,
+        "fetchedAt": "2026-12-07T12:56:04.037Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night?Language=English",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-07T12:55:53.232Z",
-      "updatedAt": "2026-12-07T12:55:53.232Z"
+      "updatedAt": "2026-12-07T12:56:04.037Z",
+      "enrichmentError": null
     },
     {
       "id": "b5354aad-4699-409f-85ee-3512e47ca338",
