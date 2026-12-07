@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:56:32.706Z",
+  "updatedAt": "2026-12-07T13:56:39.286Z",
   "items": [
     {
       "id": "eacdee80-86ee-4090-a640-030665090476",
@@ -44,7 +44,7 @@
       "originalImageUrl": "https://target.scene7.com/is/image/Target/GUEST_d4fcd0bd-c6b3-4145-983d-c5b89dc5b17c",
       "sourceDomain": "target.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-07T13:54:48.739Z",
       "needsEnrichment": false,
@@ -61,7 +61,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-07T13:54:31.640Z",
-      "updatedAt": "2026-12-07T13:54:48.739Z",
+      "updatedAt": "2026-12-07T13:56:39.286Z",
       "enrichmentError": null
     },
     {
