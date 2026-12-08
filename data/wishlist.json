@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:12:52.848Z",
+  "updatedAt": "2026-12-08T20:08:33.579Z",
   "items": [
+    {
+      "id": "601655e4-d0ec-4b91-93ad-18d5050044df",
+      "url": "https://shop.com/products/8900539613419/boy-monchhichi-in-ladybug-raincoat-8-plush?variantId=46378512842987&utm_source=shop_app&utm_medium=shop_app_share&utm_campaign=share_product&link_alias=b6vsR0bxSMOFC",
+      "title": "shop.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "https://cdn.shopify.com/s/files/1/1662/0583/files/1_5e27c23c-eacb-4538-bdab-568ad36f003b.jpg?v=1792186090",
+      "sourceDomain": "shop.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T20:08:31.897Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T20:08:31.897Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T20:08:31.897Z",
+      "updatedAt": "2026-12-08T20:08:31.897Z"
+    },
     {
       "id": "4860b32f-bf3c-41e5-9488-75b082f685e1",
       "url": "https://www.tcgplayer.com/product/704143/pokemon-me-30th-celebration-30th-celebration-elite-trainer-box?srsltid=AY6E960gn9ydddxekWm1Qoeh09OfdMyoj5RKnyHxL5dt_ngoTwvnj_EP&Language=English",
