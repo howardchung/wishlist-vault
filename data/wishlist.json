@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:33:26.274Z",
+  "updatedAt": "2026-12-08T07:41:01.939Z",
   "items": [
     {
       "id": "da915578-b3a2-4b6e-86b7-b21f143d1888",
@@ -46,7 +46,7 @@
       "title": "1001MOONS Where’s the Elephant Slide Series Figures｜POP MART US Official",
       "titlePlaceholder": false,
       "description": "1001MOONS Where’s the Elephant Slide Series Figures from the 1001MOONS Where’s the Elephant Slide series measures 8–13 cm / 3.15–5.12 inches; 6–10 cm / 2.36–3.94 inches. It is crafted from PVC, ABS, and electronic components. Officially launched on POP MART US on November 27, 2025 at 6: 00 PM (PST). Visit our official store to check full specs and shop authentic collectibles.",
-      "price": 29.99,
+      "price": 19.99,
       "currency": "USD",
       "category": "Other",
       "autoCategory": "Other",
@@ -72,8 +72,9 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:29:39.736Z",
-      "updatedAt": "2026-12-08T07:29:55.480Z",
-      "enrichmentError": null
+      "updatedAt": "2026-12-08T07:41:00.100Z",
+      "enrichmentError": null,
+      "manualCategory": false
     },
     {
       "id": "4ac264cc-e973-476c-83f2-9adb2353f1b6",
