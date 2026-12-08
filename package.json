@@ -1,7 +1,7 @@
 {
   "name": "wishlist-vault",
   "version": "2.0.0",
-  "description": "Static PWA wishlist backed by a private GitHub repo and GitHub Actions for automatic metadata/image archiving and categorization.",
+  "description": "Static PWA wishlist backed by GitHub and GitHub Actions, grouped by website with archived descriptions, prices, and photos.",
   "type": "module",
   "scripts": {
     "bot:enrich": "node scripts/wishlist-bot.js --mode enrich",

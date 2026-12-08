@@ -1,4 +1,3 @@
-import { CATEGORIES, categorizeItem } from './categorizer.js';
 import { createGitHubClient } from './github-client.js';
 
 const STORAGE_KEY = 'wishlist_vault_gh_config_v1';
@@ -7,7 +6,7 @@ const state = {
   client: null,
   config: null,
   allItems: [],
-  activeCategory: 'All',
+  activeWebsite: 'All',
   search: '',
   statusFilter: 'all',
   sort: 'newest',
@@ -57,7 +56,6 @@ const els = {
   fPrice: document.getElementById('fPrice'),
   fCurrency: document.getElementById('fCurrency'),
   fDescription: document.getElementById('fDescription'),
-  fCategory: document.getElementById('fCategory'),
   fNotes: document.getElementById('fNotes'),
   fAutoEnrich: document.getElementById('fAutoEnrich'),
   fRewardEligible: document.getElementById('fRewardEligible'),
@@ -68,7 +66,7 @@ const els = {
   statValue: document.getElementById('statValue'),
   statPurchased: document.getElementById('statPurchased'),
   statRemoved: document.getElementById('statRemoved'),
-  categoryPills: document.getElementById('categoryPills'),
+  websitePills: document.getElementById('websitePills'),
   searchInput: document.getElementById('searchInput'),
   statusFilter: document.getElementById('statusFilter'),
   sortSelect: document.getElementById('sortSelect'),
@@ -97,12 +95,10 @@ const els = {
   editPrice: document.getElementById('editPrice'),
   editCurrency: document.getElementById('editCurrency'),
   editStatus: document.getElementById('editStatus'),
-  editCategory: document.getElementById('editCategory'),
   editDescription: document.getElementById('editDescription'),
   editNotes: document.getElementById('editNotes'),
   editRewardEligible: document.getElementById('editRewardEligible'),
   editSnapshotInfo: document.getElementById('editSnapshotInfo'),
-  reCategorizeBtn: document.getElementById('reCategorizeBtn'),
   reEnrichBtn: document.getElementById('reEnrichBtn'),
 
   toast: document.getElementById('toast'),
@@ -162,22 +158,29 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
-function populateCategorySelects() {
-  const autoOption = '<option value="auto">Auto-detect</option>';
-  const catOptions = CATEGORIES.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
-  els.fCategory.innerHTML = autoOption + catOptions;
-  els.editCategory.innerHTML = catOptions;
+function getWebsite(item) {
+  let host = item?.sourceDomain || '';
+  if (!host && item?.url) {
+    try {
+      host = new URL(item.url).hostname;
+    } catch {
+      host = '';
+    }
+  }
+  const normalized = String(host).replace(/^(www\.|m\.)/i, '').toLowerCase().trim();
+  return normalized || 'Other';
 }
 
 function computeStats(items) {
-  const categories = {};
+  const websites = {};
   const totalsByCurrency = {};
   let wantedCount = 0;
   let purchasedCount = 0;
   let removedCount = 0;
 
   for (const item of items) {
-    categories[item.category] = (categories[item.category] || 0) + 1;
+    const site = getWebsite(item);
+    websites[site] = (websites[site] || 0) + 1;
     if (item.status === 'purchased') purchasedCount++;
     else wantedCount++;
     if (item.linkStatus === 'removed') removedCount++;
@@ -186,13 +189,13 @@ function computeStats(items) {
       totalsByCurrency[cur] = (totalsByCurrency[cur] || 0) + Number(item.price);
     }
   }
-  return { totalItems: items.length, wantedCount, purchasedCount, removedCount, categories, totalsByCurrency };
+  return { totalItems: items.length, wantedCount, purchasedCount, removedCount, websites, totalsByCurrency };
 }
 
 function getFilteredItems() {
   let list = state.allItems.slice();
-  if (state.activeCategory !== 'All') {
-    list = list.filter((i) => i.category === state.activeCategory);
+  if (state.activeWebsite !== 'All') {
+    list = list.filter((i) => getWebsite(i) === state.activeWebsite);
   }
   if (state.statusFilter === 'wanted' || state.statusFilter === 'purchased') {
     list = list.filter((i) => i.status === state.statusFilter);
@@ -207,8 +210,7 @@ function getFilteredItems() {
       (i.title || '').toLowerCase().includes(q) ||
       (i.description || '').toLowerCase().includes(q) ||
       (i.notes || '').toLowerCase().includes(q) ||
-      (i.sourceDomain || '').toLowerCase().includes(q) ||
-      (i.category || '').toLowerCase().includes(q)
+      getWebsite(i).includes(q)
     );
   }
 
@@ -233,6 +235,75 @@ function getFilteredItems() {
   return list;
 }
 
+function renderItemCard(item) {
+  const site = getWebsite(item);
+  const priceText = formatPrice(item.price, item.currency);
+  const statusPill = item.needsEnrichment
+    ? `<span class="link-pill link-pill-enriching">Fetching via GitHub Action...</span>`
+    : item.linkStatus === 'removed'
+      ? `<span class="link-pill link-pill-removed" title="Original listing returned 404/Gone. Your saved snapshot is safe.">Listing removed · Snapshot preserved</span>`
+      : item.linkStatus === 'live'
+        ? `<span class="link-pill link-pill-live">Live</span>`
+        : `<span class="link-pill link-pill-unknown">Archived</span>`;
+
+  const localPreview = state.pendingUploads.get(item.id)?.previewUrl;
+  const mediaHtml = localPreview
+    ? `<img src="${escapeHtml(localPreview)}" alt="${escapeHtml(item.title)}" />`
+    : item.imagePath
+      ? `<img data-repo-image="${escapeHtml(item.imagePath)}" alt="${escapeHtml(item.title)}" class="hidden" /><div class="item-media-fallback"><span>Loading photo...</span></div>`
+      : `<div class="item-media-fallback"><span>${escapeHtml(site)}</span></div>`;
+
+  return `
+    <article class="item-card ${item.status === 'purchased' ? 'is-purchased' : ''}" data-id="${escapeHtml(item.id)}">
+      <div class="item-media">
+        ${mediaHtml}
+        <div class="item-badges">
+          <span class="badge badge-category">${escapeHtml(site)}</span>
+          <div class="item-badges-right">
+            ${item.rewardEligible ? '<span class="badge badge-reward">★ Reward</span>' : ''}
+            ${item.status === 'purchased' ? '<span class="badge badge-purchased">Purchased</span>' : ''}
+          </div>
+        </div>
+      </div>
+
+      <div class="item-body">
+        <div class="item-top">
+          <h3 class="item-title">${escapeHtml(item.title)}</h3>
+          <span class="item-price ${priceText ? '' : 'no-price'}">${priceText ? escapeHtml(priceText) : 'No price'}</span>
+        </div>
+
+        ${item.description ? `<p class="item-description">${escapeHtml(item.description)}</p>` : ''}
+        ${item.notes ? `<p class="item-notes">${escapeHtml(item.notes)}</p>` : ''}
+
+        <div class="item-meta">
+          <span>${escapeHtml(site)} · ${formatDate(item.createdAt)}</span>
+          ${statusPill}
+        </div>
+      </div>
+
+      <div class="item-actions">
+        <div class="item-actions-group">
+          <a class="icon-action" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Open Link ↗</a>
+        </div>
+        ${
+          state.client?.canWrite
+            ? `<div class="item-actions-group">
+                <button class="icon-action ${item.rewardEligible ? 'is-active-reward' : ''}" data-action="toggle-reward" data-id="${escapeHtml(item.id)}" title="Toggle reward eligibility" aria-pressed="${item.rewardEligible ? 'true' : 'false'}">
+                  ${item.rewardEligible ? '★ Reward' : '☆ Reward'}
+                </button>
+                <button class="icon-action" data-action="toggle-status" data-id="${escapeHtml(item.id)}">
+                  ${item.status === 'purchased' ? 'Unmark' : 'Bought'}
+                </button>
+                <button class="icon-action" data-action="edit" data-id="${escapeHtml(item.id)}">Edit</button>
+                <button class="icon-action danger" data-action="delete" data-id="${escapeHtml(item.id)}">Delete</button>
+              </div>`
+            : ''
+        }
+      </div>
+    </article>
+  `;
+}
+
 function renderAll() {
   const stats = computeStats(state.allItems);
   els.statTotal.textContent = String(stats.totalItems);
@@ -244,17 +315,21 @@ function renderAll() {
     ? currencies.map(([cur, amt]) => formatPrice(amt, cur)).join(' + ')
     : '$0.00';
 
-  const visibleCats = ['All', ...CATEGORIES.filter((c) => (stats.categories[c] || 0) > 0)];
-  if (state.activeCategory !== 'All' && !visibleCats.includes(state.activeCategory)) {
-    state.activeCategory = 'All';
+  const sortedSites = Object.keys(stats.websites).sort((a, b) => {
+    const diff = (stats.websites[b] || 0) - (stats.websites[a] || 0);
+    return diff !== 0 ? diff : a.localeCompare(b);
+  });
+  const visibleSites = ['All', ...sortedSites];
+  if (state.activeWebsite !== 'All' && !visibleSites.includes(state.activeWebsite)) {
+    state.activeWebsite = 'All';
   }
-  els.categoryPills.innerHTML = visibleCats
-    .map((cat) => {
-      const count = cat === 'All' ? stats.totalItems : stats.categories[cat] || 0;
-      const active = state.activeCategory === cat ? 'active' : '';
+  els.websitePills.innerHTML = visibleSites
+    .map((site) => {
+      const count = site === 'All' ? stats.totalItems : stats.websites[site] || 0;
+      const active = state.activeWebsite === site ? 'active' : '';
       return `
-        <button class="pill ${active}" data-category="${escapeHtml(cat)}" role="tab" aria-selected="${active ? 'true' : 'false'}">
-          <span>${escapeHtml(cat)}</span>
+        <button class="pill ${active}" data-website="${escapeHtml(site)}" role="tab" aria-selected="${active ? 'true' : 'false'}">
+          <span>${escapeHtml(site)}</span>
           <span class="pill-count">${count}</span>
         </button>
       `;
@@ -265,81 +340,56 @@ function renderAll() {
   if (items.length === 0) {
     els.itemsGrid.innerHTML = '';
     els.emptyState.classList.remove('hidden');
-    const hasFilters = state.activeCategory !== 'All' || state.search.trim() || state.statusFilter !== 'all';
+    const hasFilters = state.activeWebsite !== 'All' || state.search.trim() || state.statusFilter !== 'all';
     els.emptyTitle.textContent = hasFilters ? 'No matching items' : 'Your vault is empty';
     els.emptyMessage.textContent = hasFilters
-      ? 'Try clearing your search or switching category filters.'
-      : 'Paste any product link above — GitHub Actions will automatically archive its description, price, and photo into your private repo and categorize it by type.';
+      ? 'Try clearing your search or switching website filters.'
+      : 'Paste any product link above — GitHub Actions will automatically archive its description, price, and photo into your repo and group it by website.';
     return;
   }
 
   els.emptyState.classList.add('hidden');
-  els.itemsGrid.innerHTML = items
-    .map((item) => {
-      const priceText = formatPrice(item.price, item.currency);
-      const statusPill = item.needsEnrichment
-        ? `<span class="link-pill link-pill-enriching">Fetching via GitHub Action...</span>`
-        : item.linkStatus === 'removed'
-          ? `<span class="link-pill link-pill-removed" title="Original listing returned 404/Gone. Your saved snapshot is safe.">Listing removed · Snapshot preserved</span>`
-          : item.linkStatus === 'live'
-            ? `<span class="link-pill link-pill-live">Live</span>`
-            : `<span class="link-pill link-pill-unknown">Archived</span>`;
 
-      const localPreview = state.pendingUploads.get(item.id)?.previewUrl;
-      const mediaHtml = localPreview
-        ? `<img src="${escapeHtml(localPreview)}" alt="${escapeHtml(item.title)}" />`
-        : item.imagePath
-          ? `<img data-repo-image="${escapeHtml(item.imagePath)}" alt="${escapeHtml(item.title)}" class="hidden" /><div class="item-media-fallback"><span>Loading photo...</span></div>`
-          : `<div class="item-media-fallback"><span>${escapeHtml(item.category)}</span></div>`;
+  // Group filtered items by website
+  const grouped = new Map();
+  for (const item of items) {
+    const site = getWebsite(item);
+    if (!grouped.has(site)) grouped.set(site, []);
+    grouped.get(site).push(item);
+  }
+
+  const orderedGroups = [...grouped.entries()].sort((a, b) => {
+    const diff = b[1].length - a[1].length;
+    return diff !== 0 ? diff : a[0].localeCompare(b[0]);
+  });
+
+  els.itemsGrid.innerHTML = orderedGroups
+    .map(([site, groupItems]) => {
+      const groupTotals = {};
+      for (const it of groupItems) {
+        if (it.price !== null && it.price !== undefined && it.status !== 'purchased') {
+          const cur = it.currency || 'USD';
+          groupTotals[cur] = (groupTotals[cur] || 0) + Number(it.price);
+        }
+      }
+      const subtotalEntries = Object.entries(groupTotals);
+      const subtotalText = subtotalEntries.length
+        ? subtotalEntries.map(([cur, amt]) => formatPrice(amt, cur)).join(' + ')
+        : '';
 
       return `
-        <article class="item-card ${item.status === 'purchased' ? 'is-purchased' : ''}" data-id="${escapeHtml(item.id)}">
-          <div class="item-media">
-            ${mediaHtml}
-            <div class="item-badges">
-              <span class="badge badge-category">${escapeHtml(item.category)}</span>
-              <div class="item-badges-right">
-                ${item.rewardEligible ? '<span class="badge badge-reward">★ Reward</span>' : ''}
-                ${item.status === 'purchased' ? '<span class="badge badge-purchased">Purchased</span>' : ''}
-              </div>
+        <section class="website-group" aria-label="${escapeHtml(site)}">
+          <div class="website-group-header">
+            <div class="website-group-title">
+              <h2>${escapeHtml(site)}</h2>
+              <span class="website-group-count">${groupItems.length} item${groupItems.length === 1 ? '' : 's'}</span>
             </div>
+            ${subtotalText ? `<span class="website-group-subtotal">${escapeHtml(subtotalText)}</span>` : ''}
           </div>
-
-          <div class="item-body">
-            <div class="item-top">
-              <h3 class="item-title">${escapeHtml(item.title)}</h3>
-              <span class="item-price ${priceText ? '' : 'no-price'}">${priceText ? escapeHtml(priceText) : 'No price'}</span>
-            </div>
-
-            ${item.description ? `<p class="item-description">${escapeHtml(item.description)}</p>` : ''}
-            ${item.notes ? `<p class="item-notes">${escapeHtml(item.notes)}</p>` : ''}
-
-            <div class="item-meta">
-              <span>${escapeHtml(item.sourceDomain || 'Saved link')} · ${formatDate(item.createdAt)}</span>
-              ${statusPill}
-            </div>
+          <div class="items-grid">
+            ${groupItems.map(renderItemCard).join('')}
           </div>
-
-          <div class="item-actions">
-            <div class="item-actions-group">
-              <a class="icon-action" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Open Link ↗</a>
-            </div>
-            ${
-              state.client?.canWrite
-                ? `<div class="item-actions-group">
-                    <button class="icon-action ${item.rewardEligible ? 'is-active-reward' : ''}" data-action="toggle-reward" data-id="${escapeHtml(item.id)}" title="Toggle reward eligibility" aria-pressed="${item.rewardEligible ? 'true' : 'false'}">
-                      ${item.rewardEligible ? '★ Reward' : '☆ Reward'}
-                    </button>
-                    <button class="icon-action" data-action="toggle-status" data-id="${escapeHtml(item.id)}">
-                      ${item.status === 'purchased' ? 'Unmark' : 'Bought'}
-                    </button>
-                    <button class="icon-action" data-action="edit" data-id="${escapeHtml(item.id)}">Edit</button>
-                    <button class="icon-action danger" data-action="delete" data-id="${escapeHtml(item.id)}">Delete</button>
-                  </div>`
-                : ''
-            }
-          </div>
-        </article>
+        </section>
       `;
     })
     .join('');
@@ -642,21 +692,15 @@ function applyPendingShareData() {
     els.clearStagedImgBtn.classList.remove('hidden');
   }
 
-  const autoCat = categorizeItem({
-    title: incoming.title || '',
-    description: incoming.description || '',
-    url: incoming.addUrl || '',
-  });
-  els.fCategory.value = autoCat.category !== 'Other' ? autoCat.category : 'auto';
   els.fAutoEnrich.checked = true;
   els.detailsForm.classList.remove('hidden');
   els.urlInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
   showToast('Item details pre-filled — review and click Save to Vault');
 }
 
-function createWishlistItem({ url: rawUrl, title, description, price, currency, category, notes, autoEnrich, rewardEligible }) {
+function createWishlistItem({ url: rawUrl, title, description, price, currency, notes, autoEnrich, rewardEligible }) {
   const url = normalizeUrl(rawUrl);
-  const domain = new URL(url).hostname.replace(/^www\./, '');
+  const domain = new URL(url).hostname.replace(/^(www\.|m\.)/i, '').toLowerCase();
   const id = crypto.randomUUID();
   const now = new Date().toISOString();
 
@@ -674,15 +718,6 @@ function createWishlistItem({ url: rawUrl, title, description, price, currency, 
     els.imageFileInput.value = '';
   }
 
-  const autoCat = categorizeItem({
-    title: title || '',
-    description: description || '',
-    url,
-    sourceDomain: domain,
-  });
-
-  const isManualCat = category && category !== 'auto' && CATEGORIES.includes(category);
-  const chosenCategory = isManualCat ? category : autoCat.category;
   const hasTitle = Boolean(title && title.trim());
 
   const remoteImageUrl = state.stagedRemoteImageUrl || null;
@@ -701,10 +736,6 @@ function createWishlistItem({ url: rawUrl, title, description, price, currency, 
     description: (description || '').trim(),
     price: price !== '' && price !== null && price !== undefined ? Number(price) : null,
     currency: currency || 'USD',
-    category: chosenCategory,
-    autoCategory: autoCat.category,
-    manualCategory: isManualCat,
-    categoryReason: autoCat.reason,
     imagePath: null,
     originalImageUrl: remoteImageUrl,
     sourceDomain: domain,
@@ -835,7 +866,6 @@ els.detailsForm.addEventListener('submit', (e) => {
       description: els.fDescription.value,
       price: els.fPrice.value,
       currency: els.fCurrency.value,
-      category: els.fCategory.value,
       notes: els.fNotes.value,
       autoEnrich: els.fAutoEnrich.checked,
       rewardEligible: els.fRewardEligible.checked,
@@ -898,10 +928,10 @@ els.exportBtn.addEventListener('click', () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });
 
-els.categoryPills.addEventListener('click', (e) => {
-  const btn = e.target.closest('[data-category]');
+els.websitePills.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-website]');
   if (!btn) return;
-  state.activeCategory = btn.dataset.category;
+  state.activeWebsite = btn.dataset.website;
   renderAll();
 });
 
@@ -967,17 +997,16 @@ function openEditModal(item) {
   els.editPrice.value = item.price !== null && item.price !== undefined ? item.price : '';
   els.editCurrency.value = item.currency || 'USD';
   els.editStatus.value = item.status || 'wanted';
-  els.editCategory.value = item.category || 'Other';
   els.editDescription.value = item.description || '';
   els.editNotes.value = item.notes || '';
   els.editRewardEligible.checked = Boolean(item.rewardEligible);
 
   els.editSnapshotInfo.innerHTML = `
+    <div><strong>Website:</strong> ${escapeHtml(getWebsite(item))}</div>
     <div><strong>Original URL:</strong> <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.url)}</a></div>
     <div><strong>Saved on:</strong> ${formatDate(item.createdAt)}</div>
     <div><strong>Link Status:</strong> ${escapeHtml(item.linkStatus || 'unknown')} (checked ${formatDate(item.lastCheckedAt)})</div>
     <div><strong>Archived Image:</strong> ${item.imagePath ? escapeHtml(item.imagePath) : 'None'}</div>
-    <div><strong>Auto-Categorization:</strong> ${escapeHtml(item.autoCategory || item.category)}${item.categoryReason ? ` (${escapeHtml(item.categoryReason)})` : ''}</div>
   `;
   els.editModal.classList.remove('hidden');
 }
@@ -990,20 +1019,6 @@ els.closeModalBtn.addEventListener('click', closeEditModal);
 els.cancelEditBtn.addEventListener('click', closeEditModal);
 els.editModal.addEventListener('click', (e) => {
   if (e.target === els.editModal) closeEditModal();
-});
-
-els.reCategorizeBtn.addEventListener('click', () => {
-  const item = state.allItems.find((i) => i.id === els.editId.value);
-  const autoCat = categorizeItem({
-    title: els.editTitle.value,
-    description: els.editDescription.value,
-    url: item?.url || '',
-    sourceDomain: item?.sourceDomain || '',
-    schemaCategory: item?.snapshotMeta?.schemaCategory || '',
-    schemaType: item?.snapshotMeta?.schemaType || '',
-  });
-  els.editCategory.value = autoCat.category;
-  showToast(`Suggested: ${autoCat.category} (${autoCat.reason})`);
 });
 
 els.reEnrichBtn.addEventListener('click', () => {
@@ -1030,8 +1045,6 @@ els.editForm.addEventListener('submit', (e) => {
           description: els.editDescription.value.trim(),
           price: els.editPrice.value === '' ? null : Number(els.editPrice.value),
           currency: els.editCurrency.value,
-          category: els.editCategory.value,
-          manualCategory: els.editCategory.value !== i.autoCategory,
           status: els.editStatus.value,
           rewardEligible: els.editRewardEligible.checked,
           notes: els.editNotes.value.trim(),
@@ -1092,7 +1105,6 @@ function detectRepoFromLocation() {
 
 // Boot
 function init() {
-  populateCategorySelects();
   state.pendingShareData = readIncomingShareParams();
   const saved = loadConfig();
   const detected = detectRepoFromLocation();

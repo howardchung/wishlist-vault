@@ -1,11 +1,10 @@
-const CACHE_NAME = 'wishlist-vault-pwa-v10';
+const CACHE_NAME = 'wishlist-vault-pwa-v11';
 const SHELL_ASSETS = [
   './',
   './index.html',
   './styles.css',
   './app.js',
   './github-client.js',
-  './categorizer.js',
   './manifest.json',
   './icon.svg',
 ];

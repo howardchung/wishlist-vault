@@ -1,7 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { categorizeItem, CATEGORIES } from '../public/categorizer.js';
 import {
   fetchAndExtract,
   fetchImageBuffer,
@@ -78,10 +77,11 @@ export async function runWishlistBot({
       }
 
       const now = new Date().toISOString();
-      const domain = extracted.sourceDomain || item.sourceDomain || '';
+      const rawDomain = extracted.sourceDomain || item.sourceDomain || '';
+      const domain = rawDomain.replace(/^(www\.|m\.)/i, '').toLowerCase();
 
       // Respect any manual title/description/price the user already typed
-      const hasCustomTitle = item.title && item.title !== domain && item.title !== item.url && !item.titlePlaceholder;
+      const hasCustomTitle = item.title && item.title !== domain && item.title !== item.sourceDomain && item.title !== item.url && !item.titlePlaceholder;
       const title = hasCustomTitle ? item.title : (extracted.title || item.title || domain || item.url);
       const description = item.description ? item.description : (extracted.description || '');
       const price = item.price !== null && item.price !== undefined ? item.price : (extracted.price ?? null);
@@ -102,27 +102,12 @@ export async function runWishlistBot({
         }
       }
 
-      const autoCat = categorizeItem({
-        title,
-        description,
-        url: item.url,
-        sourceDomain: domain,
-        schemaCategory: extracted.schemaCategory || '',
-        schemaType: extracted.schemaType || '',
-      });
-
-      const keepManualCategory = item.manualCategory && CATEGORIES.includes(item.category);
-      const category = keepManualCategory ? item.category : autoCat.category;
-
       item.title = title;
       item.titlePlaceholder = false;
       item.description = description;
       item.price = price;
       item.currency = currency;
       item.sourceDomain = domain;
-      item.category = category;
-      item.autoCategory = autoCat.category;
-      item.categoryReason = autoCat.reason;
       item.imagePath = imagePath;
       item.originalImageUrl = originalImageUrl;
       item.linkStatus = extracted.linkStatus || item.linkStatus || 'unknown';

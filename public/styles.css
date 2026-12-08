@@ -561,7 +561,58 @@ textarea:focus {
   min-width: 170px;
 }
 
-/* Items Grid */
+/* Website Groups & Items Grid */
+.website-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.website-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.website-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.website-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.website-group-title h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.website-group-count {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  border: 1px solid var(--border);
+}
+
+.website-group-subtotal {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
 .items-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));

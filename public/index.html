@@ -7,7 +7,7 @@
   <title>Wishlist Vault — Persistent Item Wishlist</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css?v=10" />
+  <link rel="stylesheet" href="./styles.css?v=11" />
 </head>
 <body>
   <div class="app-shell">
@@ -143,19 +143,10 @@
                 <textarea id="fDescription" rows="2" placeholder="Leave blank for GitHub Actions to fetch..."></textarea>
               </label>
 
-              <div class="field-row">
-                <label class="field flex-1">
-                  <span class="label-inline">
-                    Category
-                    <span class="auto-badge">Auto</span>
-                  </span>
-                  <select id="fCategory"></select>
-                </label>
-                <label class="field flex-1">
-                  <span>Personal Notes (optional)</span>
-                  <input id="fNotes" type="text" placeholder="Color, size, gift idea..." />
-                </label>
-              </div>
+              <label class="field">
+                <span>Personal Notes (optional)</span>
+                <input id="fNotes" type="text" placeholder="Color, size, gift idea..." />
+              </label>
 
               <div class="checkbox-row">
                 <label class="checkbox-field">
@@ -199,11 +190,11 @@
 
       <!-- Filters & Search -->
       <section class="controls-section">
-        <div id="categoryPills" class="category-pills" role="tablist" aria-label="Filter by category"></div>
+        <div id="websitePills" class="category-pills" role="tablist" aria-label="Filter by website"></div>
 
         <div class="toolbar">
           <div class="search-wrap">
-            <input id="searchInput" type="search" placeholder="Search title, description, notes, or store..." />
+            <input id="searchInput" type="search" placeholder="Search title, description, notes, or website..." />
           </div>
           <select id="statusFilter" aria-label="Filter by status">
             <option value="all">All Items</option>
@@ -222,8 +213,8 @@
         </div>
       </section>
 
-      <!-- Items Grid -->
-      <section id="itemsGrid" class="items-grid" aria-live="polite"></section>
+      <!-- Grouped Items by Website -->
+      <section id="itemsGrid" class="website-groups" aria-live="polite"></section>
 
       <!-- Empty State -->
       <section id="emptyState" class="empty-state hidden">
@@ -233,7 +224,7 @@
           </svg>
         </div>
         <h2 id="emptyTitle">Your vault is empty</h2>
-        <p id="emptyMessage">Paste any product link above — GitHub Actions will automatically archive its description, price, and photo into your private repo and categorize it by type.</p>
+        <p id="emptyMessage">Paste any product link above — GitHub Actions will automatically archive its description, price, and photo into your repo and group it by website.</p>
       </section>
     </main>
   </div>
@@ -313,13 +304,6 @@
           </label>
         </div>
         <label class="field">
-          <span class="label-inline">
-            Category
-            <button type="button" id="reCategorizeBtn" class="link-btn">Re-run Auto-Categorize</button>
-          </span>
-          <select id="editCategory"></select>
-        </label>
-        <label class="field">
           <span>Description</span>
           <textarea id="editDescription" rows="3"></textarea>
         </label>
@@ -368,6 +352,6 @@
 
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script type="module" src="./app.js?v=10"></script>
+  <script type="module" src="./app.js?v=11"></script>
 </body>
 </html>

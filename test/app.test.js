@@ -4,7 +4,6 @@ import http from 'node:http';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { categorizeItem } from '../public/categorizer.js';
 import { createGitHubClient } from '../public/github-client.js';
 import { extractMetadataFromHtml, parsePriceValue } from '../src/scraper.js';
 import { runWishlistBot } from '../scripts/wishlist-bot.js';
@@ -14,57 +13,6 @@ const TINY_PNG = Buffer.from(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=',
   'base64'
 );
-
-test('categorizeItem classifies diverse item types automatically', () => {
-  const cases = [
-    {
-      input: { title: 'Sony WH-1000XM5 Wireless Noise-Cancelling Headphones', url: 'https://sony.com/headphones' },
-      expected: 'Electronics & Tech',
-    },
-    {
-      input: { title: 'Fellow Stagg EKG Electric Pour-Over Kettle', description: 'Precision temperature gooseneck kettle for coffee', url: 'https://fellowproducts.com/products/stagg-ekg' },
-      expected: 'Kitchen & Dining',
-    },
-    {
-      input: { title: 'Merino Wool Crewneck Sweater', description: 'Soft knit sweater in navy', url: 'https://everlane.com/sweaters/merino' },
-      expected: 'Clothing & Apparel',
-    },
-    {
-      input: { title: 'Designing Data-Intensive Applications (Hardcover)', schemaType: 'Book', url: 'https://bookshop.org/p/books/ddia' },
-      expected: 'Books & Media',
-    },
-    {
-      input: { title: 'Nike Pegasus 41 Running Shoes', url: 'https://nike.com/t/pegasus-41' },
-      expected: 'Shoes & Accessories',
-    },
-    {
-      input: { title: 'Osprey Ultralight 2-Person Camping Tent', description: 'Lightweight backpacking and hiking tent', url: 'https://rei.com/product/tent' },
-      expected: 'Sports & Outdoors',
-    },
-    {
-      input: { title: 'The Ordinary Niacinamide 10% Skincare Serum', url: 'https://sephora.com/product/serum' },
-      expected: 'Beauty & Personal Care',
-    },
-    {
-      input: { title: 'Elden Ring Shadow of the Erdtree', schemaType: 'VideoGame', url: 'https://store.steampowered.com/app/1245620' },
-      expected: 'Gaming & Hobbies',
-    },
-    {
-      input: { title: 'Mid-Century Walnut Bookshelf & Floor Lamp', url: 'https://westelm.com/products/bookshelf' },
-      expected: 'Home & Living',
-    },
-    {
-      input: { title: 'Ceremonial Grade Uji Matcha Tea Tin', description: 'Single-origin Japanese green tea powder', url: 'https://example.com/matcha' },
-      expected: 'Food & Drink',
-    },
-  ];
-
-  for (const { input, expected } of cases) {
-    const res = categorizeItem(input);
-    assert.equal(res.category, expected, `Expected "${input.title}" -> ${expected}, got ${res.category}`);
-    assert.ok(res.confidence > 0);
-  }
-});
 
 test('parsePriceValue and extractMetadataFromHtml parse JSON-LD product pages', () => {
   assert.equal(parsePriceValue('$199.95'), 199.95);
@@ -300,7 +248,7 @@ test('GitHub Actions wishlist-bot enriches new links and preserves snapshots whe
     let item = saved.items[0];
     assert.equal(item.title, 'Keychron Q1 Pro Mechanical Keyboard');
     assert.equal(item.price, 199);
-    assert.equal(item.category, 'Electronics & Tech');
+    assert.equal(item.sourceDomain, '127.0.0.1');
     assert.equal(item.needsEnrichment, false);
     assert.equal(item.linkStatus, 'live');
     assert.equal(item.imagePath, 'images/kb-1.png');
