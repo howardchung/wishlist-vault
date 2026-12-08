@@ -1,33 +1,41 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:46:13.229Z",
+  "updatedAt": "2026-12-08T07:46:24.264Z",
   "items": [
     {
       "id": "5f37c65f-5483-40dd-9085-51f697c1767b",
       "url": "https://www.lego.com/en-us/product/cozy-plants-10371",
       "title": "lego.com",
-      "titlePlaceholder": true,
+      "titlePlaceholder": false,
       "description": "",
       "price": null,
       "currency": "USD",
       "category": "Gaming & Hobbies",
       "autoCategory": "Gaming & Hobbies",
-      "categoryReason": "Matched domain:lego.com",
+      "categoryReason": "Matched domain:lego.com, lego",
       "imagePath": null,
       "originalImageUrl": null,
       "sourceDomain": "lego.com",
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:46:11.417Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2026-12-08T07:46:24.241Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:46:11.417Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T07:46:24.241Z",
+        "imageArchived": false,
+        "fetchedAt": "2026-12-08T07:46:24.241Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.lego.com/en-us/product/cozy-plants-10371",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-08T07:46:11.417Z",
-      "updatedAt": "2026-12-08T07:46:11.417Z"
+      "updatedAt": "2026-12-08T07:46:24.241Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "e298f099-923d-45c5-8993-b47f5153a1e4",
