@@ -1,30 +1,42 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:05:48.863Z",
+  "updatedAt": "2026-12-08T08:05:57.563Z",
   "items": [
     {
       "id": "fac56a5c-03a6-4e2a-9437-fa8de0f8f5db",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-gemstone-volume-6-cbb6c-booster-box-simplified-chinese",
-      "title": "pokeunlimited.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Pokémon TCG: Gemstone Volume.6 Booster Box CBB6C - Simplified Chinese",
+      "titlePlaceholder": false,
+      "description": "Pokémon Gem Pack Vol. 6 Booster Box The Pokémon TCG Gemstone Volume 6 CBB6C Booster Box is a factory-sealed Simplified Chinese release, officially named Pokémon Gem Pack Vol. 6 in mainland China. Each box contains 18 booster packs with four randomized foil cards per pack. Gemstone Volume 6 features varied collectible treatments, including attribute-pattern foil, Master Ball-pattern foil, Gem Pack logo gold-stamped foil, and illustration-art foil cards. Specific cards and treatments are not guaranteed in any pack or box. Product Details: Brand / Manufacturer: The Pokémon Company Release Date: August 7, 2026 Set Code: CBB6C Language: Simplified Chinese Condition: Factory Sealed Contents: 18 Gemstone Volume 6 booster packs 4 cards per pack Purchase 20 boxes to receive a sealed case. Booster-pack contents are randomized, and specific Pokémon, cards, artwork, foil patterns, or rarities are not guaranteed. Duplicate cards may occur, and one booster box may not contain every card or treatment",
+      "price": 28.99,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/fac56a5c-03a6-4e2a-9437-fa8de0f8f5db.jpg",
+      "originalImageUrl": "https://pokeunlimited.com/cdn/shop/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-4336253.jpg?v=1793712608",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T08:05:47.242Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T08:05:57.530Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T08:05:47.242Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T08:05:57.530Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T08:05:57.530Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-gemstone-volume-6-cbb6c-booster-box-simplified-chinese",
+        "brand": "Pokemon China",
+        "schemaCategory": "Arts & Entertainment > Hobbies & Creative Arts > Collectibles > Collectible Trading Cards > Home > All Products > Pokémon TCG: Gemstone Volume.6 Booster Box CBB6C  - Simplified Chinese",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "All Products",
+          "Pokémon TCG: Gemstone Volume.6 Booster Box CBB6C  - Simplified Chinese"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T08:05:47.242Z",
-      "updatedAt": "2026-12-08T08:05:47.242Z"
+      "updatedAt": "2026-12-08T08:05:57.530Z",
+      "enrichmentError": null
     },
     {
       "id": "93ca22c7-0476-4f4b-a90d-43e083cbc9bf",
