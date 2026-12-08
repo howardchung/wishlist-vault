@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:10:41.197Z",
+  "updatedAt": "2026-12-08T08:11:05.375Z",
   "items": [
+    {
+      "id": "b6a23d57-99d3-4d1d-8bcb-95418371cedc",
+      "url": "https://www.tcgplayer.com/product/704189/pokemon-me-30th-celebration-30th-celebration-ditto-premium-collection?srsltid=AY6E9620CkgezosOvcR10EX2dffr454f34yMcxYjrNswGAIOWuAlyYMB&Language=English",
+      "title": "30th Celebration Ditto Premium Collection - ME: 30th Celebration - Pokemon",
+      "titlePlaceholder": false,
+      "description": "107 listings on TCGplayer for 30th Celebration Ditto Premium Collection - Pokemon - A Ditto Display for Every Day!\nNothing quite compares to the down-to-earth Ditto, and you can transform your celebration into something surprising with this collection commemorating 30 years of Pokémon! The delightfully colorful acrylic display can showcase the included Ditto promo card or spotlight a new favorite",
+      "price": 98,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704189_in_1000x1000.jpg",
+      "sourceDomain": "tcgplayer.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T08:11:04.059Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T08:11:04.059Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T08:11:04.059Z",
+      "updatedAt": "2026-12-08T08:11:04.059Z"
+    },
     {
       "id": "cf326b59-4007-46f4-a3d5-38aec45a10c2",
       "url": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night?srsltid=AY6E962ipFa5Rz6lTX_NORMoBHTu34J7G32_rKMY65sGtm9iYIV0VXAi&Language=English",
