@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:56:37.955Z",
+  "updatedAt": "2026-12-08T07:57:10.513Z",
   "items": [
+    {
+      "id": "35bf836f-f338-494c-bb8e-6b6a4c4ff87a",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese",
+      "title": "Pokémon TCG: The 30th Celebration - Day & Night Gift Box - Simplified",
+      "titlePlaceholder": false,
+      "description": "Buy Pokémon TCG: The 30th Celebration - Day & Night Gift Box - Simplified Chinese for only $174.99 at PokeUnlimited!",
+      "price": 218,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese-4919331.jpg?v=1793712547",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:57:08.410Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:57:08.410Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:57:08.410Z",
+      "updatedAt": "2026-12-08T07:57:08.410Z"
+    },
     {
       "id": "9c3a76c9-ee22-4b21-9b5e-2dc0b3e87b1d",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-black-thunder-rush-puzzle-refrigerator-magnet-set-simplified-chinese",
