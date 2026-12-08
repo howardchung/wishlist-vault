@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:11:27.883Z",
+  "updatedAt": "2026-12-08T08:12:43.301Z",
   "items": [
+    {
+      "id": "4860b32f-bf3c-41e5-9488-75b082f685e1",
+      "url": "https://www.tcgplayer.com/product/704143/pokemon-me-30th-celebration-30th-celebration-elite-trainer-box?srsltid=AY6E960gn9ydddxekWm1Qoeh09OfdMyoj5RKnyHxL5dt_ngoTwvnj_EP&Language=English",
+      "title": "30th Celebration Elite Trainer Box - ME: 30th Celebration - Pokemon",
+      "titlePlaceholder": false,
+      "description": "424 listings on TCGplayer for 30th Celebration Elite Trainer Box - Pokemon - Commemorate 30 years of joy with fan-favorite Pokémon spanning three dazzling decades! Celebrate this magnificent milestone with the mighty presences of Mewtwo ex and Mew ex, followed by a wealth of allies like Umbreon ex, Salamence ex, and Greninja ex. Plus, there are 30 reasons to honor Pikachu, as each booster pack con",
+      "price": 120,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_1000x1000.jpg",
+      "sourceDomain": "tcgplayer.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T08:12:42.061Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T08:12:42.061Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T08:12:42.061Z",
+      "updatedAt": "2026-12-08T08:12:42.061Z"
+    },
     {
       "id": "b6a23d57-99d3-4d1d-8bcb-95418371cedc",
       "url": "https://www.tcgplayer.com/product/704189/pokemon-me-30th-celebration-30th-celebration-ditto-premium-collection?srsltid=AY6E9620CkgezosOvcR10EX2dffr454f34yMcxYjrNswGAIOWuAlyYMB&Language=English",
