@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:46:47.873Z",
+  "updatedAt": "2026-12-08T07:46:56.811Z",
   "items": [
     {
       "id": "95f1de2b-6453-4501-93dc-b26040623827",
@@ -14,21 +14,29 @@
       "autoCategory": "Gaming & Hobbies",
       "manualCategory": true,
       "categoryReason": "Matched domain:lego.com, lego",
-      "imagePath": null,
+      "imagePath": "images/95f1de2b-6453-4501-93dc-b26040623827.jpg",
       "originalImageUrl": "https://www.lego.com/cdn/cs/set/assets/blta24fb4240d01af9c/blt94b7e5a40e9cda89-11511_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
       "sourceDomain": "lego.com",
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:46:46.450Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2026-12-08T07:46:56.718Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:46:46.450Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T07:46:56.718Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T07:46:56.718Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.lego.com/en-us/product/water-lilies-11511",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-08T07:46:46.450Z",
-      "updatedAt": "2026-12-08T07:46:46.450Z"
+      "updatedAt": "2026-12-08T07:46:56.718Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "5f37c65f-5483-40dd-9085-51f697c1767b",
