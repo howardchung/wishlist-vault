@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:29:55.739Z",
+  "updatedAt": "2026-12-08T07:30:24.505Z",
   "items": [
     {
       "id": "0321997a-5acd-48dd-a2ce-7fc7c4498b74",
@@ -35,41 +35,6 @@
       "notes": "",
       "createdAt": "2026-12-08T07:29:39.736Z",
       "updatedAt": "2026-12-08T07:29:55.480Z",
-      "enrichmentError": null
-    },
-    {
-      "id": "eb78b2cd-1631-4bcb-9e29-40b0362da1c9",
-      "url": "https://www.amazon.com/dp/B0054TWPNC?ref_=ppx_oui_title_mob_b_fed_asin_title_0_0",
-      "title": "Amazon.com: Nongshim Bowl Noodles Instant Ramen, Hot & Spicy, 3.03 Ounce (Pack of 12) | Spicy Beef Broth, Korean Ramyun Noodle Soup, Quick and Easy Meal, Microwavable Bowl, Ramen Toppings, Thin & Chewy Noodles : Grocery & Gourmet Food",
-      "titlePlaceholder": false,
-      "description": "Amazon.com: Nongshim Bowl Noodles Instant Ramen, Hot & Spicy, 3.03 Ounce (Pack of 12) | Spicy Beef Broth, Korean Ramyun Noodle Soup, Quick and Easy Meal, Microwavable Bowl, Ramen Toppings, Thin & Chewy Noodles : Grocery & Gourmet Food",
-      "price": 0.3,
-      "currency": "USD",
-      "category": "Food & Drink",
-      "autoCategory": "Food & Drink",
-      "categoryReason": "Matched ramen, gourmet",
-      "imagePath": null,
-      "originalImageUrl": null,
-      "sourceDomain": "amazon.com",
-      "status": "wanted",
-      "rewardEligible": false,
-      "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:26:26.839Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:26:26.839Z",
-        "imageArchived": false,
-        "fetchedAt": "2026-12-08T07:26:26.838Z",
-        "statusCode": 200,
-        "finalUrl": "https://www.amazon.com/dp/B0054TWPNC?ref_=ppx_oui_title_mob_b_fed_asin_title_0_0",
-        "brand": "",
-        "schemaCategory": "",
-        "schemaType": "",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-08T07:26:11.516Z",
-      "updatedAt": "2026-12-08T07:26:26.839Z",
       "enrichmentError": null
     },
     {
