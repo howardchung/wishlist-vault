@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:14:34.073Z",
+  "updatedAt": "2026-12-08T20:14:55.409Z",
   "items": [
     {
       "id": "11f775ca-1bca-4a8f-8689-a8a2c5029894",
@@ -10,21 +10,29 @@
       "description": "VIPO Miffy Christmas Plush Charm blind box . A 6-piece set featuring Miffy in festive holiday designs – ships Oct 2026. A must-have for fans!",
       "price": 23.5,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/11f775ca-1bca-4a8f-8689-a8a2c5029894.jpg",
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/01_b2055971-b866-45ed-acae-7fab08d2c3df.jpg?v=1789470497",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T20:14:32.777Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T20:14:55.340Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T20:14:32.777Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T20:14:55.340Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T20:14:55.340Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.myfunboxs.com/products/vipo-miffy-christmas-series-plush-charm-blind-box-pre-order?variant=47450401898671",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-08T20:14:32.777Z",
-      "updatedAt": "2026-12-08T20:14:32.777Z"
+      "updatedAt": "2026-12-08T20:14:55.340Z",
+      "enrichmentError": null
     },
     {
       "id": "74856efb-b978-4091-845e-3957de4b4ea7",
