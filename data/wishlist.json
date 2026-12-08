@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:14:55.409Z",
+  "updatedAt": "2026-12-08T20:15:16.590Z",
   "items": [
+    {
+      "id": "4e55c549-9fcc-44b6-830b-fe36a29a7611",
+      "url": "https://www.myfunboxs.com/products/pop-mart-dimoo-beaded-beaver-figure-hanging-card?_pos=1&_sid=539f50582&_ss=r",
+      "title": "POP MART DIMOO Beaded Beaver Figure Hanging Card",
+      "titlePlaceholder": false,
+      "description": "POP MART DIMOO Beaded Beaver limited hanging card. Pop Mart’s 1st carbon‑neutral collectible. Supports wildlife. Shop now.",
+      "price": 50.28,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/SKU_01_DIMOO.jpg?v=1777397430",
+      "sourceDomain": "myfunboxs.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T20:15:15.427Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T20:15:15.427Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T20:15:15.427Z",
+      "updatedAt": "2026-12-08T20:15:15.427Z"
+    },
     {
       "id": "11f775ca-1bca-4a8f-8689-a8a2c5029894",
       "url": "https://www.myfunboxs.com/products/vipo-miffy-christmas-series-plush-charm-blind-box-pre-order?variant=47450401898671",
