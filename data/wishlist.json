@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:00:16.990Z",
+  "updatedAt": "2026-12-08T08:00:25.535Z",
   "items": [
     {
       "id": "00ff40eb-894e-4a79-b302-78050e5e04c1",
@@ -10,21 +10,33 @@
       "description": "Shop the Pokémon Reward Turn CSV4C Jumbo Booster Box with six 20-card packs, six foils per pack, and Simplified Chinese cards from the Paldea set.",
       "price": 61,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/00ff40eb-894e-4a79-b302-78050e5e04c1.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-reward-turn-csv4c-jumbo-booster-box-simplified-chinese-2679291.jpg?v=1793712847",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T08:00:15.262Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T08:00:25.383Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T08:00:15.262Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T08:00:25.383Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T08:00:25.382Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-reward-turn-csv4c-jumbo-booster-box-simplified-chinese",
+        "brand": "Pokemon China",
+        "schemaCategory": "Arts & Entertainment > Hobbies & Creative Arts > Collectibles > Collectible Trading Cards > Home > All Products > Pokémon TCG Reward Turn CSV4C Jumbo Booster Box – Simplified Chinese",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "All Products",
+          "Pokémon TCG Reward Turn CSV4C Jumbo Booster Box – Simplified Chinese"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T08:00:15.262Z",
-      "updatedAt": "2026-12-08T08:00:15.262Z"
+      "updatedAt": "2026-12-08T08:00:25.383Z",
+      "enrichmentError": null
     },
     {
       "id": "27140ca1-1ddc-49e6-8b65-8da4d58cd418",
