@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:07:40.188Z",
+  "updatedAt": "2026-12-08T08:07:48.158Z",
   "items": [
     {
       "id": "1b9ca055-deda-42a3-994c-86824fcb38d6",
@@ -10,21 +10,32 @@
       "description": "Discover the Pop Mart: Pokémon - Choose Your Partner Series Figure Blind Box with one randomized figure from 9 regular designs and one possible special design.",
       "price": 15,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/1b9ca055-deda-42a3-994c-86824fcb38d6.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pop-mart-pokemon-choose-your-partner-series-figure-blind-box-8403562.jpg?v=1793712487",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T08:07:38.953Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T08:07:48.014Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T08:07:38.953Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T08:07:48.014Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T08:07:48.014Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/products/pop-mart-pokemon-choose-your-partner-series-figure-blind-box?_pos=7&_sid=c584c4eb2&_ss=r",
+        "brand": "Pop Mart",
+        "schemaCategory": "Toys & Games > Toys > Dolls, Playsets & Toy Figures > Home > Pop Mart: Pokémon - Choose Your Partner Series Figure Blind Box",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "Pop Mart: Pokémon - Choose Your Partner Series Figure Blind Box"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T08:07:38.953Z",
-      "updatedAt": "2026-12-08T08:07:38.953Z"
+      "updatedAt": "2026-12-08T08:07:48.014Z",
+      "enrichmentError": null
     },
     {
       "id": "bf16582a-f6df-486c-9037-26309f1dcaf5",
