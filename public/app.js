@@ -12,6 +12,8 @@ const state = {
   statusFilter: 'all',
   sort: 'newest',
   stagedImage: null, // { bytes: Uint8Array, ext: string, previewUrl: string }
+  stagedRemoteImageUrl: null,
+  pendingShareData: null,
   dirtyCount: 0,
   pendingUploads: new Map(), // itemId -> { bytes: Uint8Array, ext: string, previewUrl: string }
   pendingImageDeletes: new Set(), // repoPath
@@ -534,6 +536,7 @@ async function connectGitHub(cfg, btnEl) {
     clearPendingChanges();
 
     await syncFromGitHub(true);
+    applyPendingShareData();
     showToast(
       state.client.canWrite
         ? `Connected to ${info.fullName}`
@@ -590,10 +593,65 @@ async function stageImageFile(file) {
 function clearStagedImage() {
   if (state.stagedImage?.previewUrl) URL.revokeObjectURL(state.stagedImage.previewUrl);
   state.stagedImage = null;
+  state.stagedRemoteImageUrl = null;
   els.stagedImg.classList.add('hidden');
   els.stagedImgPlaceholder.classList.remove('hidden');
   els.clearStagedImgBtn.classList.add('hidden');
   els.imageFileInput.value = '';
+}
+
+function readIncomingShareParams() {
+  const params = new URLSearchParams(window.location.search);
+  let addUrl = params.get('addUrl') || params.get('url') || '';
+  const text = params.get('text') || '';
+  if (!addUrl && text) {
+    const match = text.match(/https?:\/\/[^\s]+/i);
+    if (match) addUrl = match[0];
+  }
+  const title = params.get('title') || '';
+  const price = params.get('price') || '';
+  const currency = params.get('currency') || '';
+  const description = params.get('description') || '';
+  const imageUrl = params.get('imageUrl') || '';
+
+  if (!addUrl && !title) return null;
+  return { addUrl, title, price, currency, description, imageUrl };
+}
+
+function applyPendingShareData() {
+  const incoming = state.pendingShareData;
+  if (!incoming || !state.client?.canWrite) return;
+  state.pendingShareData = null;
+
+  if (incoming.addUrl) els.urlInput.value = incoming.addUrl;
+  els.fTitle.value = incoming.title || '';
+  els.fDescription.value = incoming.description || '';
+  if (incoming.price) {
+    const cleaned = String(incoming.price).replace(/[^0-9.]/g, '');
+    if (cleaned) els.fPrice.value = cleaned;
+  }
+  if (incoming.currency && [...els.fCurrency.options].some((o) => o.value === incoming.currency.toUpperCase())) {
+    els.fCurrency.value = incoming.currency.toUpperCase();
+  }
+
+  if (incoming.imageUrl && /^https?:\/\//i.test(incoming.imageUrl)) {
+    state.stagedRemoteImageUrl = incoming.imageUrl;
+    els.stagedImg.src = incoming.imageUrl;
+    els.stagedImg.classList.remove('hidden');
+    els.stagedImgPlaceholder.classList.add('hidden');
+    els.clearStagedImgBtn.classList.remove('hidden');
+  }
+
+  const autoCat = categorizeItem({
+    title: incoming.title || '',
+    description: incoming.description || '',
+    url: incoming.addUrl || '',
+  });
+  els.fCategory.value = autoCat.category !== 'Other' ? autoCat.category : 'auto';
+  els.fAutoEnrich.checked = true;
+  els.detailsForm.classList.remove('hidden');
+  els.urlInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  showToast('Item details pre-filled — review and click Save to Vault');
 }
 
 function createWishlistItem({ url: rawUrl, title, description, price, currency, category, notes, autoEnrich, rewardEligible }) {
@@ -627,6 +685,14 @@ function createWishlistItem({ url: rawUrl, title, description, price, currency, 
   const chosenCategory = isManualCat ? category : autoCat.category;
   const hasTitle = Boolean(title && title.trim());
 
+  const remoteImageUrl = state.stagedRemoteImageUrl || null;
+  if (remoteImageUrl) {
+    state.stagedRemoteImageUrl = null;
+    els.stagedImg.classList.add('hidden');
+    els.stagedImgPlaceholder.classList.remove('hidden');
+    els.clearStagedImgBtn.classList.add('hidden');
+  }
+
   const newItem = {
     id,
     url,
@@ -640,7 +706,7 @@ function createWishlistItem({ url: rawUrl, title, description, price, currency, 
     manualCategory: isManualCat,
     categoryReason: autoCat.reason,
     imagePath: null,
-    originalImageUrl: null,
+    originalImageUrl: remoteImageUrl,
     sourceDomain: domain,
     status: 'wanted',
     rewardEligible: Boolean(rewardEligible),
@@ -1027,6 +1093,7 @@ function detectRepoFromLocation() {
 // Boot
 function init() {
   populateCategorySelects();
+  state.pendingShareData = readIncomingShareParams();
   const saved = loadConfig();
   const detected = detectRepoFromLocation();
 
