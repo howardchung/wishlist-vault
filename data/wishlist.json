@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:15:58.058Z",
+  "updatedAt": "2026-12-08T20:16:08.194Z",
   "items": [
     {
       "id": "89ae9747-621a-4485-8d97-def18e0b17f4",
@@ -10,21 +10,29 @@
       "description": "DSN Pixar HOPPERS Series blind box figures. Featuring Judy Hopps & other fan-favorite characters – perfect for collectors. Shop now.",
       "price": 26.5,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/89ae9747-621a-4485-8d97-def18e0b17f4.jpg",
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/DM_20260331194817_001.jpg?v=1774968832",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T20:15:56.482Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T20:16:08.115Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T20:15:56.482Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T20:16:08.115Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T20:16:08.114Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.myfunboxs.com/products/dsn-pixar-hoppers-series-figure-blind-box?variant=46690368913583",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-08T20:15:56.482Z",
-      "updatedAt": "2026-12-08T20:15:56.482Z"
+      "updatedAt": "2026-12-08T20:16:08.115Z",
+      "enrichmentError": null
     },
     {
       "id": "4e55c549-9fcc-44b6-830b-fe36a29a7611",
