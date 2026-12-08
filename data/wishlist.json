@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:56:28.642Z",
+  "updatedAt": "2026-12-08T07:56:37.955Z",
   "items": [
     {
       "id": "9c3a76c9-ee22-4b21-9b5e-2dc0b3e87b1d",
@@ -10,21 +10,33 @@
       "description": "Shop Pokémon TCG Simplified Chinese Black Thunder Rush Refrigerator Magnet Blind Box with 1 booster pack of Black Thunder Rush and 1 random magnet.",
       "price": 10.99,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/9c3a76c9-ee22-4b21-9b5e-2dc0b3e87b1d.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-black-thunder-rush-puzzle-refrigerator-magnet-set-simplified-chinese-8003115.jpg?v=1793712488",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:56:26.688Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T07:56:37.848Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:56:26.688Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T07:56:37.848Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T07:56:37.848Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-black-thunder-rush-puzzle-refrigerator-magnet-set-simplified-chinese",
+        "brand": "Pokemon China",
+        "schemaCategory": "Arts & Entertainment > Hobbies & Creative Arts > Collectibles > Collectible Trading Cards > Home > All Products > Pokémon TCG: Black Thunder Rush Puzzle Magnet Set - Simplified Chinese",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "All Products",
+          "Pokémon TCG: Black Thunder Rush Puzzle Magnet Set - Simplified Chinese"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T07:56:26.688Z",
-      "updatedAt": "2026-12-08T07:56:26.688Z"
+      "updatedAt": "2026-12-08T07:56:37.848Z",
+      "enrichmentError": null
     },
     {
       "id": "d6f32a05-c0a5-41b4-b3a8-c91f901ffcd6",
