@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:41:59.017Z",
+  "updatedAt": "2026-12-08T07:42:19.770Z",
   "items": [
     {
       "id": "e298f099-923d-45c5-8993-b47f5153a1e4",
@@ -8,7 +8,7 @@
       "title": "Hirono × Casa Batlló Collaboration Figurine | POP MART US Official",
       "titlePlaceholder": false,
       "description": "Hirono × Casa Batlló Collaboration Figurine from POP MART Hirono × Casa Batlló series stands about 18.2 cm (7.17 inches) tall, crafted from PVC, ABS and Electronic Component. Officially launched on POP MART US on December 10, 2026 at 5:00 PM (PST). Visit our official store to check full specs and shop authentic collectibles.",
-      "price": 19.99,
+      "price": 119,
       "currency": "USD",
       "category": "Gaming & Hobbies",
       "autoCategory": "Gaming & Hobbies",
@@ -17,7 +17,7 @@
       "originalImageUrl": "https://prod-global-biz.popmart.com/globalAdmin/1796370739373_4910eaa239e7eb27954a0967226ebb6d.jpg",
       "sourceDomain": "popmart.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T07:41:58.758Z",
       "needsEnrichment": false,
@@ -34,8 +34,9 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:41:46.877Z",
-      "updatedAt": "2026-12-08T07:41:58.758Z",
-      "enrichmentError": null
+      "updatedAt": "2026-12-08T07:42:18.652Z",
+      "enrichmentError": null,
+      "manualCategory": false
     },
     {
       "id": "da915578-b3a2-4b6e-86b7-b21f143d1888",
