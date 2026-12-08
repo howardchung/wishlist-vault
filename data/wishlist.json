@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:54:41.753Z",
+  "updatedAt": "2026-12-08T07:55:58.384Z",
   "items": [
+    {
+      "id": "d6f32a05-c0a5-41b4-b3a8-c91f901ffcd6",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-white-flame-surge-puzzle-refrigerator-magnet-set-simplified-chinese",
+      "title": "Pokémon TCG: White Flame Surge Puzzle Refrigerator Magnet Set - Simplified Chinese - Poke Unlimited",
+      "titlePlaceholder": false,
+      "description": "Shop Pokémon TCG Simplified Chinese White Flame Surge Refrigerator Magnet Blind Box with 1 booster pack of White Flame Surge and 1 random magnet.",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-white-flame-surge-puzzle-refrigerator-magnet-set-simplified-chinese-2006413.jpg?v=1793712488",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:55:57.043Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:55:57.043Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:55:57.043Z",
+      "updatedAt": "2026-12-08T07:55:57.043Z"
+    },
     {
       "id": "029610ac-3954-4609-8c2a-94a637f5e73b",
       "url": "https://pokeunlimited.com/products/pokemon-tcg-japanese-mega-30th-celebration-booster-box-m6a",
