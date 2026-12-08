@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:11:05.375Z",
+  "updatedAt": "2026-12-08T08:11:14.743Z",
   "items": [
     {
       "id": "b6a23d57-99d3-4d1d-8bcb-95418371cedc",
@@ -10,21 +10,29 @@
       "description": "107 listings on TCGplayer for 30th Celebration Ditto Premium Collection - Pokemon - A Ditto Display for Every Day!\nNothing quite compares to the down-to-earth Ditto, and you can transform your celebration into something surprising with this collection commemorating 30 years of Pokémon! The delightfully colorful acrylic display can showcase the included Ditto promo card or spotlight a new favorite",
       "price": 98,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/b6a23d57-99d3-4d1d-8bcb-95418371cedc.jpg",
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704189_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T08:11:04.059Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T08:11:14.622Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T08:11:04.059Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T08:11:14.622Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T08:11:14.622Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.tcgplayer.com/product/704189/pokemon-me-30th-celebration-30th-celebration-ditto-premium-collection?srsltid=AY6E9620CkgezosOvcR10EX2dffr454f34yMcxYjrNswGAIOWuAlyYMB&Language=English",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-08T08:11:04.059Z",
-      "updatedAt": "2026-12-08T08:11:04.059Z"
+      "updatedAt": "2026-12-08T08:11:14.622Z",
+      "enrichmentError": null
     },
     {
       "id": "cf326b59-4007-46f4-a3d5-38aec45a10c2",
