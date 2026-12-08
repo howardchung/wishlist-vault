@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:05:57.563Z",
+  "updatedAt": "2026-12-08T08:07:04.927Z",
   "items": [
+    {
+      "id": "bf16582a-f6df-486c-9037-26309f1dcaf5",
+      "url": "https://pokeunlimited.com/products/pokemon-tcg-trainer-collection-blind-box-simplified-chinese?_pos=1&_sid=127458e57&_ss=r",
+      "title": "Pokémon TCG Trainer Collection Blind Box – Simplified Chinese",
+      "titlePlaceholder": false,
+      "description": "Shop the Simplified Chinese Pokémon TCG Trainer Collection Blind Box with a random foil card, matching mini tin, sleeves, and three packs.",
+      "price": 12,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-trainer-collection-blind-box-simplified-chinese-3911377.jpg?v=1793713208",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T08:07:03.590Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T08:07:03.590Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T08:07:03.590Z",
+      "updatedAt": "2026-12-08T08:07:03.590Z"
+    },
     {
       "id": "fac56a5c-03a6-4e2a-9437-fa8de0f8f5db",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-gemstone-volume-6-cbb6c-booster-box-simplified-chinese",
