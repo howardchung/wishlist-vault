@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:59:25.433Z",
+  "updatedAt": "2026-12-08T08:00:16.990Z",
   "items": [
+    {
+      "id": "00ff40eb-894e-4a79-b302-78050e5e04c1",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-reward-turn-csv4c-jumbo-booster-box-simplified-chinese",
+      "title": "Pokémon Reward Turn CSV4C Jumbo Booster Box – Simplified Chinese",
+      "titlePlaceholder": false,
+      "description": "Shop the Pokémon Reward Turn CSV4C Jumbo Booster Box with six 20-card packs, six foils per pack, and Simplified Chinese cards from the Paldea set.",
+      "price": 61,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-reward-turn-csv4c-jumbo-booster-box-simplified-chinese-2679291.jpg?v=1793712847",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T08:00:15.262Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T08:00:15.262Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T08:00:15.262Z",
+      "updatedAt": "2026-12-08T08:00:15.262Z"
+    },
     {
       "id": "27140ca1-1ddc-49e6-8b65-8da4d58cd418",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-eevee-gx-flareon-premium-gift-box-simplified-chinese",
