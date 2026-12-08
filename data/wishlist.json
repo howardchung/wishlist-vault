@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:58:23.097Z",
+  "updatedAt": "2026-12-08T07:59:15.309Z",
   "items": [
+    {
+      "id": "27140ca1-1ddc-49e6-8b65-8da4d58cd418",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-eevee-gx-flareon-premium-gift-box-simplified-chinese",
+      "title": "Pokémon Eevee GX Flareon Premium Gift Box – Simplified Chinese",
+      "titlePlaceholder": false,
+      "description": "Shop the Simplified Chinese Pokémon Eevee GX Flareon Premium Gift Box with three fixed foil cards, binder, sleeves, deck storage box, and booster packs.",
+      "price": 169,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-eevee-gx-flareon-premium-gift-box-simplified-chinese-2490619.jpg?v=1793712848",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:59:13.764Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:59:13.764Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:59:13.764Z",
+      "updatedAt": "2026-12-08T07:59:13.764Z"
+    },
     {
       "id": "0e8322d9-3f09-42fa-8512-379cbaf80e21",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese",
