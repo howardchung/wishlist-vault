@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:15:16.590Z",
+  "updatedAt": "2026-12-08T20:15:27.737Z",
   "items": [
     {
       "id": "4e55c549-9fcc-44b6-830b-fe36a29a7611",
@@ -10,21 +10,29 @@
       "description": "POP MART DIMOO Beaded Beaver limited hanging card. Pop Mart’s 1st carbon‑neutral collectible. Supports wildlife. Shop now.",
       "price": 50.28,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/4e55c549-9fcc-44b6-830b-fe36a29a7611.jpg",
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/SKU_01_DIMOO.jpg?v=1777397430",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T20:15:15.427Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T20:15:27.647Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T20:15:15.427Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T20:15:27.647Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T20:15:27.647Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.myfunboxs.com/products/pop-mart-dimoo-beaded-beaver-figure-hanging-card?_pos=1&_sid=539f50582&_ss=r",
+        "brand": "POP MART",
+        "schemaCategory": "Animal Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-08T20:15:15.427Z",
-      "updatedAt": "2026-12-08T20:15:15.427Z"
+      "updatedAt": "2026-12-08T20:15:27.647Z",
+      "enrichmentError": null
     },
     {
       "id": "11f775ca-1bca-4a8f-8689-a8a2c5029894",
