@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:30:24.505Z",
+  "updatedAt": "2026-12-08T07:33:14.277Z",
   "items": [
+    {
+      "id": "da915578-b3a2-4b6e-86b7-b21f143d1888",
+      "url": "https://us.lovemomiji.com/products/magical-meadow-momiji-doll-blind-box-single",
+      "title": "us.lovemomiji.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Other",
+      "autoCategory": "Other",
+      "categoryReason": "No strong category signals detected",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "us.lovemomiji.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:33:12.595Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:33:12.595Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:33:12.595Z",
+      "updatedAt": "2026-12-08T07:33:12.595Z"
+    },
     {
       "id": "0321997a-5acd-48dd-a2ce-7fc7c4498b74",
       "url": "https://m.popmart.com/us/products/4502/1001moons-where%E2%80%99s-the-elephant-slide-series-figures",
