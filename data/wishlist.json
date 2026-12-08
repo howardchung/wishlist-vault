@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:58:11.549Z",
+  "updatedAt": "2026-12-08T07:58:23.097Z",
   "items": [
     {
       "id": "0e8322d9-3f09-42fa-8512-379cbaf80e21",
@@ -10,21 +10,33 @@
       "description": "Shop the Pokémon TCG Simplified Chinese Terastal Gathering Jolteon Binder Set with 8 booster packs, Jolteon binder, and 64 card sleeves.",
       "price": 120,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/0e8322d9-3f09-42fa-8512-379cbaf80e21.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese-3688624.jpg?v=1793712728",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:58:09.996Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T07:58:22.985Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:58:09.996Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T07:58:22.985Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T07:58:22.985Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese",
+        "brand": "Pokemon China",
+        "schemaCategory": "Arts & Entertainment > Hobbies & Creative Arts > Collectibles > Collectible Trading Cards > Home > All Products > Pokémon TCG: Terastal Gathering Jolteon Binder Set - Simplified Chinese",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "All Products",
+          "Pokémon TCG: Terastal Gathering Jolteon Binder Set - Simplified Chinese"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T07:58:09.996Z",
-      "updatedAt": "2026-12-08T07:58:09.996Z"
+      "updatedAt": "2026-12-08T07:58:22.985Z",
+      "enrichmentError": null
     },
     {
       "id": "35bf836f-f338-494c-bb8e-6b6a4c4ff87a",
