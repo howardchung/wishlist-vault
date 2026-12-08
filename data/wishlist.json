@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:57:10.513Z",
+  "updatedAt": "2026-12-08T07:57:19.242Z",
   "items": [
     {
       "id": "35bf836f-f338-494c-bb8e-6b6a4c4ff87a",
@@ -10,21 +10,33 @@
       "description": "Buy Pokémon TCG: The 30th Celebration - Day & Night Gift Box - Simplified Chinese for only $174.99 at PokeUnlimited!",
       "price": 218,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/35bf836f-f338-494c-bb8e-6b6a4c4ff87a.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese-4919331.jpg?v=1793712547",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:57:08.410Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T07:57:19.079Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:57:08.410Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T07:57:19.079Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T07:57:19.079Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese",
+        "brand": "Pokemon China",
+        "schemaCategory": "Arts & Entertainment > Hobbies & Creative Arts > Collectibles > Collectible Trading Cards > Home > All Products > Pokémon TCG: The 30th Celebration - Day & Night Gift Box - Simplified Chinese",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "All Products",
+          "Pokémon TCG: The 30th Celebration - Day & Night Gift Box - Simplified Chinese"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T07:57:08.410Z",
-      "updatedAt": "2026-12-08T07:57:08.410Z"
+      "updatedAt": "2026-12-08T07:57:19.079Z",
+      "enrichmentError": null
     },
     {
       "id": "9c3a76c9-ee22-4b21-9b5e-2dc0b3e87b1d",
