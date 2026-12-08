@@ -1,33 +1,44 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:33:14.277Z",
+  "updatedAt": "2026-12-08T07:33:26.274Z",
   "items": [
     {
       "id": "da915578-b3a2-4b6e-86b7-b21f143d1888",
       "url": "https://us.lovemomiji.com/products/magical-meadow-momiji-doll-blind-box-single",
-      "title": "us.lovemomiji.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Magical Meadow Momiji Doll | Blind Box Single",
+      "titlePlaceholder": false,
+      "description": "Each vinyl doll is approx 7cm / 2.75 inches tall. Fun Surprises: Each box reveals one Momiji Magical Meadow doll, who will you discover? Secrets Kept: Each character includes a hidden fortune with space to write your own secret wish or message Collectible Treasures: Includes a character card and an embroidered sticker featuring your character’s favourite sidekick Rare Character: Lucky collectors will find the rare special-edition Skyla Boo hiding in select boxes Little Kindnesses: From hidden notes to thoughtful surprises, Momiji is all about small, thoughtful gestures and moments shared. You have the power to quietly make someone’s day. The Magical Meadow collection includes one rare chase doll, randomly hidden across the production run. The chase appears at a ratio of approximately 1:64 single blind boxes. You can purchase a Set of 8 to receive eight different designs from the collection.(Please note: while a set guarantees eight unique standard designs, it does not guarantee the cha",
+      "price": 18.99,
       "currency": "USD",
-      "category": "Other",
-      "autoCategory": "Other",
-      "categoryReason": "No strong category signals detected",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "category": "Books & Media",
+      "autoCategory": "Books & Media",
+      "categoryReason": "Matched vinyl, edition",
+      "imagePath": "images/da915578-b3a2-4b6e-86b7-b21f143d1888.jpg",
+      "originalImageUrl": "https://us.lovemomiji.com/cdn/shop/files/MagicalMeadowMomijiDolls.jpg?v=1771070268&width=1920",
       "sourceDomain": "us.lovemomiji.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:33:12.595Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-08T07:33:26.195Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-08T07:33:12.595Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-08T07:33:26.195Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-08T07:33:26.195Z",
+        "statusCode": 200,
+        "finalUrl": "https://us.lovemomiji.com/products/magical-meadow-momiji-doll-blind-box-single",
+        "brand": "Tomy",
+        "schemaCategory": "Dolls, Playsets & Toy Figures > Home > Magical Meadow Momiji Doll | Blind Box Single",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "Magical Meadow Momiji Doll | Blind Box Single"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-08T07:33:12.595Z",
-      "updatedAt": "2026-12-08T07:33:12.595Z"
+      "updatedAt": "2026-12-08T07:33:26.195Z",
+      "enrichmentError": null
     },
     {
       "id": "0321997a-5acd-48dd-a2ce-7fc7c4498b74",
