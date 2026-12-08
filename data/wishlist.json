@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:41:01.939Z",
+  "updatedAt": "2026-12-08T07:41:48.522Z",
   "items": [
+    {
+      "id": "e298f099-923d-45c5-8993-b47f5153a1e4",
+      "url": "https://m.popmart.com/us/products/10057/hirono-%C3%97-casa-batll%C3%B3-collaboration-figurine",
+      "title": "m.popmart.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Gaming & Hobbies",
+      "autoCategory": "Gaming & Hobbies",
+      "categoryReason": "Matched figurine",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "m.popmart.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:41:46.877Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:41:46.877Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:41:46.877Z",
+      "updatedAt": "2026-12-08T07:41:46.877Z"
+    },
     {
       "id": "da915578-b3a2-4b6e-86b7-b21f143d1888",
       "url": "https://us.lovemomiji.com/products/magical-meadow-momiji-doll-blind-box-single",
