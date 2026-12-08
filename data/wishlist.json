@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:00:25.535Z",
+  "updatedAt": "2026-12-08T08:04:41.245Z",
   "items": [
+    {
+      "id": "93ca22c7-0476-4f4b-a90d-43e083cbc9bf",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-gemstone-volume-7-booster-box-simplified-chinese",
+      "title": "pokeunlimited.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T08:04:39.617Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T08:04:39.617Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T08:04:39.617Z",
+      "updatedAt": "2026-12-08T08:04:39.617Z"
+    },
     {
       "id": "00ff40eb-894e-4a79-b302-78050e5e04c1",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-reward-turn-csv4c-jumbo-booster-box-simplified-chinese",
