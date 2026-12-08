@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:04:50.079Z",
+  "updatedAt": "2026-12-08T08:05:48.863Z",
   "items": [
+    {
+      "id": "fac56a5c-03a6-4e2a-9437-fa8de0f8f5db",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-gemstone-volume-6-cbb6c-booster-box-simplified-chinese",
+      "title": "pokeunlimited.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T08:05:47.242Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T08:05:47.242Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T08:05:47.242Z",
+      "updatedAt": "2026-12-08T08:05:47.242Z"
+    },
     {
       "id": "93ca22c7-0476-4f4b-a90d-43e083cbc9bf",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-gemstone-volume-7-booster-box-simplified-chinese",
