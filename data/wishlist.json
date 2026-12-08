@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:57:19.242Z",
+  "updatedAt": "2026-12-08T07:58:11.549Z",
   "items": [
+    {
+      "id": "0e8322d9-3f09-42fa-8512-379cbaf80e21",
+      "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese",
+      "title": "Pokémon TCG Simplified Chinese Terastal Gathering Jolteon Binder Set – PokeUnlimited",
+      "titlePlaceholder": false,
+      "description": "Shop the Pokémon TCG Simplified Chinese Terastal Gathering Jolteon Binder Set with 8 booster packs, Jolteon binder, and 64 card sleeves.",
+      "price": 120,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese-3688624.jpg?v=1793712728",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:58:09.996Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:58:09.996Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:58:09.996Z",
+      "updatedAt": "2026-12-08T07:58:09.996Z"
+    },
     {
       "id": "35bf836f-f338-494c-bb8e-6b6a4c4ff87a",
       "url": "https://pokeunlimited.com/collections/pokemon-simplified-chinese/products/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese",
