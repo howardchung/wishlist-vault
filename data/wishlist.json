@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:48:13.224Z",
+  "updatedAt": "2026-12-08T07:54:32.887Z",
   "items": [
+    {
+      "id": "029610ac-3954-4609-8c2a-94a637f5e73b",
+      "url": "https://pokeunlimited.com/products/pokemon-tcg-japanese-mega-30th-celebration-booster-box-m6a",
+      "title": "Pokémon TCG: MEGA - 30th Celebration Booster Box M6A - Japanese",
+      "titlePlaceholder": false,
+      "description": "Shop Pokémon TCG Japanese MEGA 30th Celebration Booster Box M6A with 20 packs, 6 holographic cards per pack. Factory Sealed.",
+      "price": 164,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-mega-30th-celebration-booster-box-m6a-japanese-1526085.jpg?v=1793712728",
+      "sourceDomain": "pokeunlimited.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:54:30.760Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:54:30.760Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:54:30.760Z",
+      "updatedAt": "2026-12-08T07:54:30.760Z"
+    },
     {
       "id": "2eeeb1a0-c1ce-480d-b0d5-54cf85d39197",
       "url": "https://www.lego.com/en-us/product/cozy-plants-10371",
