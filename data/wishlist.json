@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:15:27.737Z",
+  "updatedAt": "2026-12-08T20:15:58.058Z",
   "items": [
+    {
+      "id": "89ae9747-621a-4485-8d97-def18e0b17f4",
+      "url": "https://www.myfunboxs.com/products/dsn-pixar-hoppers-series-figure-blind-box?variant=46690368913583",
+      "title": "DSN Pixar HOPPERS Series Figure Blind Box",
+      "titlePlaceholder": false,
+      "description": "DSN Pixar HOPPERS Series blind box figures. Featuring Judy Hopps & other fan-favorite characters – perfect for collectors. Shop now.",
+      "price": 26.5,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/DM_20260331194817_001.jpg?v=1774968832",
+      "sourceDomain": "myfunboxs.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T20:15:56.482Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T20:15:56.482Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T20:15:56.482Z",
+      "updatedAt": "2026-12-08T20:15:56.482Z"
+    },
     {
       "id": "4e55c549-9fcc-44b6-830b-fe36a29a7611",
       "url": "https://www.myfunboxs.com/products/pop-mart-dimoo-beaded-beaver-figure-hanging-card?_pos=1&_sid=539f50582&_ss=r",
