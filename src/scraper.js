@@ -277,16 +277,50 @@ export function extractMetadataFromHtml(html, pageUrl) {
     }
   }
 
-  // Lightweight visible price fallback (e.g. class="price">$49.99)
+  // Price fallback from __NEXT_DATA__ (common on Next.js storefronts)
   if (price === null) {
-    const priceTagMatch = html.match(
-      /class=["'][^"']*price[^"']*["'][^>]*>\s*([\$€£¥]\s?\d{1,5}(?:[.,]\d{2,3})?(?:[.,]\d{2})?)/i
-    );
-    if (priceTagMatch) {
-      const parsed = parsePriceValue(priceTagMatch[1]);
-      if (parsed !== null) {
+    const nextDataMatch = html.match(/<script[^>]+id=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/i);
+    if (nextDataMatch) {
+      try {
+        const nextJson = JSON.parse(nextDataMatch[1]);
+        const pageProps = nextJson?.props?.pageProps || {};
+        const candidates = [
+          pageProps.product,
+          pageProps.initialProduct,
+          pageProps.productDetail,
+          pageProps.data?.product,
+          pageProps.serverSeoData?.commonInfo?.spuPriceInfo,
+        ].filter(Boolean);
+
+        for (const obj of candidates) {
+          const rawVal = obj.salePrice ?? obj.discountPrice ?? obj.price ?? obj.minPrice;
+          const parsed = parsePriceValue(rawVal);
+          if (parsed !== null && parsed > 0) {
+            price = parsed;
+            currency = detectCurrency(obj.currency || obj.priceCurrency || String(rawVal), currency);
+            break;
+          }
+        }
+      } catch {
+        // Ignore malformed __NEXT_DATA__
+      }
+    }
+  }
+
+  // Lightweight visible price fallback (skipping suggestions, related items, nav, and strikethrough prices)
+  if (price === null) {
+    const EXCLUDED_PRICE_CLASS =
+      /suggest|recommend|related|similar|upsell|cross|nav|header|footer|menu|cart|old|compare|was|strike|original|msrp|list/i;
+    const priceTagRegex =
+      /class=["']([^"']*price[^"']*)["'][^>]*>\s*([\$€£¥]\s?\d{1,5}(?:[.,]\d{2,3})?(?:[.,]\d{2})?)/gi;
+    let tagMatch;
+    while ((tagMatch = priceTagRegex.exec(html)) !== null) {
+      if (EXCLUDED_PRICE_CLASS.test(tagMatch[1])) continue;
+      const parsed = parsePriceValue(tagMatch[2]);
+      if (parsed !== null && parsed > 0) {
         price = parsed;
-        currency = detectCurrency(priceTagMatch[1], 'USD');
+        currency = detectCurrency(tagMatch[2], 'USD');
+        break;
       }
     }
   }

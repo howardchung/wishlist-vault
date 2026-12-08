@@ -31,6 +31,19 @@ test('parsePriceValue and extractMetadataFromHtml parse JSON-LD product pages', 
   assert.equal(meta.price, 699.95);
   assert.equal(meta.currency, 'USD');
   assert.equal(meta.imageUrl, 'https://shop.example.com/img/breville.png');
+
+  // Ensure suggested/recommended product prices in nav/sidebars are ignored
+  const suggestionHtml = `
+    <html><head>
+      <title>Hirono Figurine</title>
+      <script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"serverSeoData":{"commonInfo":{"spuPriceInfo":{"price":0,"currency":""}}}}}}</script>
+    </head><body>
+      <span class="index_serverSuggestionPrice__f_lg1">$19.99</span>
+      <span class="related-item-price">$29.99</span>
+    </body></html>
+  `;
+  const suggestionMeta = extractMetadataFromHtml(suggestionHtml, 'https://www.popmart.com/us/products/10057/hirono');
+  assert.equal(suggestionMeta.price, null);
 });
 
 test('PWA github-client reads/writes wishlist, archives private images, and dispatches workflow', async () => {
