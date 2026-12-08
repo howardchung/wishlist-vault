@@ -320,6 +320,41 @@ test('GitHub Actions wishlist-bot enriches new links and preserves snapshots whe
     assert.equal(item.price, 199);
     assert.equal(item.description, 'Wireless CNC aluminum mechanical keyboard.');
     assert.equal(item.imagePath, 'images/kb-1.png');
+
+    // 4. --retry-failed retries items that previously recorded an enrichmentError
+    listingRemoved = false;
+    await fs.writeFile(
+      dataFile,
+      JSON.stringify({
+        version: 1,
+        items: [
+          {
+            id: 'kb-retry',
+            url: productUrl,
+            title: '127.0.0.1',
+            description: '',
+            price: null,
+            currency: 'USD',
+            category: 'Other',
+            needsEnrichment: false,
+            enrichmentError: 'Site returned HTTP 503',
+          },
+        ],
+      })
+    );
+
+    const skipRes = await runWishlistBot({ repoRoot: tmpRepo, mode: 'enrich', retryFailed: false });
+    assert.equal(skipRes.processed, 0);
+
+    const retryRes = await runWishlistBot({ repoRoot: tmpRepo, mode: 'enrich', retryFailed: true });
+    assert.equal(retryRes.processed, 1);
+    assert.equal(retryRes.changed, true);
+
+    saved = JSON.parse(await fs.readFile(dataFile, 'utf8'));
+    assert.equal(saved.items[0].title, 'Keychron Q1 Pro Mechanical Keyboard');
+    assert.equal(saved.items[0].price, 199);
+    assert.equal(saved.items[0].enrichmentError, null);
+    assert.equal(saved.items[0].imagePath, 'images/kb-retry.png');
   } finally {
     await new Promise((r) => merchant.close(r));
     await fs.rm(tmpRepo, { recursive: true, force: true });

@@ -20,6 +20,16 @@ A zero-server, installable **Progressive Web App (PWA)** backed by a **public Gi
      - **Actions**: `Read and write` (optional, enables the **Check Links** button in the PWA)
 5. Click **Add Token to Edit** in the app and paste your token—or open the app with `#token=github_pat_...` (or `?token=github_pat_...`) in the URL.
 
+## Running Locally (Retry Blocked Sites)
+
+If a retailer blocks GitHub Actions' datacenter IPs, you can retry failed or incomplete items from your local machine:
+
+```bash
+git pull
+npm run bot:retry   # or: node scripts/wishlist-bot.js --mode enrich --retry-failed
+git add data/ images/ && git commit -m "chore(wishlist): local enrich" && git push
+```
+
 ## Testing
 
 ```bash

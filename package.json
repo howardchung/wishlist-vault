@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "bot:enrich": "node scripts/wishlist-bot.js --mode enrich",
+    "bot:retry": "node scripts/wishlist-bot.js --mode enrich --retry-failed",
     "bot:check": "node scripts/wishlist-bot.js --mode check-links",
     "test": "node --test test/app.test.js"
   },

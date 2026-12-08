@@ -41,6 +41,7 @@ async function writeWishlistFile(fullDataPath, items) {
 export async function runWishlistBot({
   repoRoot = DEFAULT_ROOT,
   mode = 'enrich',
+  retryFailed = false,
   dataPath = 'data/wishlist.json',
   imagesPrefix = 'images',
 } = {}) {
@@ -57,7 +58,12 @@ export async function runWishlistBot({
 
   if (mode === 'enrich') {
     for (const item of items) {
-      if (!item.needsEnrichment) continue;
+      const isFailed =
+        Boolean(item.enrichmentError) ||
+        Boolean(item.titlePlaceholder) ||
+        (!item.imagePath && (item.price === null || item.price === undefined) && !item.description);
+
+      if (!item.needsEnrichment && !(retryFailed && isFailed)) continue;
       processed++;
 
       let extracted;
@@ -168,6 +174,7 @@ const isMain = process.argv[1] && path.resolve(process.argv[1]) === __filename;
 if (isMain) {
   const modeIdx = process.argv.indexOf('--mode');
   const mode = modeIdx !== -1 && process.argv[modeIdx + 1] ? process.argv[modeIdx + 1] : (process.env.BOT_MODE || 'enrich');
-  const result = await runWishlistBot({ mode });
+  const retryFailed = process.argv.includes('--retry-failed');
+  const result = await runWishlistBot({ mode, retryFailed });
   console.log(JSON.stringify(result));
 }
