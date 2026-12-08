@@ -1,7 +1,35 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:46:24.264Z",
+  "updatedAt": "2026-12-08T07:46:47.873Z",
   "items": [
+    {
+      "id": "95f1de2b-6453-4501-93dc-b26040623827",
+      "url": "https://www.lego.com/en-us/product/water-lilies-11511",
+      "title": "Water Lilies 11511 | Botanicals | Buy online at the Official LEGO® Shop US",
+      "titlePlaceholder": false,
+      "description": "Dive into a LEGO® flowers set that blossoms with details",
+      "price": 29.99,
+      "currency": "USD",
+      "category": "Gaming & Hobbies",
+      "autoCategory": "Gaming & Hobbies",
+      "manualCategory": true,
+      "categoryReason": "Matched domain:lego.com, lego",
+      "imagePath": null,
+      "originalImageUrl": "https://www.lego.com/cdn/cs/set/assets/blta24fb4240d01af9c/blt94b7e5a40e9cda89-11511_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
+      "sourceDomain": "lego.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:46:46.450Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:46:46.450Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:46:46.450Z",
+      "updatedAt": "2026-12-08T07:46:46.450Z"
+    },
     {
       "id": "5f37c65f-5483-40dd-9085-51f697c1767b",
       "url": "https://www.lego.com/en-us/product/cozy-plants-10371",
