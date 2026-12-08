@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:26:26.848Z",
+  "updatedAt": "2026-12-08T07:29:45.872Z",
   "items": [
+    {
+      "id": "0321997a-5acd-48dd-a2ce-7fc7c4498b74",
+      "url": "https://m.popmart.com/us/products/4502/1001moons-where%E2%80%99s-the-elephant-slide-series-figures",
+      "title": "m.popmart.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "category": "Other",
+      "autoCategory": "Other",
+      "categoryReason": "No strong category signals detected",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "m.popmart.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-08T07:29:39.736Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-08T07:29:39.736Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-08T07:29:39.736Z",
+      "updatedAt": "2026-12-08T07:29:39.736Z"
+    },
     {
       "id": "eb78b2cd-1631-4bcb-9e29-40b0362da1c9",
       "url": "https://www.amazon.com/dp/B0054TWPNC?ref_=ppx_oui_title_mob_b_fed_asin_title_0_0",
