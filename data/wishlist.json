@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:07:51.926Z",
+  "updatedAt": "2026-12-09T08:08:02.394Z",
   "items": [
     {
       "id": "2ba668ea-a9f2-40ac-b8b6-6f4f2751ad59",
@@ -10,21 +10,29 @@
       "description": "Sylvanian Families - Baby Calendar This calendar can display up to 42 baby dolls from the Sylvanian Families. Product Details: Includes Sophie (the white rabbit), stand, and calendar sheets.",
       "price": 95,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/2ba668ea-a9f2-40ac-b8b6-6f4f2751ad59.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/calicoadvent1.jpg?v=1794266739",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T08:07:50.619Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T08:08:02.316Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:07:50.619Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T08:08:02.316Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T08:08:02.316Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/sylvanian-families-baby-calendar?_pos=29&_sid=30a42d4f5&_ss=r",
+        "brand": "Chingonaenergy",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T08:07:50.619Z",
-      "updatedAt": "2026-12-09T08:07:50.619Z"
+      "updatedAt": "2026-12-09T08:08:02.316Z",
+      "enrichmentError": null
     },
     {
       "id": "8c43e141-2d28-473c-9333-d54c8689670a",
