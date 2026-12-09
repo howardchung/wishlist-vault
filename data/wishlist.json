@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:33:17.069Z",
+  "updatedAt": "2026-12-09T02:33:25.838Z",
   "items": [
     {
       "id": "7b5fd387-c73b-4f0d-a937-07dfef3b0d1e",
@@ -10,21 +10,29 @@
       "description": "Browse our Sylvanian Families Baby Collection - Baby Secret Magical Series items available at our Japan shop. Perfect to create an expanded village scene.",
       "price": 12,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/7b5fd387-c73b-4f0d-a937-07dfef3b0d1e.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-baby-collection-baby-secret-magical-series01.webp?v=1788154836",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:33:15.674Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:33:25.763Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:33:15.674Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:33:25.763Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:33:25.762Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-baby-collection-baby-secret-magical-series",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:33:15.674Z",
-      "updatedAt": "2026-12-09T02:33:15.674Z"
+      "updatedAt": "2026-12-09T02:33:25.763Z",
+      "enrichmentError": null
     },
     {
       "id": "28049a8e-883f-4493-98f4-9b7a098c090f",
