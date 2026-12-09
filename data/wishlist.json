@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:00:29.528Z",
+  "updatedAt": "2026-12-09T03:00:43.447Z",
   "items": [
     {
       "id": "022b24a9-8744-49fe-b825-0d078e41dab9",
       "url": "https://www.roseyskawaiishop.com/products/licca-chan-x-san-x-petit-figure-blind?_pos=1&_sid=1c59995d0&_ss=r&_su_rec=Bap5oCLk0BClXQe6dgO_yoJXOLdSXmcCNEtI__9AHihPEWckct4g_wMLlPD3_R-UKwqBrFAIBrkce7KuJMKqR6MbWrsWjD60lVio3M2ovj4kwTJy60J9ywXwW7whadaSpdOXnV0UhOf4XBvFimxhBX9uFIyKIXFhDENkZ2UPZUK7ZAA8cpwzdmaCxOls2tN2UjzyWalmONPd-xEjC4mzQ7D7h050J800f_7k9abTlt0spX1q7mb1OOYFe6gqQqr0UAW_r9LqHYsZQhHaTWBfiNeiiDTjiXxLb4paIou4s_cTMfEeOMrRUmuIzD9-XN1ouWVjXEaUMIEFgqC8RA_2c8WY3-fuNsM102tKmCPFPkXnhXTI7aA-IYPFnbZIgClMmTmbqkOupakZArGU6PFbJdl7dEgza3wqmVDosggcv7g5fBOhZy-sHVYu8r5QBUmW6ouvEukyYaVIM6LYmpeyaOG32gBfMdrNjZF-nwAWBDyf8eimfMQ_&_su_rec_id=aca90890-a09c-420d-83c1-0f287eb65d5d-1796785156",
-      "title": "roseyskawaiishop.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "\"Licca-chan X San-X Petit Figure\" Blind",
+      "titlePlaceholder": false,
+      "description": "Get 1 out of 7 designs! Rilakkuma Tokage / Sumikko Gurashi Mikan Bouya Tarepanda Kogepan Afro Ken MYSTERY",
+      "price": 19.99,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/022b24a9-8744-49fe-b825-0d078e41dab9.jpg",
+      "originalImageUrl": "https://www.roseyskawaiishop.com/cdn/shop/files/4904810080848_0.jpg?v=1782836090&width=800",
       "sourceDomain": "roseyskawaiishop.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T03:00:24.721Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T03:00:43.224Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T03:00:24.721Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T03:00:43.224Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T03:00:43.224Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.roseyskawaiishop.com/products/licca-chan-x-san-x-petit-figure-blind?_pos=1&_sid=1c59995d0&_ss=r&_su_rec=Bap5oCLk0BClXQe6dgO_yoJXOLdSXmcCNEtI__9AHihPEWckct4g_wMLlPD3_R-UKwqBrFAIBrkce7KuJMKqR6MbWrsWjD60lVio3M2ovj4kwTJy60J9ywXwW7whadaSpdOXnV0UhOf4XBvFimxhBX9uFIyKIXFhDENkZ2UPZUK7ZAA8cpwzdmaCxOls2tN2UjzyWalmONPd-xEjC4mzQ7D7h050J800f_7k9abTlt0spX1q7mb1OOYFe6gqQqr0UAW_r9LqHYsZQhHaTWBfiNeiiDTjiXxLb4paIou4s_cTMfEeOMrRUmuIzD9-XN1ouWVjXEaUMIEFgqC8RA_2c8WY3-fuNsM102tKmCPFPkXnhXTI7aA-IYPFnbZIgClMmTmbqkOupakZArGU6PFbJdl7dEgza3wqmVDosggcv7g5fBOhZy-sHVYu8r5QBUmW6ouvEukyYaVIM6LYmpeyaOG32gBfMdrNjZF-nwAWBDyf8eimfMQ_&_su_rec_id=aca90890-a09c-420d-83c1-0f287eb65d5d-1796785156",
+        "brand": "Rosey’s Kawaii Shop",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T03:00:24.721Z",
-      "updatedAt": "2026-12-09T03:00:24.721Z"
+      "updatedAt": "2026-12-09T03:00:43.224Z",
+      "enrichmentError": null
     },
     {
       "id": "1c99b492-07da-4864-b275-d5a7c5b396da",
