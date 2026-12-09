@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:32:58.869Z",
+  "updatedAt": "2026-12-09T02:33:17.069Z",
   "items": [
+    {
+      "id": "7b5fd387-c73b-4f0d-a937-07dfef3b0d1e",
+      "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-baby-collection-baby-secret-magical-series",
+      "title": "Sylvanian Families / Baby Collection - Baby Secret Magical Series | japan online shop OTAKU POP MALL",
+      "titlePlaceholder": false,
+      "description": "Browse our Sylvanian Families Baby Collection - Baby Secret Magical Series items available at our Japan shop. Perfect to create an expanded village scene.",
+      "price": 12,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-baby-collection-baby-secret-magical-series01.webp?v=1788154836",
+      "sourceDomain": "otakupopmall.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:33:15.674Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:33:15.674Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:33:15.674Z",
+      "updatedAt": "2026-12-09T02:33:15.674Z"
+    },
     {
       "id": "28049a8e-883f-4493-98f4-9b7a098c090f",
       "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-dokidoki-collection-baby-space-costumes-box-japan-original",
