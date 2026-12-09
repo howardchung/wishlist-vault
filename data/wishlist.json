@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:02:38.917Z",
+  "updatedAt": "2026-12-09T08:02:49.956Z",
   "items": [
     {
       "id": "6d33ced2-287b-4955-a795-641082b8201a",
       "url": "https://pickaparty.com/products/sonny-angel-master-collection-clover-rabbit?_pos=135&_sid=641917336&_ss=r",
-      "title": "pickaparty.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Sonny Angel – Master Collection - Clover Rabbit",
+      "titlePlaceholder": false,
+      "description": "May you always be happy! New Release – Sonny Angel Master Collection – Clover Rabbit From the launch and immediate sell-out of the first MASTER COLLECTION in November 2019, Sonny Angel fans fell in love with these detailed, oversized figures. In this second of the series, the Sonny Angel Rabbit, is holding a four-leaf clover, a symbol of good luck. Sonny Angel picked this four-leaf clover just for you. This adorable figure is sure to bring you happiness and may even bring you good luck!“MASTER COLLECTION” figures are made of poly-stone and have a luxurious feel. The life-like sculpting and the meticulous artistry of the hand painting result in a figure of obvious value.It is so sweet that Sonny Angel conceals the four-leaf clover behind his back as a surprise for you. * The clover is a separate part. Sonny Angel’s warmth is demonstrated by his cherub-like smile and the innocent pose of his chubby arms and legs. The headgear and angel wings, recognizable to all Sonny Angel fans, are fas",
+      "price": 150,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/6d33ced2-287b-4955-a795-641082b8201a.jpg",
+      "originalImageUrl": "https://pickaparty.com/cdn/shop/files/Clover_1_1809x.jpg?v=1789942751",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T08:02:36.541Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T08:02:49.564Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:02:36.541Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T08:02:49.564Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T08:02:49.564Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/sonny-angel-master-collection-clover-rabbit?_pos=135&_sid=641917336&_ss=r",
+        "brand": "Pickaparty",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T08:02:36.541Z",
-      "updatedAt": "2026-12-09T08:02:36.541Z"
+      "updatedAt": "2026-12-09T08:02:49.564Z",
+      "enrichmentError": null
     },
     {
       "id": "ae2cb784-4a07-459d-9de6-2913ace3fa8d",
