@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T07:58:19.415Z",
+  "updatedAt": "2026-12-09T07:58:32.746Z",
   "items": [
     {
       "id": "db01bbf8-5add-49ea-a23a-b1a931ee9463",
@@ -10,21 +10,29 @@
       "description": "Sonny Angel – Bug's World 2022 - Blind Box As the colors of flowers and grasses change, we feel the arrival of spring. This classic collection of Sonny Angel mini figures expresses the spring awakening of the beautiful world of nature. Return to childhood memories of being fascinated by insects to experience the senses",
       "price": 275,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/db01bbf8-5add-49ea-a23a-b1a931ee9463.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/bugs_world_1_b0ec2a9e-1f4c-426f-b89f-88ea06525c44.jpg?v=1791673937",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T07:58:18.027Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T07:58:32.577Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T07:58:18.027Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T07:58:32.577Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T07:58:32.577Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/sonny-angel-bugs-world-2022-blind-box?_pos=25&_sid=641917336&_ss=r",
+        "brand": "Pickaparty",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T07:58:18.027Z",
-      "updatedAt": "2026-12-09T07:58:18.027Z"
+      "updatedAt": "2026-12-09T07:58:32.577Z",
+      "enrichmentError": null
     },
     {
       "id": "027f412d-af03-4882-9a5b-171439d152d5",
