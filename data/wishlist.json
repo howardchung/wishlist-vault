@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:06:24.954Z",
+  "updatedAt": "2026-12-09T11:06:56.912Z",
   "items": [
+    {
+      "id": "2b46c4c4-d79d-4b14-95b7-3dd5cdf7a9e9",
+      "url": "https://www.pokemoncenter.com/product/701E10365/oddish-sitting-cuties-plush-7-in",
+      "title": "Oddish Sitting Cuties Plush - 7 ½ In.",
+      "titlePlaceholder": false,
+      "description": "The official Oddish Sitting Cuties Plush sits up easily and is a great Pokémon accent for any desk or shelf. A Pokémon Center Original.",
+      "price": 15,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10000/P9821_701E10365_01.jpg",
+      "sourceDomain": "pokemoncenter.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T11:06:55.846Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T11:06:55.846Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T11:06:55.846Z",
+      "updatedAt": "2026-12-09T11:06:55.846Z"
+    },
     {
       "id": "e579aa5b-2c58-4a85-a5e8-a84a89968b79",
       "url": "https://www.pokemoncenter.com/product/701-09125/paras-sitting-cuties-plush-6-in",
