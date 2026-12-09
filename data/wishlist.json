@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:01:49.322Z",
+  "updatedAt": "2026-12-09T11:02:02.935Z",
   "items": [
     {
       "id": "5328ec1e-425f-4f85-86ae-ea4cfe32178f",
@@ -10,21 +10,29 @@
       "description": "<p>Official Pokémon Hatenna Snuggly Plush is uniquely cuddly and oh-so round, and its soft texture is inspired by Japanese rice cakes. Sold in Japan in Pokémon Centers as Mocchi Ricchi Plush.</p>",
       "price": 40,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/5328ec1e-425f-4f85-86ae-ea4cfe32178f.jpg",
       "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10025/P11224_72-10558-101_01.jpg",
       "sourceDomain": "pokemoncenter.com",
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T11:01:48.081Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2026-12-09T11:02:02.445Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T11:01:48.081Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T11:02:02.445Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T11:02:02.445Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.pokemoncenter.com/product/72-10558-101/hatenna-snuggly-plush-21-in",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T11:01:48.081Z",
-      "updatedAt": "2026-12-09T11:01:48.081Z"
+      "updatedAt": "2026-12-09T11:02:02.445Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "2a1d35b1-cdc2-4dd7-9d5e-7cca238d931b",
