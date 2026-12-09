@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:32:49.233Z",
+  "updatedAt": "2026-12-09T02:32:58.869Z",
   "items": [
     {
       "id": "28049a8e-883f-4493-98f4-9b7a098c090f",
@@ -10,21 +10,29 @@
       "description": "Browse our Sylvanian Families - Dokidoki Collection - Baby Space Costumes Box items available at our Japan shop. Perfect to create an expanded village scene.",
       "price": 12,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/28049a8e-883f-4493-98f4-9b7a098c090f.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-dokidoki-collection-baby-space-costumes-box-japan-original03.webp?v=1791177664",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:32:48.064Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:32:58.782Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:32:48.064Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:32:58.782Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:32:58.782Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-dokidoki-collection-baby-space-costumes-box-japan-original",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:32:48.064Z",
-      "updatedAt": "2026-12-09T02:32:48.064Z"
+      "updatedAt": "2026-12-09T02:32:58.782Z",
+      "enrichmentError": null
     },
     {
       "id": "6cdd9bb2-dc3f-4e5d-8b93-8d7ced8fa509",
