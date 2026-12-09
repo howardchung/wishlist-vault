@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:06:14.032Z",
+  "updatedAt": "2026-12-09T11:06:24.954Z",
   "items": [
     {
       "id": "e579aa5b-2c58-4a85-a5e8-a84a89968b79",
@@ -10,21 +10,29 @@
       "description": "The official Paras Sitting Cuties Plush sits up easily and is a great Pokémon accent for any desk or shelf. A Pokémon Center Original.",
       "price": 15,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/e579aa5b-2c58-4a85-a5e8-a84a89968b79.jpg",
       "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10000/P7449_701-09125_01.jpg",
       "sourceDomain": "pokemoncenter.com",
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T11:06:12.907Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2026-12-09T11:06:24.827Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T11:06:12.907Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T11:06:24.827Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T11:06:24.827Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.pokemoncenter.com/product/701-09125/paras-sitting-cuties-plush-6-in",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T11:06:12.907Z",
-      "updatedAt": "2026-12-09T11:06:12.907Z"
+      "updatedAt": "2026-12-09T11:06:24.827Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "5328ec1e-425f-4f85-86ae-ea4cfe32178f",
