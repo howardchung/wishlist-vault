@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:09:57.910Z",
+  "updatedAt": "2026-12-09T03:10:08.364Z",
   "items": [
     {
       "id": "3e229b36-f939-469c-ab5a-16d36139dcef",
       "url": "https://pickaparty.com/products/smoko-kewpie-ornament-series-1-blind-box?_pos=17&_sid=5c7a077ef&_ss=r",
-      "title": "pickaparty.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Smoko - Kewpie Ornament Series 1 - Blind Box",
+      "titlePlaceholder": false,
+      "description": "Smoko - Kewpie Ornament Series 1 - Blind Box Some icons need no introduction, and Kewpie is one of them. That wide-eyed, rosy-cheeked baby has been a symbol of sweetness for over a century, and this season it's trading its usual charm for a full holiday glow-up. The Smoko Kewpie® Holiday Ornament Series Blind Box Figure takes that signature cuteness and wraps it in tinsel, twinkle lights, and a little festive mischief. Each blind box hides one surprise Kewpie®, dressed in its own holiday look, cute enough to fidget with and hang proudly on your tree. Because at Smoko, we believe the holidays go down easier with a Kewpie on your branch. Whether you're decorating your desk, your backpack, or the tree itself, Kewpie's here to remind you that even the smallest ornaments can carry the biggest magic. Cute, collectible, and unmistakably Kewpie. Which one will you unwrap? The Kewpie® character brand was initially conceived as original artwork by artist and writer Rose O’Neill. Appearing as cup",
+      "price": 22,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/3e229b36-f939-469c-ab5a-16d36139dcef.jpg",
+      "originalImageUrl": "https://pickaparty.com/cdn/shop/files/kewpieornament_1809x.jpg?v=1794631507",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T03:09:55.780Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T03:10:08.267Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T03:09:55.780Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T03:10:08.267Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T03:10:08.267Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/smoko-kewpie-ornament-series-1-blind-box?_pos=17&_sid=5c7a077ef&_ss=r",
+        "brand": "Pickaparty",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T03:09:55.780Z",
-      "updatedAt": "2026-12-09T03:09:55.780Z"
+      "updatedAt": "2026-12-09T03:10:08.267Z",
+      "enrichmentError": null
     },
     {
       "id": "d2fb0694-4b45-46e0-9dac-b6d4a1c0a7d3",
