@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:07:07.743Z",
+  "updatedAt": "2026-12-09T11:07:55.409Z",
   "items": [
+    {
+      "id": "be26e7dc-a586-4fb8-abf3-046e2e5a34ee",
+      "url": "https://www.pokemoncenter.com/product/701E10148/tandemaus-comfy-friends-plush-11-in",
+      "title": "Tandemaus Comfy Friends Plush - 11 ¾ In.",
+      "titlePlaceholder": false,
+      "description": "Official Tandemaus Pokémon Comfy Friends Plush featuring embroidery, a playful Tandemaus design, and soft, washable, play-ready material. A Pokémon Center Original.",
+      "price": 40,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10000/P9671_701E10148_01.jpg",
+      "sourceDomain": "pokemoncenter.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T11:07:54.315Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T11:07:54.315Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T11:07:54.315Z",
+      "updatedAt": "2026-12-09T11:07:54.315Z"
+    },
     {
       "id": "2b46c4c4-d79d-4b14-95b7-3dd5cdf7a9e9",
       "url": "https://www.pokemoncenter.com/product/701E10365/oddish-sitting-cuties-plush-7-in",
