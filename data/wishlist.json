@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:34:52.863Z",
+  "updatedAt": "2026-12-09T02:35:07.398Z",
   "items": [
+    {
+      "id": "2c29cdc5-3420-4016-bfc0-ccab7dc5bf9f",
+      "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-dokidoki-friends-hamburger-shop-series-box",
+      "title": "Sylvanian Families / Dokidoki Friends - Hamburger Shop Series Box | japan online shop OTAKU POP MALL",
+      "titlePlaceholder": false,
+      "description": "Browse our Sylvanian Families - Dokidoki Friends - Hamburger Shop Series Box items available at our Japan shop. Perfect to create an expanded village scene.",
+      "price": 12,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-dokidoki-friends-hamburger-shop-series-pack-japan-original01.webp?v=1782707351",
+      "sourceDomain": "otakupopmall.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:35:06.216Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:35:06.216Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:35:06.216Z",
+      "updatedAt": "2026-12-09T02:35:06.216Z"
+    },
     {
       "id": "4b67f255-81ad-4c31-bed5-9bb7bfabff63",
       "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-the-fun-showtime-at-the-cactus-house",
