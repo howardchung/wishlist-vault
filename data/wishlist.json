@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:10:08.364Z",
+  "updatedAt": "2026-12-09T07:57:33.871Z",
   "items": [
+    {
+      "id": "027f412d-af03-4882-9a5b-171439d152d5",
+      "url": "https://pickaparty.com/products/copy-of-sonny-angel-winter-wonderland-series-1?_pos=3&_sid=641917336&_ss=r",
+      "title": "Sonny Angel - Home Sweet Home Series",
+      "titlePlaceholder": false,
+      "description": "Spend some quality time at home with Sonny Angel! The Home Sweet Home Series is a perfect way to celebrate your hobbies - and Sonny Angel is the perfect companion.  Whether you are cooking in the kitchen or organizing your bookshelf, Sonny Angel is always by your side to watch over you and make you smile. Sonny angels",
+      "price": 165,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SonnyHomeSweet1.jpg?v=1712127756",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T07:57:32.569Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T07:57:32.569Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T07:57:32.569Z",
+      "updatedAt": "2026-12-09T07:57:32.569Z"
+    },
     {
       "id": "3e229b36-f939-469c-ab5a-16d36139dcef",
       "url": "https://pickaparty.com/products/smoko-kewpie-ornament-series-1-blind-box?_pos=17&_sid=5c7a077ef&_ss=r",
