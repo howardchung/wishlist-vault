@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:07:08.884Z",
+  "updatedAt": "2026-12-09T08:07:27.148Z",
   "items": [
     {
       "id": "8c43e141-2d28-473c-9333-d54c8689670a",
@@ -10,21 +10,29 @@
       "description": "Calico Critters - Baby Fruit Party Series 2 - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
       "price": 15,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/8c43e141-2d28-473c-9333-d54c8689670a.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/babyfruit2.jpg?v=1794857768",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T08:07:07.381Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T08:07:27.093Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:07:07.381Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T08:07:27.093Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T08:07:27.093Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/calico-critters-baby-fruit-party-series-2-blind-bag?_pos=19&_sid=30a42d4f5&_ss=r",
+        "brand": "Chingonaenergy",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T08:07:07.381Z",
-      "updatedAt": "2026-12-09T08:07:07.381Z"
+      "updatedAt": "2026-12-09T08:07:27.093Z",
+      "enrichmentError": null
     },
     {
       "id": "70df4385-dbd7-4e38-889a-343f23cf9ec2",
