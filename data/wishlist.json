@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T10:53:28.289Z",
+  "updatedAt": "2026-12-09T10:53:38.346Z",
   "items": [
     {
       "id": "83481f34-516a-4d36-83b6-9a04e88d0884",
@@ -10,21 +10,32 @@
       "description": "The Hollybox Pokémon Lying Down Figurines are now available. From the 30th celebration of Pokemon this Poke peace series comes as a blind box with the following possible Pokemon characters: Pikachu, Piplup, Rowlet, Scorbunny, Espurr and Tandemaus.",
       "price": 5,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/83481f34-516a-4d36-83b6-9a04e88d0884.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/hollybox-pokemon-pokepeace-lying-down-figure-blind-box-8994668.jpg?v=1793712548",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T10:53:27.121Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T10:53:38.190Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T10:53:27.121Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T10:53:38.190Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T10:53:38.190Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/products/hollybox-pokemon-pokepeace-lying-down-figure-blind-box?_pos=20&_sid=40e5fdb52&_ss=r",
+        "brand": "Pokemon China",
+        "schemaCategory": "Toys & Games > Toys > Dolls, Playsets & Toy Figures > Home > Hollybox: Pokémon - Pokepeace Lying Down Figure Blind Box",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "Hollybox: Pokémon - Pokepeace Lying Down Figure Blind Box"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-09T10:53:27.121Z",
-      "updatedAt": "2026-12-09T10:53:27.121Z"
+      "updatedAt": "2026-12-09T10:53:38.190Z",
+      "enrichmentError": null
     },
     {
       "id": "746ad0da-ca31-4847-94e2-9c2ef36fe9a5",
