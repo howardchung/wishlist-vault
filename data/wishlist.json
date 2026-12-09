@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:09:22.602Z",
+  "updatedAt": "2026-12-09T03:09:35.599Z",
   "items": [
     {
       "id": "d2fb0694-4b45-46e0-9dac-b6d4a1c0a7d3",
       "url": "https://pickaparty.com/products/smoko-kewpie-in-cups-blind-box-figure?_pos=14&_sid=5c7a077ef&_ss=r",
-      "title": "pickaparty.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Smoko - Kewpie in Cups - Blind Box Figure",
+      "titlePlaceholder": false,
+      "description": "These tiny cherubs are bringing big charm! 💕 Your favorite vintage Kewpie doll is taking a cozy dip in the cutest collection of cups, bowls, and teapots. It’s a full-on tea party, and you’re invited! Perfect for your desk, shelf, or anywhere that needs a little awww. This series includes: Kewpie in Stacked Bowls Kewpie in Cereal Bowl Kewpie in Teacup Kewpie in Kettle Kewpie in Cupcake Kewpie in Soup Bowl Check out more in the Smoko Collection",
+      "price": 16,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/d2fb0694-4b45-46e0-9dac-b6d4a1c0a7d3.jpg",
+      "originalImageUrl": "https://pickaparty.com/cdn/shop/files/KEWPIECUP1_1809x.jpg?v=1763251529",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T03:09:21.251Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T03:09:35.303Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T03:09:21.251Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T03:09:35.303Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T03:09:35.302Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/smoko-kewpie-in-cups-blind-box-figure?_pos=14&_sid=5c7a077ef&_ss=r",
+        "brand": "Pickaparty",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T03:09:21.251Z",
-      "updatedAt": "2026-12-09T03:09:21.251Z"
+      "updatedAt": "2026-12-09T03:09:35.303Z",
+      "enrichmentError": null
     },
     {
       "id": "d2cc4a8c-7f76-425a-b9f8-644639a95267",
