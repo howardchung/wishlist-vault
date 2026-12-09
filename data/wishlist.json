@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:01:15.959Z",
+  "updatedAt": "2026-12-09T03:01:26.878Z",
   "items": [
     {
       "id": "af9cdcfc-6ec0-464a-bf51-f496707855af",
       "url": "https://www.roseyskawaiishop.com/products/petit-licca-chan-care-bears-collection-r122?_pos=8&_sid=1c59995d0&_ss=r",
-      "title": "roseyskawaiishop.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "\"Petit Licca-chan Care Bears Figure\" Blind",
+      "titlePlaceholder": false,
+      "description": "Get 1 out of 7 designs!",
+      "price": 24.99,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/af9cdcfc-6ec0-464a-bf51-f496707855af.jpg",
+      "originalImageUrl": "https://www.roseyskawaiishop.com/cdn/shop/files/4904810083979_0.jpg?v=1793724379&width=800",
       "sourceDomain": "roseyskawaiishop.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T03:01:13.744Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T03:01:26.663Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T03:01:13.744Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T03:01:26.663Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T03:01:26.663Z",
+        "statusCode": 200,
+        "finalUrl": "https://www.roseyskawaiishop.com/products/petit-licca-chan-care-bears-collection-r122?_pos=8&_sid=1c59995d0&_ss=r",
+        "brand": "Rosey’s Kawaii Shop",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T03:01:13.744Z",
-      "updatedAt": "2026-12-09T03:01:13.744Z"
+      "updatedAt": "2026-12-09T03:01:26.663Z",
+      "enrichmentError": null
     },
     {
       "id": "022b24a9-8744-49fe-b825-0d078e41dab9",
