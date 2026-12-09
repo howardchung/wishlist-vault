@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:02:49.956Z",
+  "updatedAt": "2026-12-09T08:04:19.500Z",
   "items": [
+    {
+      "id": "ac69941e-0e63-4d72-be2c-7ba8044b582d",
+      "url": "https://pickaparty.com/products/calico-critters-mini-party-babies-series-blind-bag?_pos=2&_sid=30a42d4f5&_ss=r",
+      "title": "Calico Critters - Mini Party Babies Series - Blind Bag",
+      "titlePlaceholder": false,
+      "description": "Calico Critters - Mini Party Babies Series - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
+      "price": 15,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/MINIPARTYBABIESCALICO1.jpg?v=1774465819",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:04:17.870Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:04:17.870Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:04:17.870Z",
+      "updatedAt": "2026-12-09T08:04:17.870Z"
+    },
     {
       "id": "6d33ced2-287b-4955-a795-641082b8201a",
       "url": "https://pickaparty.com/products/sonny-angel-master-collection-clover-rabbit?_pos=135&_sid=641917336&_ss=r",
