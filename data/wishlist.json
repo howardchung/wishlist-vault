@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:34:43.687Z",
+  "updatedAt": "2026-12-09T02:34:52.863Z",
   "items": [
     {
       "id": "4b67f255-81ad-4c31-bed5-9bb7bfabff63",
@@ -10,21 +10,29 @@
       "description": "Official Sylvanian Families Japan Exclusive The fun showtime at the cactus house. Worldwide shipping.",
       "price": 49.8,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/4b67f255-81ad-4c31-bed5-9bb7bfabff63.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-the-fun-showtime-at-the-cactus-house01.webp?v=1783565198",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:34:42.605Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:34:52.832Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:34:42.605Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:34:52.832Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:34:52.832Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-the-fun-showtime-at-the-cactus-house",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:34:42.605Z",
-      "updatedAt": "2026-12-09T02:34:42.605Z"
+      "updatedAt": "2026-12-09T02:34:52.832Z",
+      "enrichmentError": null
     },
     {
       "id": "bd8a7da2-3f07-4dfe-8506-603b3e6001da",
