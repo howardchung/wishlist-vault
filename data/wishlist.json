@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:05:04.911Z",
+  "updatedAt": "2026-12-09T08:05:18.243Z",
   "items": [
+    {
+      "id": "47711074-b042-49b4-a28c-89be5599c15d",
+      "url": "https://pickaparty.com/products/calico-critters-baby-fairytale-series-blind-bag?_pos=17&_sid=30a42d4f5&_ss=r",
+      "title": "Calico Critters - Baby Fairytale Series - Blind Bag",
+      "titlePlaceholder": false,
+      "description": "Calico Critters - Baby Fairytale Series - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
+      "price": 15,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/fairytalecalico1.jpg?v=1787622085",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:05:17.163Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:05:17.163Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:05:17.163Z",
+      "updatedAt": "2026-12-09T08:05:17.163Z"
+    },
     {
       "id": "65b6db2f-dfb2-410b-8c9b-c8a061a8db9f",
       "url": "https://pickaparty.com/products/calico-critters-baby-forest-costume-series-blind-bag?_pos=7&_sid=30a42d4f5&_ss=r",
