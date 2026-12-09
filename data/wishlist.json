@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:50:42.435Z",
+  "updatedAt": "2026-12-09T02:51:21.878Z",
   "items": [
+    {
+      "id": "20ae0e70-0da5-4f77-9292-78a60f7dc9ab",
+      "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-baby-furniture-collection-yumeiro-mermaid",
+      "title": "Sylvanian Families / Baby Furniture Collection - Yumeiro Mermaid | japan online shop OTAKU POP MALL",
+      "titlePlaceholder": false,
+      "description": "Browse our collection of Sylvanian Families / Baby Furniture Collection - Yumeiro Mermaid Original items, featuring beloved houses, vehicles, and accessories available at our Japan online shop. Perfect for play or display, these pieces easily pair with other sets to create an expanded Sylvanian world.",
+      "price": 10,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/SylvanianFamilies-BabyFurnitureCollection-YumeiroMermaid-01.webp?v=1767918716",
+      "sourceDomain": "otakupopmall.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:51:20.528Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:51:20.528Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:51:20.528Z",
+      "updatedAt": "2026-12-09T02:51:20.528Z"
+    },
     {
       "id": "87efe219-37c8-4972-8589-44c364f47e41",
       "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-baby-fruit-party-dokidoki-collection",
