@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:04:29.144Z",
+  "updatedAt": "2026-12-09T08:04:45.004Z",
   "items": [
+    {
+      "id": "65b6db2f-dfb2-410b-8c9b-c8a061a8db9f",
+      "url": "https://pickaparty.com/products/calico-critters-baby-forest-costume-series-blind-bag?_pos=7&_sid=30a42d4f5&_ss=r",
+      "title": "Calico Critters - Baby Forest Costume Series - Blind Bag",
+      "titlePlaceholder": false,
+      "description": "Calico Critters - Baby Forest Costume Series - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
+      "price": 15,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/CALICOBABYFOREST1.jpg?v=1774394149",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:04:43.833Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:04:43.833Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:04:43.833Z",
+      "updatedAt": "2026-12-09T08:04:43.833Z"
+    },
     {
       "id": "ac69941e-0e63-4d72-be2c-7ba8044b582d",
       "url": "https://pickaparty.com/products/calico-critters-mini-party-babies-series-blind-bag?_pos=2&_sid=30a42d4f5&_ss=r",
