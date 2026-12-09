@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T00:13:18.778Z",
+  "updatedAt": "2026-12-09T00:15:45.496Z",
   "items": [
     {
       "id": "89ae9747-621a-4485-8d97-def18e0b17f4",
@@ -129,38 +129,6 @@
       "createdAt": "2026-12-08T20:13:51.067Z",
       "updatedAt": "2026-12-09T00:13:03.161Z",
       "enrichmentError": null
-    },
-    {
-      "id": "601655e4-d0ec-4b91-93ad-18d5050044df",
-      "url": "https://shop.com/products/8900539613419/boy-monchhichi-in-ladybug-raincoat-8-plush?variantId=46378512842987&utm_source=shop_app&utm_medium=shop_app_share&utm_campaign=share_product&link_alias=b6vsR0bxSMOFC",
-      "title": "shop.com",
-      "titlePlaceholder": false,
-      "description": "",
-      "price": null,
-      "currency": "USD",
-      "imagePath": "images/601655e4-d0ec-4b91-93ad-18d5050044df.jpg",
-      "originalImageUrl": "https://cdn.shopify.com/s/files/1/1662/0583/files/1_5e27c23c-eacb-4538-bdab-568ad36f003b.jpg?v=1792186090",
-      "sourceDomain": "shop.com",
-      "status": "wanted",
-      "rewardEligible": true,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T20:08:42.236Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-08T20:08:42.236Z",
-        "imageArchived": true,
-        "fetchedAt": "2026-12-08T20:08:42.236Z",
-        "statusCode": 429,
-        "finalUrl": "https://shop.com/products/8900539613419/boy-monchhichi-in-ladybug-raincoat-8-plush?variantId=46378512842987&utm_source=shop_app&utm_medium=shop_app_share&utm_campaign=share_product&link_alias=b6vsR0bxSMOFC",
-        "brand": "",
-        "schemaCategory": "",
-        "schemaType": "",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-08T20:08:31.897Z",
-      "updatedAt": "2026-12-09T00:13:15.946Z",
-      "enrichmentError": "Site returned HTTP 429 (you can still fill in details manually)"
     },
     {
       "id": "4860b32f-bf3c-41e5-9488-75b082f685e1",
