@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:56:01.953Z",
+  "updatedAt": "2026-12-09T02:56:11.925Z",
   "items": [
     {
       "id": "829cf8c7-f129-4401-ba0c-0dfd8829cda9",
@@ -10,21 +10,29 @@
       "description": "Browse our collection of Sylvanian Families / Husky Brother (Bruce) standard items, featuring beloved houses, vehicles, and accessories available at our Japan online shop. Perfect for play or display, these pieces easily pair with other sets to create an expanded Sylvanian world.",
       "price": 27,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/829cf8c7-f129-4401-ba0c-0dfd8829cda9.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/Sylvanian_Families___Husky_Brother_Bruce__2.jpg?v=1763615773",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:56:00.663Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:56:11.873Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:56:00.663Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:56:11.873Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:56:11.873Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/products/sylvanian-families-husky-brother-bruce?_pos=5&_sid=67693ac51&_ss=r",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:56:00.663Z",
-      "updatedAt": "2026-12-09T02:56:00.663Z"
+      "updatedAt": "2026-12-09T02:56:11.873Z",
+      "enrichmentError": null
     },
     {
       "id": "d383d974-1a6a-4cac-b048-28d7dc2ffc31",
