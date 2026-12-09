@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T21:49:28.629Z",
+  "updatedAt": "2026-12-09T21:49:40.284Z",
   "items": [
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
@@ -10,21 +10,29 @@
       "description": "This Artist Trading Cards item by EvoStoneStudio has 29 favorites from Etsy shoppers. Ships from Garden Grove, CA. Listed on Sep 20, 2026",
       "price": 370,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/79061daf-f3d4-4917-a6f2-6c752ea4da2f.jpg",
       "originalImageUrl": "https://i.etsystatic.com/64905916/r/il/48de19/8047045803/il_1080xN.8047045803_6sv1.jpg",
       "sourceDomain": "etsy.com",
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T21:49:26.093Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2026-12-09T21:49:40.177Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T21:49:26.093Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T21:49:40.177Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T21:49:40.177Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.etsy.com/listing/4501774593/12-pocket-custom-commission-bedazzled?ref=user_profile&logging_key=32128e7493cb3495a718ab0760c6e3434c3d7242%3A4501774593",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T21:49:26.093Z",
-      "updatedAt": "2026-12-09T21:49:26.093Z"
+      "updatedAt": "2026-12-09T21:49:40.177Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "be26e7dc-a586-4fb8-abf3-046e2e5a34ee",
