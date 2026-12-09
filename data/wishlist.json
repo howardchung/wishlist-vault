@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:04:45.004Z",
+  "updatedAt": "2026-12-09T08:05:04.911Z",
   "items": [
     {
       "id": "65b6db2f-dfb2-410b-8c9b-c8a061a8db9f",
@@ -10,21 +10,29 @@
       "description": "Calico Critters - Baby Forest Costume Series - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
       "price": 15,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/65b6db2f-dfb2-410b-8c9b-c8a061a8db9f.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/CALICOBABYFOREST1.jpg?v=1774394149",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T08:04:43.833Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T08:05:04.854Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:04:43.833Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T08:05:04.854Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T08:05:04.853Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/calico-critters-baby-forest-costume-series-blind-bag?_pos=7&_sid=30a42d4f5&_ss=r",
+        "brand": "Chingonaenergy",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T08:04:43.833Z",
-      "updatedAt": "2026-12-09T08:04:43.833Z"
+      "updatedAt": "2026-12-09T08:05:04.854Z",
+      "enrichmentError": null
     },
     {
       "id": "ac69941e-0e63-4d72-be2c-7ba8044b582d",
