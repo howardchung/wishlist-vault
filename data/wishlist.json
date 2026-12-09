@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:08:57.410Z",
+  "updatedAt": "2026-12-09T08:09:48.806Z",
   "items": [
+    {
+      "id": "49b45060-2ccb-4767-81f8-dccfb14c8b08",
+      "url": "https://pickaparty.com/products/sanrio-characters-mushroom-fairy-blind-box?_pos=1&_sid=e86195236&_ss=r",
+      "title": "Sanrio Characters - Mushroom Fairy - Blind Box",
+      "titlePlaceholder": false,
+      "description": "In this series you can find: Cinnamoroll Pochacco My Sweet Piano Hangyodon Pompompurin Hello Kitty My Melody Kuromi Which one will you find? Check out more in the Sanrio Collection",
+      "price": 25,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SanrioMushroomFairy2.jpg?v=1759695849",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:09:47.865Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:09:47.865Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:09:47.865Z",
+      "updatedAt": "2026-12-09T08:09:47.865Z"
+    },
     {
       "id": "e72172f9-dfe5-4ed6-b1ab-8d7d22eb479b",
       "url": "https://pickaparty.com/products/calico-critters-baby-treats-series-blind-bag?_pos=37&_sid=30a42d4f5&_ss=r",
