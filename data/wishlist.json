@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:16:08.194Z",
+  "updatedAt": "2026-12-09T00:13:18.778Z",
   "items": [
     {
       "id": "89ae9747-621a-4485-8d97-def18e0b17f4",
@@ -110,7 +110,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/DM_20261016184211_001.webp?v=1792147898",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T20:14:02.610Z",
       "needsEnrichment": false,
@@ -127,7 +127,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:13:51.067Z",
-      "updatedAt": "2026-12-08T20:14:02.610Z",
+      "updatedAt": "2026-12-09T00:13:03.161Z",
       "enrichmentError": null
     },
     {
@@ -142,7 +142,7 @@
       "originalImageUrl": "https://cdn.shopify.com/s/files/1/1662/0583/files/1_5e27c23c-eacb-4538-bdab-568ad36f003b.jpg?v=1792186090",
       "sourceDomain": "shop.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-08T20:08:42.236Z",
       "needsEnrichment": false,
@@ -159,7 +159,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:08:31.897Z",
-      "updatedAt": "2026-12-08T20:08:42.236Z",
+      "updatedAt": "2026-12-09T00:13:15.946Z",
       "enrichmentError": "Site returned HTTP 429 (you can still fill in details manually)"
     },
     {
@@ -174,7 +174,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T08:12:52.676Z",
       "needsEnrichment": false,
@@ -191,7 +191,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:12:42.061Z",
-      "updatedAt": "2026-12-08T08:12:52.676Z",
+      "updatedAt": "2026-12-09T00:13:04.338Z",
       "enrichmentError": null
     },
     {
@@ -206,7 +206,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704189_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T08:11:14.622Z",
       "needsEnrichment": false,
@@ -223,7 +223,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:11:04.059Z",
-      "updatedAt": "2026-12-08T08:11:14.622Z",
+      "updatedAt": "2026-12-09T00:13:05.776Z",
       "enrichmentError": null
     },
     {
@@ -238,7 +238,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704191_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T08:10:41.082Z",
       "needsEnrichment": false,
@@ -255,7 +255,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:10:30.980Z",
-      "updatedAt": "2026-12-08T08:10:41.082Z",
+      "updatedAt": "2026-12-09T00:13:07.904Z",
       "enrichmentError": null
     },
     {
@@ -270,7 +270,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T08:09:36.500Z",
       "needsEnrichment": false,
@@ -287,7 +287,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:09:25.719Z",
-      "updatedAt": "2026-12-08T08:09:36.500Z",
+      "updatedAt": "2026-12-09T00:13:08.979Z",
       "enrichmentError": null
     },
     {
@@ -444,7 +444,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-reward-turn-csv4c-jumbo-booster-box-simplified-chinese-2679291.jpg?v=1793712847",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T08:00:25.383Z",
       "needsEnrichment": false,
@@ -465,7 +465,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:00:15.262Z",
-      "updatedAt": "2026-12-08T08:00:25.383Z",
+      "updatedAt": "2026-12-09T00:12:51.174Z",
       "enrichmentError": null
     },
     {
@@ -480,7 +480,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-eevee-gx-flareon-premium-gift-box-simplified-chinese-2490619.jpg?v=1793712848",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T07:59:25.391Z",
       "needsEnrichment": false,
@@ -501,7 +501,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:59:13.764Z",
-      "updatedAt": "2026-12-08T07:59:25.391Z",
+      "updatedAt": "2026-12-09T00:12:52.983Z",
       "enrichmentError": null
     },
     {
@@ -516,7 +516,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese-3688624.jpg?v=1793712728",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T07:58:22.985Z",
       "needsEnrichment": false,
@@ -537,7 +537,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:58:09.996Z",
-      "updatedAt": "2026-12-08T07:58:22.985Z",
+      "updatedAt": "2026-12-09T00:12:54.513Z",
       "enrichmentError": null
     },
     {
@@ -552,7 +552,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese-4919331.jpg?v=1793712547",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T07:57:19.079Z",
       "needsEnrichment": false,
@@ -573,7 +573,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:57:08.410Z",
-      "updatedAt": "2026-12-08T07:57:19.079Z",
+      "updatedAt": "2026-12-09T00:12:55.681Z",
       "enrichmentError": null
     },
     {
@@ -660,7 +660,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-mega-30th-celebration-booster-box-m6a-japanese-1526085.jpg?v=1793712728",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-08T07:54:41.681Z",
       "needsEnrichment": false,
@@ -680,7 +680,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:54:30.760Z",
-      "updatedAt": "2026-12-08T07:54:41.681Z",
+      "updatedAt": "2026-12-09T00:12:58.609Z",
       "enrichmentError": null
     },
     {
