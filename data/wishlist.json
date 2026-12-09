@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:09:48.806Z",
+  "updatedAt": "2026-12-09T08:10:01.059Z",
   "items": [
     {
       "id": "49b45060-2ccb-4767-81f8-dccfb14c8b08",
@@ -10,21 +10,29 @@
       "description": "In this series you can find: Cinnamoroll Pochacco My Sweet Piano Hangyodon Pompompurin Hello Kitty My Melody Kuromi Which one will you find? Check out more in the Sanrio Collection",
       "price": 25,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/49b45060-2ccb-4767-81f8-dccfb14c8b08.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SanrioMushroomFairy2.jpg?v=1759695849",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T08:09:47.865Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T08:10:00.864Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:09:47.865Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T08:10:00.864Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T08:10:00.863Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/sanrio-characters-mushroom-fairy-blind-box?_pos=1&_sid=e86195236&_ss=r",
+        "brand": "Chingonaenergy",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T08:09:47.865Z",
-      "updatedAt": "2026-12-09T08:09:47.865Z"
+      "updatedAt": "2026-12-09T08:10:00.864Z",
+      "enrichmentError": null
     },
     {
       "id": "e72172f9-dfe5-4ed6-b1ab-8d7d22eb479b",
