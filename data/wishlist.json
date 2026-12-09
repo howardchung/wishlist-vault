@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:10:01.059Z",
+  "updatedAt": "2026-12-09T08:18:23.446Z",
   "items": [
     {
       "id": "49b45060-2ccb-4767-81f8-dccfb14c8b08",
@@ -16,7 +16,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:10:00.864Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:10:00.864Z",
@@ -48,7 +48,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:08:57.325Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:08:57.325Z",
@@ -80,7 +80,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:08:29.599Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:08:29.599Z",
@@ -112,7 +112,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:08:02.316Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:08:02.316Z",
@@ -144,7 +144,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:07:27.093Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:07:27.093Z",
@@ -176,7 +176,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:06:25.872Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:06:25.872Z",
@@ -208,7 +208,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:05:41.108Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:05:41.108Z",
@@ -240,7 +240,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:05:04.854Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:05:04.854Z",
@@ -272,7 +272,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:04:28.852Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:04:28.852Z",
@@ -304,7 +304,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:02:49.564Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:02:49.564Z",
@@ -336,7 +336,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:00:29.955Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T08:00:29.955Z",
@@ -368,7 +368,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T07:59:23.075Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T07:59:23.075Z",
@@ -400,7 +400,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T07:58:32.577Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T07:58:32.577Z",
@@ -432,7 +432,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T07:57:43.132Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T07:57:43.132Z",
@@ -464,7 +464,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:10:08.267Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:10:08.267Z",
@@ -496,7 +496,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:09:35.303Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:09:35.303Z",
@@ -528,7 +528,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:09:09.045Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:09:09.045Z",
@@ -560,7 +560,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:08:40.867Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:08:40.867Z",
@@ -592,7 +592,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:04:00.081Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:04:00.081Z",
@@ -624,7 +624,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:01:41.012Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:01:41.012Z",
@@ -656,7 +656,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T03:00:43.224Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T03:00:43.224Z",
@@ -688,7 +688,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:57:38.644Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:57:38.644Z",
@@ -720,7 +720,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:56:52.342Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:56:52.342Z",
@@ -752,7 +752,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:56:11.873Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:56:11.873Z",
@@ -784,7 +784,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:54:21.799Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:54:21.799Z",
@@ -816,7 +816,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:53:46.192Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:53:46.192Z",
@@ -848,7 +848,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:52:23.536Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:52:23.536Z",
@@ -880,7 +880,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:51:32.161Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:51:32.161Z",
@@ -912,7 +912,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:50:42.303Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:50:42.303Z",
@@ -944,7 +944,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:35:17.391Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:35:17.391Z",
@@ -976,7 +976,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:34:52.832Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:34:52.832Z",
@@ -1008,7 +1008,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:34:19.437Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:34:19.437Z",
@@ -1040,7 +1040,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:33:25.763Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:33:25.763Z",
@@ -1072,7 +1072,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:32:58.782Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:32:58.782Z",
@@ -1104,7 +1104,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:30:50.506Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:30:50.506Z",
@@ -1136,7 +1136,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:30:31.636Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:30:31.636Z",
@@ -1168,7 +1168,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:29:14.019Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:29:14.019Z",
@@ -1200,7 +1200,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T02:27:59.758Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T02:27:59.758Z",
@@ -1232,7 +1232,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T00:16:25.467Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-09T00:16:25.467Z",
@@ -1264,7 +1264,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T20:16:08.115Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T20:16:08.115Z",
@@ -1296,7 +1296,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T20:15:27.647Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T20:15:27.647Z",
@@ -1328,7 +1328,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T20:14:55.340Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T20:14:55.340Z",
@@ -1360,7 +1360,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T20:14:02.610Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T20:14:02.610Z",
@@ -1392,7 +1392,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:12:52.676Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:12:52.676Z",
@@ -1424,7 +1424,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:11:14.622Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:11:14.622Z",
@@ -1456,7 +1456,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:10:41.082Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:10:41.082Z",
@@ -1488,7 +1488,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:09:36.500Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:09:36.500Z",
@@ -1520,7 +1520,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:07:48.014Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:07:48.014Z",
@@ -1555,7 +1555,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:07:13.822Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:07:13.822Z",
@@ -1590,7 +1590,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:05:57.530Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:05:57.530Z",
@@ -1626,7 +1626,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:04:50.054Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:04:50.054Z",
@@ -1662,7 +1662,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T08:00:25.383Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T08:00:25.383Z",
@@ -1698,7 +1698,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:59:25.391Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:59:25.391Z",
@@ -1734,7 +1734,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:58:22.985Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:58:22.985Z",
@@ -1770,7 +1770,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:57:19.079Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:57:19.079Z",
@@ -1806,7 +1806,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:56:37.848Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:56:37.848Z",
@@ -1842,7 +1842,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:56:06.459Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:56:06.459Z",
@@ -1878,7 +1878,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:54:41.681Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:54:41.681Z",
@@ -1917,7 +1917,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:47:45.384Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:47:45.384Z",
@@ -1953,7 +1953,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-08T07:46:56.718Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:46:56.718Z",
@@ -1988,7 +1988,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:41:58.758Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:41:58.758Z",
@@ -2024,7 +2024,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:33:26.195Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:33:26.195Z",
@@ -2062,7 +2062,7 @@
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-08T07:29:55.480Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-08T07:29:55.480Z",
@@ -2098,7 +2098,7 @@
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-07T20:29:02.500Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-07T20:29:02.500Z",
@@ -2133,7 +2133,7 @@
       "sourceDomain": "us.lovemomiji.com",
       "status": "wanted",
       "linkStatus": "live",
-      "lastCheckedAt": "2026-12-07T12:13:19.677Z",
+      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
       "snapshotMeta": {
         "archivedAt": "2026-12-07T12:13:19.677Z",
