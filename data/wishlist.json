@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:04:00.495Z",
+  "updatedAt": "2026-12-09T03:08:32.029Z",
   "items": [
+    {
+      "id": "507ee590-9dcf-4a8c-961e-7af4bbc01bde",
+      "url": "https://pickaparty.com/products/smoko-holding-things-blind-box-figure?_pos=6&_sid=5c7a077ef&_ss=r",
+      "title": "pickaparty.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T03:08:30.709Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T03:08:30.709Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T03:08:30.709Z",
+      "updatedAt": "2026-12-09T03:08:30.709Z"
+    },
     {
       "id": "b564efdd-f1ed-4352-8eb6-1918a73d27bc",
       "url": "https://pickaparty.com/products/kewpish-love-around-the-world-series-1-blind-box?_pos=1&_sid=5c7a077ef&_ss=r&_su_rec",
