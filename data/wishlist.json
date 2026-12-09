@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:29:14.056Z",
+  "updatedAt": "2026-12-09T02:30:20.075Z",
   "items": [
+    {
+      "id": "1505b706-5b72-47fa-9afd-5f584f3d66cf",
+      "url": "https://store.calicocritters.com/CC4097.html",
+      "title": "Cutie Collectibles -Milky Way Friends-",
+      "titlePlaceholder": false,
+      "description": "Calico Critters®",
+      "price": 14,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "store.calicocritters.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:30:18.218Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:30:18.218Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:30:18.218Z",
+      "updatedAt": "2026-12-09T02:30:18.218Z"
+    },
     {
       "id": "33978110-aebb-4f60-9a3a-379398c618cb",
       "url": "https://store.calicocritters.com/CC4103.html",
