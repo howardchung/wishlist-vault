@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:29:06.100Z",
+  "updatedAt": "2026-12-09T02:29:14.056Z",
   "items": [
     {
       "id": "33978110-aebb-4f60-9a3a-379398c618cb",
@@ -10,21 +10,29 @@
       "description": "Calico Critters®",
       "price": 34.99,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/33978110-aebb-4f60-9a3a-379398c618cb.jpg",
+      "originalImageUrl": "https://store.calicocritters.com/on/demandware.static/-/Sites-masterCatalog_EPOCH_US/default/dw20043a4b/images/large/020373241039_l_00.jpg",
       "sourceDomain": "store.calicocritters.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:29:04.591Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:29:14.019Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:29:04.591Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:29:14.019Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:29:14.018Z",
+        "statusCode": 200,
+        "finalUrl": "https://store.calicocritters.com/CC4103.html",
+        "brand": "Calico Critters",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:29:04.591Z",
-      "updatedAt": "2026-12-09T02:29:04.591Z"
+      "updatedAt": "2026-12-09T02:29:14.019Z",
+      "enrichmentError": null
     },
     {
       "id": "badf260d-8ee2-417e-929a-6efafac3512b",
