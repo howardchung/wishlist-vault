@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:09:09.342Z",
+  "updatedAt": "2026-12-09T03:09:22.602Z",
   "items": [
+    {
+      "id": "d2fb0694-4b45-46e0-9dac-b6d4a1c0a7d3",
+      "url": "https://pickaparty.com/products/smoko-kewpie-in-cups-blind-box-figure?_pos=14&_sid=5c7a077ef&_ss=r",
+      "title": "pickaparty.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T03:09:21.251Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T03:09:21.251Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T03:09:21.251Z",
+      "updatedAt": "2026-12-09T03:09:21.251Z"
+    },
     {
       "id": "d2cc4a8c-7f76-425a-b9f8-644639a95267",
       "url": "https://pickaparty.com/products/kewpish-love-classic-series-blind-box?_pos=7&_sid=5c7a077ef&_ss=r",
