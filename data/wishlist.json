@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:35:07.398Z",
+  "updatedAt": "2026-12-09T02:35:17.525Z",
   "items": [
     {
       "id": "2c29cdc5-3420-4016-bfc0-ccab7dc5bf9f",
@@ -10,21 +10,29 @@
       "description": "Browse our Sylvanian Families - Dokidoki Friends - Hamburger Shop Series Box items available at our Japan shop. Perfect to create an expanded village scene.",
       "price": 12,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/2c29cdc5-3420-4016-bfc0-ccab7dc5bf9f.png",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-dokidoki-friends-hamburger-shop-series-pack-japan-original01.webp?v=1782707351",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:35:06.216Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:35:17.391Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:35:06.216Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:35:17.391Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:35:17.391Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-dokidoki-friends-hamburger-shop-series-box",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:35:06.216Z",
-      "updatedAt": "2026-12-09T02:35:06.216Z"
+      "updatedAt": "2026-12-09T02:35:17.391Z",
+      "enrichmentError": null
     },
     {
       "id": "4b67f255-81ad-4c31-bed5-9bb7bfabff63",
