@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:00:30.130Z",
+  "updatedAt": "2026-12-09T08:02:38.917Z",
   "items": [
+    {
+      "id": "6d33ced2-287b-4955-a795-641082b8201a",
+      "url": "https://pickaparty.com/products/sonny-angel-master-collection-clover-rabbit?_pos=135&_sid=641917336&_ss=r",
+      "title": "pickaparty.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:02:36.541Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:02:36.541Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:02:36.541Z",
+      "updatedAt": "2026-12-09T08:02:36.541Z"
+    },
     {
       "id": "ae2cb784-4a07-459d-9de6-2913ace3fa8d",
       "url": "https://pickaparty.com/products/sonny-angel-summer-island-holiday-special-edition-figure-2022-pink?_pos=74&_sid=641917336&_ss=r",
