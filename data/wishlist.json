@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:51:21.878Z",
+  "updatedAt": "2026-12-09T02:51:32.260Z",
   "items": [
     {
       "id": "20ae0e70-0da5-4f77-9292-78a60f7dc9ab",
@@ -10,21 +10,29 @@
       "description": "Browse our collection of Sylvanian Families / Baby Furniture Collection - Yumeiro Mermaid Original items, featuring beloved houses, vehicles, and accessories available at our Japan online shop. Perfect for play or display, these pieces easily pair with other sets to create an expanded Sylvanian world.",
       "price": 10,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/20ae0e70-0da5-4f77-9292-78a60f7dc9ab.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/SylvanianFamilies-BabyFurnitureCollection-YumeiroMermaid-01.webp?v=1767918716",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:51:20.528Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:51:32.161Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:51:20.528Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:51:32.161Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:51:32.161Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-baby-furniture-collection-yumeiro-mermaid",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:51:20.528Z",
-      "updatedAt": "2026-12-09T02:51:20.528Z"
+      "updatedAt": "2026-12-09T02:51:32.161Z",
+      "enrichmentError": null
     },
     {
       "id": "87efe219-37c8-4972-8589-44c364f47e41",
