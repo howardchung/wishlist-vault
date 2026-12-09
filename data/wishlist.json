@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:08:18.898Z",
+  "updatedAt": "2026-12-09T08:08:29.738Z",
   "items": [
     {
       "id": "4f17cdbb-d8f4-4976-9378-7f407471485a",
@@ -10,21 +10,29 @@
       "description": "Calico Critters - Magical Baby Series - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
       "price": 30,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/4f17cdbb-d8f4-4976-9378-7f407471485a.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/MAGICALBABYSERIESCALICO1.jpg?v=1774395402",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T08:08:17.869Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T08:08:29.599Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:08:17.869Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T08:08:29.599Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T08:08:29.599Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/calico-critters-magical-baby-series-blind-bag?_pos=35&_sid=30a42d4f5&_ss=r",
+        "brand": "Chingonaenergy",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T08:08:17.869Z",
-      "updatedAt": "2026-12-09T08:08:17.869Z"
+      "updatedAt": "2026-12-09T08:08:29.599Z",
+      "enrichmentError": null
     },
     {
       "id": "2ba668ea-a9f2-40ac-b8b6-6f4f2751ad59",
