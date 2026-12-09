@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:57:27.947Z",
+  "updatedAt": "2026-12-09T02:57:38.898Z",
   "items": [
     {
       "id": "1c99b492-07da-4864-b275-d5a7c5b396da",
@@ -10,21 +10,29 @@
       "description": "Browse our collection of Petit Licca-chan / Sanrio Characters Collection / From the charming “Petit Licca-chan” lineup comes a special collaboration featuring beloved Sanrio characters.Each miniature Licca-chan is dressed in a character-inspired costume, capturing the cute and playful spirit of the Sanrio world.",
       "price": 25,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/1c99b492-07da-4864-b275-d5a7c5b396da.png",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/petit-licca-chan-x-sanrio-characters-collection-01.webp?v=1771228697",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:57:26.784Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:57:38.644Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:57:26.784Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:57:38.644Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:57:38.644Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/products/petit-licca-chan-x-sanrio-characters-collection-1?_pos=1&_sid=bd5fa787e&_ss=r",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Hobbies & Creative Arts",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:57:26.784Z",
-      "updatedAt": "2026-12-09T02:57:26.784Z"
+      "updatedAt": "2026-12-09T02:57:38.644Z",
+      "enrichmentError": null
     },
     {
       "id": "37606d3e-47fe-48cf-b9f2-9ae4b7aed1a5",
