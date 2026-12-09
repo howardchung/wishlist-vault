@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:34:19.652Z",
+  "updatedAt": "2026-12-09T02:34:43.687Z",
   "items": [
+    {
+      "id": "4b67f255-81ad-4c31-bed5-9bb7bfabff63",
+      "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-the-fun-showtime-at-the-cactus-house",
+      "title": "Sylvanian Families / The fun showtime at the cactus house | japan online shop OTAKU POP MALL",
+      "titlePlaceholder": false,
+      "description": "Official Sylvanian Families Japan Exclusive The fun showtime at the cactus house. Worldwide shipping.",
+      "price": 49.8,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-the-fun-showtime-at-the-cactus-house01.webp?v=1783565198",
+      "sourceDomain": "otakupopmall.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:34:42.605Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:34:42.605Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:34:42.605Z",
+      "updatedAt": "2026-12-09T02:34:42.605Z"
+    },
     {
       "id": "bd8a7da2-3f07-4dfe-8506-603b3e6001da",
       "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-tiger-adventure-bike",
