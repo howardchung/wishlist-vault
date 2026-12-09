@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T00:16:25.592Z",
+  "updatedAt": "2026-12-09T02:27:49.590Z",
   "items": [
+    {
+      "id": "badf260d-8ee2-417e-929a-6efafac3512b",
+      "url": "https://store.calicocritters.com/CC4078.html",
+      "title": "Baby Christmas Collection",
+      "titlePlaceholder": false,
+      "description": "Calico Critters®",
+      "price": 44,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "store.calicocritters.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:27:47.982Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:27:47.982Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:27:47.982Z",
+      "updatedAt": "2026-12-09T02:27:47.982Z"
+    },
     {
       "id": "45587047-fed4-4569-820c-f3a5695a623d",
       "url": "https://kinokokids.com/collections/monchhichi-monchhichi/products/monchhichi-ladybug-raincoat",
