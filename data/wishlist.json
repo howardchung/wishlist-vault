@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:54:03.710Z",
+  "updatedAt": "2026-12-09T02:54:21.847Z",
   "items": [
     {
       "id": "d383d974-1a6a-4cac-b048-28d7dc2ffc31",
@@ -10,21 +10,29 @@
       "description": "Details Official SMISKI© MerchandiseTotal lineup of 6 different kinds + 1 secretSecret figures are distributed randomly and may not always be included in an assorted box.Product Size: Approx. W3.2~5.1xH3.4~6.6xD4.1~7.1/cmPackage Size: Approx. W6 x D5.2 x H8/cm Please note: By ordering this product, you will receive one",
       "price": 9,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/d383d974-1a6a-4cac-b048-28d7dc2ffc31.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/smiski_moving_01.jpg?v=1754292726",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:54:01.323Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:54:21.799Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:54:01.323Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:54:21.799Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:54:21.799Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/smiski/products/smiski-blind-box-moving-series",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Doll & Action Figure Accessories",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:54:01.323Z",
-      "updatedAt": "2026-12-09T02:54:01.323Z"
+      "updatedAt": "2026-12-09T02:54:21.799Z",
+      "enrichmentError": null
     },
     {
       "id": "69a9acff-0dd8-43d4-9128-3c54280fe7b0",
