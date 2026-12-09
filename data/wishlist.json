@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:56:42.259Z",
+  "updatedAt": "2026-12-09T02:56:52.386Z",
   "items": [
     {
       "id": "37606d3e-47fe-48cf-b9f2-9ae4b7aed1a5",
@@ -10,21 +10,29 @@
       "description": "Browse our collection of Sylvanian Families / This set includes three babies transformed by magic, along with some mysterious friends from the fairy forest./ This original Japanese product is available exclusively at the official select retailers. Add this one-of-a-kind item, hard to find in Japan, to your collection.",
       "price": 40,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/37606d3e-47fe-48cf-b9f2-9ae4b7aed1a5.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-fairy-forest-baby-set01.webp?v=1776242843",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:56:41.248Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:56:52.342Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:56:41.248Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:56:52.342Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:56:52.341Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/products/sylvanian-families-fairy-forest-baby-set?_pos=1&_sid=f1328759e&_ss=r",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:56:41.248Z",
-      "updatedAt": "2026-12-09T02:56:41.248Z"
+      "updatedAt": "2026-12-09T02:56:52.342Z",
+      "enrichmentError": null
     },
     {
       "id": "829cf8c7-f129-4401-ba0c-0dfd8829cda9",
