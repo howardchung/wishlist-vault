@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T00:16:17.426Z",
+  "updatedAt": "2026-12-09T00:16:25.592Z",
   "items": [
     {
       "id": "45587047-fed4-4569-820c-f3a5695a623d",
@@ -10,21 +10,29 @@
       "description": "Brighten up any rainy day with the Monchhichi Ladybug Raincoat Plush! This irresistibly cute plush features Monchhichi dressed in an adorable red ladybug-themed raincoat, complete with black polka dots and a matching hood. 8” tall.    Who is Monchhichi? Born in 1974 in Japan (50 years ago!), Monchhichi is a life compan",
       "price": 40,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/45587047-fed4-4569-820c-f3a5695a623d.jpg",
       "originalImageUrl": "http://kinokokids.com/cdn/shop/files/IMG_9843_1200x1200.jpg?v=1745331670",
       "sourceDomain": "kinokokids.com",
       "status": "wanted",
       "rewardEligible": true,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T00:16:16.150Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T00:16:25.467Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T00:16:16.150Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T00:16:25.467Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T00:16:25.467Z",
+        "statusCode": 200,
+        "finalUrl": "https://kinokokids.com/collections/monchhichi-monchhichi/products/monchhichi-ladybug-raincoat",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T00:16:16.150Z",
-      "updatedAt": "2026-12-09T00:16:16.150Z"
+      "updatedAt": "2026-12-09T00:16:25.467Z",
+      "enrichmentError": null
     },
     {
       "id": "89ae9747-621a-4485-8d97-def18e0b17f4",
