@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:27:59.798Z",
+  "updatedAt": "2026-12-09T02:29:06.100Z",
   "items": [
+    {
+      "id": "33978110-aebb-4f60-9a3a-379398c618cb",
+      "url": "https://store.calicocritters.com/CC4103.html",
+      "title": "Sew Stylish Set - Countryside Friends",
+      "titlePlaceholder": false,
+      "description": "Calico Critters®",
+      "price": 34.99,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "store.calicocritters.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:29:04.591Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:29:04.591Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:29:04.591Z",
+      "updatedAt": "2026-12-09T02:29:04.591Z"
+    },
     {
       "id": "badf260d-8ee2-417e-929a-6efafac3512b",
       "url": "https://store.calicocritters.com/CC4078.html",
