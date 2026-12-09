@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:05:41.163Z",
+  "updatedAt": "2026-12-09T08:06:02.683Z",
   "items": [
+    {
+      "id": "70df4385-dbd7-4e38-889a-343f23cf9ec2",
+      "url": "https://pickaparty.com/products/calico-critters-baby-fairy-tale-series-blind-bag?_pos=18&_sid=30a42d4f5&_ss=r",
+      "title": "pickaparty.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:06:01.068Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:06:01.068Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:06:01.068Z",
+      "updatedAt": "2026-12-09T08:06:01.068Z"
+    },
     {
       "id": "47711074-b042-49b4-a28c-89be5599c15d",
       "url": "https://pickaparty.com/products/calico-critters-baby-fairytale-series-blind-bag?_pos=17&_sid=30a42d4f5&_ss=r",
