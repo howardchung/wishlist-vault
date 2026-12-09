@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T10:51:36.412Z",
+  "updatedAt": "2026-12-09T10:51:49.392Z",
   "items": [
     {
       "id": "746ad0da-ca31-4847-94e2-9c2ef36fe9a5",
@@ -10,21 +10,32 @@
       "description": "Shop Hollybox Pokémon Sweet Dreams Figures. The blind boxes have a random chance to pull six different Pokemon figurines on their sleeping beanie bag, Pikachu, Piplup, Rowlet, Scorbunny, Espurr and Tandemaus.",
       "price": 10,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/746ad0da-ca31-4847-94e2-9c2ef36fe9a5.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/hollybox-pokemon-pokepeace-sweet-dreams-series-figure-blind-box-4897679.jpg?v=1793712548",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T10:51:35.224Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T10:51:49.270Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T10:51:35.224Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T10:51:49.270Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T10:51:49.270Z",
+        "statusCode": 200,
+        "finalUrl": "https://pokeunlimited.com/products/hollybox-pokemon-pokepeace-sweet-dreams-series-figure-blind-box?variant=53731250700582&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=23295899410&gbraid=0AAAAAqtJf2J1xljsBxmUI2Uuc4Xr-Y_j-&gclid=CjwKCAiAleTYBhA6EiwA9YSDKSSjYuUegIShsvSWV7iCkHcGf5t6m6P6-G1B75mdVMv36yJkgSDVBhoCdLgQAvD_BwE",
+        "brand": "Pokemon China",
+        "schemaCategory": "Toys & Games > Toys > Dolls, Playsets & Toy Figures > Home > Hollybox: Pokémon - Pokepeace Sweet Dreams Series Figure Blind Box",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Home",
+          "Hollybox: Pokémon - Pokepeace Sweet Dreams Series Figure Blind Box"
+        ]
       },
       "notes": "",
       "createdAt": "2026-12-09T10:51:35.224Z",
-      "updatedAt": "2026-12-09T10:51:35.224Z"
+      "updatedAt": "2026-12-09T10:51:49.270Z",
+      "enrichmentError": null
     },
     {
       "id": "49b45060-2ccb-4767-81f8-dccfb14c8b08",
