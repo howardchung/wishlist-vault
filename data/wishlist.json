@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:33:25.838Z",
+  "updatedAt": "2026-12-09T02:34:10.215Z",
   "items": [
+    {
+      "id": "bd8a7da2-3f07-4dfe-8506-603b3e6001da",
+      "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-tiger-adventure-bike",
+      "title": "Sylvanian Families / Tiger Adventure Bike | japan online shop OTAKU POP MALL",
+      "titlePlaceholder": false,
+      "description": "Official Sylvanian Families Japan Exclusive Tiger Adventure Bike. Worldwide shipping.",
+      "price": 46,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-tiger-adventure-bike01.webp?v=1783570915",
+      "sourceDomain": "otakupopmall.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:34:08.987Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:34:08.987Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:34:08.987Z",
+      "updatedAt": "2026-12-09T02:34:08.987Z"
+    },
     {
       "id": "7b5fd387-c73b-4f0d-a937-07dfef3b0d1e",
       "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-baby-collection-baby-secret-magical-series",
