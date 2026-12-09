@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:30:31.675Z",
+  "updatedAt": "2026-12-09T02:30:41.426Z",
   "items": [
+    {
+      "id": "6cdd9bb2-dc3f-4e5d-8b93-8d7ced8fa509",
+      "url": "https://store.calicocritters.com/CC4118.html",
+      "title": "Cutie Collectibles -Seaside Friends",
+      "titlePlaceholder": false,
+      "description": "Calico Critters®",
+      "price": 14,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "store.calicocritters.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T02:30:40.267Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T02:30:40.267Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T02:30:40.267Z",
+      "updatedAt": "2026-12-09T02:30:40.267Z"
+    },
     {
       "id": "1505b706-5b72-47fa-9afd-5f584f3d66cf",
       "url": "https://store.calicocritters.com/CC4097.html",
