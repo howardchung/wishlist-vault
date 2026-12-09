@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:01:41.067Z",
+  "updatedAt": "2026-12-09T03:03:50.004Z",
   "items": [
+    {
+      "id": "b564efdd-f1ed-4352-8eb6-1918a73d27bc",
+      "url": "https://pickaparty.com/products/kewpish-love-around-the-world-series-1-blind-box?_pos=1&_sid=5c7a077ef&_ss=r&_su_rec",
+      "title": "pickaparty.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T03:03:48.618Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T03:03:48.618Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T03:03:48.618Z",
+      "updatedAt": "2026-12-09T03:03:48.618Z"
+    },
     {
       "id": "af9cdcfc-6ec0-464a-bf51-f496707855af",
       "url": "https://www.roseyskawaiishop.com/products/petit-licca-chan-care-bears-collection-r122?_pos=8&_sid=1c59995d0&_ss=r",
