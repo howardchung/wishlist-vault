@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:07:27.148Z",
+  "updatedAt": "2026-12-09T08:07:51.926Z",
   "items": [
+    {
+      "id": "2ba668ea-a9f2-40ac-b8b6-6f4f2751ad59",
+      "url": "https://pickaparty.com/products/sylvanian-families-baby-calendar?_pos=29&_sid=30a42d4f5&_ss=r",
+      "title": "Sylvanian Families - Baby Calendar",
+      "titlePlaceholder": false,
+      "description": "Sylvanian Families - Baby Calendar This calendar can display up to 42 baby dolls from the Sylvanian Families. Product Details: Includes Sophie (the white rabbit), stand, and calendar sheets.",
+      "price": 95,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/calicoadvent1.jpg?v=1794266739",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:07:50.619Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:07:50.619Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:07:50.619Z",
+      "updatedAt": "2026-12-09T08:07:50.619Z"
+    },
     {
       "id": "8c43e141-2d28-473c-9333-d54c8689670a",
       "url": "https://pickaparty.com/products/calico-critters-baby-fruit-party-series-2-blind-bag?_pos=19&_sid=30a42d4f5&_ss=r",
