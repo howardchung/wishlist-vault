@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T07:59:12.086Z",
+  "updatedAt": "2026-12-09T07:59:23.180Z",
   "items": [
     {
       "id": "053e0b5e-41e4-4644-8dd6-dfac59a23e79",
@@ -10,21 +10,29 @@
       "description": "Each Sonny Angel in this new series is wearing cactus headgear! The most-loved Rabbit figure headlines the series and is joined by the Monkey, Mouse and Parrot. Each figure is sporting a T-shirt which features a cactus motif on the chest reflecting the design of the headgear. A cactus plant is a great addition to your",
       "price": 75,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/053e0b5e-41e4-4644-8dd6-dfac59a23e79.jpg",
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SONNYCACTUS1.jpg?v=1762737984",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T07:59:10.944Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T07:59:23.075Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T07:59:10.944Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T07:59:23.075Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T07:59:23.075Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/sonny-angel-cactus-series?_pos=59&_sid=641917336&_ss=r",
+        "brand": "Pickaparty",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T07:59:10.944Z",
-      "updatedAt": "2026-12-09T07:59:10.944Z"
+      "updatedAt": "2026-12-09T07:59:23.075Z",
+      "enrichmentError": null
     },
     {
       "id": "db01bbf8-5add-49ea-a23a-b1a931ee9463",
