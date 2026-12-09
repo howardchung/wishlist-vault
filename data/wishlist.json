@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T03:08:32.029Z",
+  "updatedAt": "2026-12-09T03:08:41.174Z",
   "items": [
     {
       "id": "507ee590-9dcf-4a8c-961e-7af4bbc01bde",
       "url": "https://pickaparty.com/products/smoko-holding-things-blind-box-figure?_pos=6&_sid=5c7a077ef&_ss=r",
-      "title": "pickaparty.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Smoko - Kewpie Holding Things - Blind Box Figure",
+      "titlePlaceholder": false,
+      "description": "Hold that thought, Kewpie! Kewpie is on a mission to spread happiness, one tiny treasure at a time! Each figure features Kewpie clutching a different charming item—from a cupcake to a heart balloon, each with its own story to tell. Unbox the fun and find out which keepsake your Kewpie is bringing into your collection! This series includes: Kewpie Holds A Cupcake Kewpie Holds A Heart Kewpie Holds A Kettle Kewpie Holds A Butterfly Kewpie Holds A Frog Kewpie Holds A Jam Jar Check out more in the Smoko Collection",
+      "price": 16,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/507ee590-9dcf-4a8c-961e-7af4bbc01bde.jpg",
+      "originalImageUrl": "https://pickaparty.com/cdn/shop/files/KewpieHoldingThings1_1809x.jpg?v=1761435222",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T03:08:30.709Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T03:08:40.867Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T03:08:30.709Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T03:08:40.867Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T03:08:40.866Z",
+        "statusCode": 200,
+        "finalUrl": "https://pickaparty.com/products/smoko-holding-things-blind-box-figure?_pos=6&_sid=5c7a077ef&_ss=r",
+        "brand": "Pickaparty",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T03:08:30.709Z",
-      "updatedAt": "2026-12-09T03:08:30.709Z"
+      "updatedAt": "2026-12-09T03:08:40.867Z",
+      "enrichmentError": null
     },
     {
       "id": "b564efdd-f1ed-4352-8eb6-1918a73d27bc",
