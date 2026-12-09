@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:08:29.738Z",
+  "updatedAt": "2026-12-09T08:08:48.205Z",
   "items": [
+    {
+      "id": "e72172f9-dfe5-4ed6-b1ab-8d7d22eb479b",
+      "url": "https://pickaparty.com/products/calico-critters-baby-treats-series-blind-bag?_pos=37&_sid=30a42d4f5&_ss=r",
+      "title": "Calico Critters - Baby Treats Series - Blind Bag",
+      "titlePlaceholder": false,
+      "description": "Calico Critters - Baby Treats Series - Blind Bag *Please note packaging will be Sylvanian Families! Check out more in the Blind Bag Collection",
+      "price": 15,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/BABYTREATSSERIESCALICO1.jpg?v=1774465892",
+      "sourceDomain": "pickaparty.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-09T08:08:47.205Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-09T08:08:47.205Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-09T08:08:47.205Z",
+      "updatedAt": "2026-12-09T08:08:47.205Z"
+    },
     {
       "id": "4f17cdbb-d8f4-4976-9378-7f407471485a",
       "url": "https://pickaparty.com/products/calico-critters-magical-baby-series-blind-bag?_pos=35&_sid=30a42d4f5&_ss=r",
