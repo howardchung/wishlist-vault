@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T02:34:10.215Z",
+  "updatedAt": "2026-12-09T02:34:19.652Z",
   "items": [
     {
       "id": "bd8a7da2-3f07-4dfe-8506-603b3e6001da",
@@ -10,21 +10,29 @@
       "description": "Official Sylvanian Families Japan Exclusive Tiger Adventure Bike. Worldwide shipping.",
       "price": 46,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/bd8a7da2-3f07-4dfe-8506-603b3e6001da.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-tiger-adventure-bike01.webp?v=1783570915",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-09T02:34:08.987Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-09T02:34:19.437Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:34:08.987Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-09T02:34:19.437Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-09T02:34:19.437Z",
+        "statusCode": 200,
+        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-tiger-adventure-bike",
+        "brand": "OtakuPopMall",
+        "schemaCategory": "Dolls, Playsets & Toy Figures",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-09T02:34:08.987Z",
-      "updatedAt": "2026-12-09T02:34:08.987Z"
+      "updatedAt": "2026-12-09T02:34:19.437Z",
+      "enrichmentError": null
     },
     {
       "id": "7b5fd387-c73b-4f0d-a937-07dfef3b0d1e",
