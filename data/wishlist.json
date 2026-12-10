@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:50:15.898Z",
+  "updatedAt": "2026-12-10T22:50:25.709Z",
   "items": [
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
@@ -617,38 +617,6 @@
       "notes": "",
       "createdAt": "2026-12-09T07:59:10.944Z",
       "updatedAt": "2026-12-10T22:49:38.322Z",
-      "enrichmentError": null
-    },
-    {
-      "id": "027f412d-af03-4882-9a5b-171439d152d5",
-      "url": "https://pickaparty.com/products/copy-of-sonny-angel-winter-wonderland-series-1?_pos=3&_sid=641917336&_ss=r",
-      "title": "Sonny Angel - Home Sweet Home Series",
-      "titlePlaceholder": false,
-      "description": "Spend some quality time at home with Sonny Angel! The Home Sweet Home Series is a perfect way to celebrate your hobbies - and Sonny Angel is the perfect companion.  Whether you are cooking in the kitchen or organizing your bookshelf, Sonny Angel is always by your side to watch over you and make you smile. Sonny angels",
-      "price": 165,
-      "currency": "USD",
-      "imagePath": "images/027f412d-af03-4882-9a5b-171439d152d5.jpg",
-      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SonnyHomeSweet1.jpg?v=1712127756",
-      "sourceDomain": "pickaparty.com",
-      "status": "wanted",
-      "rewardEligible": true,
-      "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-09T07:57:43.132Z",
-        "imageArchived": true,
-        "fetchedAt": "2026-12-09T07:57:43.131Z",
-        "statusCode": 200,
-        "finalUrl": "https://pickaparty.com/products/copy-of-sonny-angel-winter-wonderland-series-1?_pos=3&_sid=641917336&_ss=r",
-        "brand": "Pickaparty",
-        "schemaCategory": "",
-        "schemaType": "Product",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-09T07:57:32.569Z",
-      "updatedAt": "2026-12-10T22:49:33.819Z",
       "enrichmentError": null
     },
     {
