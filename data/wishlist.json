@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T21:49:40.284Z",
+  "updatedAt": "2026-12-10T22:50:07.405Z",
   "items": [
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
@@ -46,7 +46,7 @@
       "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10000/P9671_701E10148_01.jpg",
       "sourceDomain": "pokemoncenter.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-09T11:08:04.937Z",
       "needsEnrichment": false,
@@ -63,7 +63,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T11:07:54.315Z",
-      "updatedAt": "2026-12-09T11:08:04.937Z",
+      "updatedAt": "2026-12-10T22:48:50.821Z",
       "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
@@ -142,7 +142,7 @@
       "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10025/P11224_72-10558-101_01.jpg",
       "sourceDomain": "pokemoncenter.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-09T11:02:02.445Z",
       "needsEnrichment": false,
@@ -159,7 +159,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T11:01:48.081Z",
-      "updatedAt": "2026-12-09T11:02:02.445Z",
+      "updatedAt": "2026-12-10T22:48:45.189Z",
       "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
@@ -375,7 +375,7 @@
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/calicoadvent1.jpg?v=1794266739",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -392,7 +392,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T08:07:50.619Z",
-      "updatedAt": "2026-12-09T08:08:02.316Z",
+      "updatedAt": "2026-12-10T22:49:48.803Z",
       "enrichmentError": null
     },
     {
@@ -567,7 +567,7 @@
       "originalImageUrl": "https://pickaparty.com/cdn/shop/files/Clover_1_1809x.jpg?v=1789942751",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -584,39 +584,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T08:02:36.541Z",
-      "updatedAt": "2026-12-09T08:02:49.564Z",
-      "enrichmentError": null
-    },
-    {
-      "id": "ae2cb784-4a07-459d-9de6-2913ace3fa8d",
-      "url": "https://pickaparty.com/products/sonny-angel-summer-island-holiday-special-edition-figure-2022-pink?_pos=74&_sid=641917336&_ss=r",
-      "title": "Sonny Angel - Summer Island Holiday Special Edition Figure 2022 - Morn",
-      "titlePlaceholder": false,
-      "description": "Sonny Angel - Summer Island Holiday Special Edition Figure 2022 - Pink Sonny will be shipped in original packaging! Blue ocean, white sandy beaches, and shining sun. The long-awaited hot summer is here! This figure was designed based on the theme of “Sonny Angel’s holiday on an everlasting summer island.” Sonny Angel i",
-      "price": 295,
-      "currency": "USD",
-      "imagePath": "images/ae2cb784-4a07-459d-9de6-2913ace3fa8d.jpg",
-      "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SONNYSUMMERISLANDPINK1.jpg?v=1773449148",
-      "sourceDomain": "pickaparty.com",
-      "status": "wanted",
-      "rewardEligible": false,
-      "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-09T08:00:29.955Z",
-        "imageArchived": true,
-        "fetchedAt": "2026-12-09T08:00:29.955Z",
-        "statusCode": 200,
-        "finalUrl": "https://pickaparty.com/products/sonny-angel-summer-island-holiday-special-edition-figure-2022-pink?_pos=74&_sid=641917336&_ss=r",
-        "brand": "Pickaparty",
-        "schemaCategory": "",
-        "schemaType": "Product",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-09T08:00:19.786Z",
-      "updatedAt": "2026-12-09T08:00:29.955Z",
+      "updatedAt": "2026-12-10T22:49:42.122Z",
       "enrichmentError": null
     },
     {
@@ -631,7 +599,7 @@
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SONNYCACTUS1.jpg?v=1762737984",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -648,7 +616,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T07:59:10.944Z",
-      "updatedAt": "2026-12-09T07:59:23.075Z",
+      "updatedAt": "2026-12-10T22:49:38.322Z",
       "enrichmentError": null
     },
     {
@@ -663,7 +631,7 @@
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/bugs_world_1_b0ec2a9e-1f4c-426f-b89f-88ea06525c44.jpg?v=1791673937",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -680,7 +648,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T07:58:18.027Z",
-      "updatedAt": "2026-12-09T07:58:32.577Z",
+      "updatedAt": "2026-12-10T22:49:35.392Z",
       "enrichmentError": null
     },
     {
@@ -695,7 +663,7 @@
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SonnyHomeSweet1.jpg?v=1712127756",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -712,7 +680,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T07:57:32.569Z",
-      "updatedAt": "2026-12-09T07:57:43.132Z",
+      "updatedAt": "2026-12-10T22:49:33.819Z",
       "enrichmentError": null
     },
     {
@@ -1239,7 +1207,7 @@
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-the-fun-showtime-at-the-cactus-house01.webp?v=1783565198",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1256,7 +1224,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:34:42.605Z",
-      "updatedAt": "2026-12-09T02:34:52.832Z",
+      "updatedAt": "2026-12-10T22:49:06.080Z",
       "enrichmentError": null
     },
     {
@@ -1271,7 +1239,7 @@
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-tiger-adventure-bike01.webp?v=1783570915",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1288,7 +1256,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:34:08.987Z",
-      "updatedAt": "2026-12-09T02:34:19.437Z",
+      "updatedAt": "2026-12-10T22:49:07.581Z",
       "enrichmentError": null
     },
     {
