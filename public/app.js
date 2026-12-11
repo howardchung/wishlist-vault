@@ -28,7 +28,6 @@ const els = {
   saveChangesBtn: document.getElementById('saveChangesBtn'),
   discardBtn: document.getElementById('discardBtn'),
   syncBtn: document.getElementById('syncBtn'),
-  checkAllBtn: document.getElementById('checkAllBtn'),
   exportBtn: document.getElementById('exportBtn'),
   settingsBtn: document.getElementById('settingsBtn'),
 
@@ -65,7 +64,6 @@ const els = {
   statTotal: document.getElementById('statTotal'),
   statValue: document.getElementById('statValue'),
   statPurchased: document.getElementById('statPurchased'),
-  statRemoved: document.getElementById('statRemoved'),
   websitePills: document.getElementById('websitePills'),
   searchInput: document.getElementById('searchInput'),
   statusFilter: document.getElementById('statusFilter'),
@@ -176,20 +174,18 @@ function computeStats(items) {
   const totalsByCurrency = {};
   let wantedCount = 0;
   let purchasedCount = 0;
-  let removedCount = 0;
 
   for (const item of items) {
     const site = getWebsite(item);
     websites[site] = (websites[site] || 0) + 1;
     if (item.status === 'purchased') purchasedCount++;
     else wantedCount++;
-    if (item.linkStatus === 'removed') removedCount++;
     if (item.price !== null && item.price !== undefined && item.status !== 'purchased') {
       const cur = item.currency || 'USD';
       totalsByCurrency[cur] = (totalsByCurrency[cur] || 0) + Number(item.price);
     }
   }
-  return { totalItems: items.length, wantedCount, purchasedCount, removedCount, websites, totalsByCurrency };
+  return { totalItems: items.length, wantedCount, purchasedCount, websites, totalsByCurrency };
 }
 
 function getFilteredItems() {
@@ -308,7 +304,6 @@ function renderAll() {
   const stats = computeStats(state.allItems);
   els.statTotal.textContent = String(stats.totalItems);
   els.statPurchased.textContent = String(stats.purchasedCount);
-  els.statRemoved.textContent = String(stats.removedCount);
 
   const currencies = Object.entries(stats.totalsByCurrency);
   els.statValue.textContent = currencies.length
@@ -580,7 +575,6 @@ async function connectGitHub(cfg, btnEl) {
     els.storageBadge.classList.remove('hidden');
     els.storageBadge.classList.toggle('is-github', state.client.canWrite);
     els.syncBtn.classList.remove('hidden');
-    els.checkAllBtn.classList.toggle('hidden', !state.client.canWrite);
     els.exportBtn.classList.remove('hidden');
     els.settingsBtn.textContent = state.client.canWrite ? 'Settings' : 'Add Token to Edit';
     clearPendingChanges();
@@ -613,7 +607,6 @@ function showDisconnectedState() {
   els.storageBadge.classList.add('hidden');
   clearPendingChanges();
   els.syncBtn.classList.add('hidden');
-  els.checkAllBtn.classList.add('hidden');
   els.exportBtn.classList.add('hidden');
   els.settingsBtn.textContent = 'GitHub Setup';
 }
@@ -898,20 +891,6 @@ els.syncBtn.addEventListener('click', async () => {
   await syncFromGitHub(false);
   els.syncBtn.disabled = false;
   els.syncBtn.textContent = 'Sync';
-});
-
-els.checkAllBtn.addEventListener('click', async () => {
-  els.checkAllBtn.disabled = true;
-  els.checkAllBtn.textContent = 'Triggering...';
-  try {
-    await state.client.triggerWorkflow('check-links');
-    showToast('Link-check GitHub Action triggered! Click Sync in ~20s for results.');
-  } catch (err) {
-    showToast(err.message);
-  } finally {
-    els.checkAllBtn.disabled = false;
-    els.checkAllBtn.textContent = 'Check Links';
-  }
 });
 
 els.exportBtn.addEventListener('click', () => {

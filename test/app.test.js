@@ -46,10 +46,9 @@ test('parsePriceValue and extractMetadataFromHtml parse JSON-LD product pages', 
   assert.equal(suggestionMeta.price, null);
 });
 
-test('PWA github-client reads/writes wishlist, archives private images, and dispatches workflow', async () => {
+test('PWA github-client reads/writes wishlist and archives private images', async () => {
   const files = new Map();
   let shaCounter = 1;
-  let dispatchedMode = null;
   const token = 'ghp_test_client_token';
 
   const mockGithub = http.createServer(async (req, res) => {
@@ -66,12 +65,6 @@ test('PWA github-client reads/writes wishlist, archives private images, and disp
     if (reqUrl.pathname === '/repos/octocat/wishlist' && req.method === 'GET') {
       res.writeHead(200, { 'Content-Type': 'application/json' });
       return res.end(JSON.stringify({ full_name: 'octocat/wishlist', private: true, default_branch: 'main' }));
-    }
-
-    if (reqUrl.pathname === '/repos/octocat/wishlist/actions/workflows/wishlist-bot.yml/dispatches' && req.method === 'POST') {
-      dispatchedMode = body.inputs?.mode || null;
-      res.writeHead(204);
-      return res.end();
     }
 
     const prefix = '/repos/octocat/wishlist/contents/';
@@ -144,9 +137,6 @@ test('PWA github-client reads/writes wishlist, archives private images, and disp
     const imgData = await client.fetchImageBytes(imgPath);
     assert.deepEqual(Buffer.from(imgData.bytes), TINY_PNG);
 
-    await client.triggerWorkflow('check-links');
-    assert.equal(dispatchedMode, 'check-links');
-
     await client.deleteImage(imgPath);
     assert.ok(!files.has(imgPath));
   } finally {
@@ -197,16 +187,11 @@ test('PWA github-client supports unauthenticated read-only mode on public repos'
   }
 });
 
-test('GitHub Actions wishlist-bot enriches new links and preserves snapshots when listings are removed', async () => {
+test('GitHub Actions wishlist-bot enriches new links and retries failed items', async () => {
   process.env.ALLOW_LOCAL_FETCH = '1';
   const tmpRepo = await fs.mkdtemp(path.join(os.tmpdir(), 'wishlist-bot-test-'));
 
-  let listingRemoved = false;
   const merchant = http.createServer((req, res) => {
-    if (listingRemoved) {
-      res.writeHead(410);
-      return res.end('Gone');
-    }
     if (req.url === '/product/keyboard') {
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
       return res.end(`
@@ -269,21 +254,7 @@ test('GitHub Actions wishlist-bot enriches new links and preserves snapshots whe
     const savedImg = await fs.readFile(path.join(tmpRepo, item.imagePath));
     assert.deepEqual(savedImg, TINY_PNG);
 
-    // 3. Original listing is removed (HTTP 410); GitHub Action runs check-links
-    listingRemoved = true;
-    const checkRes = await runWishlistBot({ repoRoot: tmpRepo, mode: 'check-links' });
-    assert.equal(checkRes.changed, true);
-
-    saved = JSON.parse(await fs.readFile(dataFile, 'utf8'));
-    item = saved.items[0];
-    assert.equal(item.linkStatus, 'removed');
-    assert.equal(item.title, 'Keychron Q1 Pro Mechanical Keyboard');
-    assert.equal(item.price, 199);
-    assert.equal(item.description, 'Wireless CNC aluminum mechanical keyboard.');
-    assert.equal(item.imagePath, 'images/kb-1.png');
-
-    // 4. --retry-failed retries items that previously recorded an enrichmentError
-    listingRemoved = false;
+    // 3. --retry-failed retries items that previously recorded an enrichmentError
     await fs.writeFile(
       dataFile,
       JSON.stringify({

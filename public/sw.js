@@ -1,4 +1,4 @@
-const CACHE_NAME = 'wishlist-vault-pwa-v11';
+const CACHE_NAME = 'wishlist-vault-pwa-v12';
 const SHELL_ASSETS = [
   './',
   './index.html',

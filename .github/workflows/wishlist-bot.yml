@@ -1,22 +1,10 @@
-name: Wishlist Bot (Enrich & Link Check)
+name: Wishlist Bot (Enrich)
 
 on:
   push:
     paths:
       - 'data/wishlist.json'
-  schedule:
-    # Weekly link-rot check every Monday at 09:00 UTC
-    - cron: '0 9 * * 1'
   workflow_dispatch:
-    inputs:
-      mode:
-        description: 'Action to run (enrich new items or check all links)'
-        required: true
-        default: 'check-links'
-        type: choice
-        options:
-          - enrich
-          - check-links
 
 permissions:
   contents: write
@@ -37,19 +25,8 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Determine mode
-        id: mode
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            echo "value=check-links" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "value=${{ github.event.inputs.mode }}" >> "$GITHUB_OUTPUT"
-          else
-            echo "value=enrich" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Run wishlist bot (${{ steps.mode.outputs.value }})
-        run: node scripts/wishlist-bot.js --mode "${{ steps.mode.outputs.value }}"
+      - name: Run wishlist bot
+        run: node scripts/wishlist-bot.js --mode enrich
 
       - name: Commit archived metadata and images
         run: |
@@ -57,7 +34,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/wishlist.json images/ 2>/dev/null || git add data/wishlist.json
-            git commit -m "chore(wishlist): ${{ steps.mode.outputs.value }} items [skip ci]"
+            git commit -m "chore(wishlist): enrich items [skip ci]"
             git push
           else
             echo "No wishlist changes to commit."

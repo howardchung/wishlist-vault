@@ -7,7 +7,7 @@
   <title>Wishlist Vault — Persistent Item Wishlist</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-  <link rel="stylesheet" href="./styles.css?v=11" />
+  <link rel="stylesheet" href="./styles.css?v=12" />
 </head>
 <body>
   <div class="app-shell">
@@ -27,9 +27,6 @@
         <span id="storageBadge" class="storage-badge hidden" title="Connected GitHub repository"></span>
         <button id="syncBtn" class="btn btn-secondary hidden" title="Pull latest wishlist state from GitHub">
           Sync
-        </button>
-        <button id="checkAllBtn" class="btn btn-secondary hidden" title="Trigger GitHub Action to check whether original links are still live">
-          Check Links
         </button>
         <button id="exportBtn" class="btn btn-secondary hidden">
           Export JSON
@@ -65,7 +62,7 @@
           <span>Fine-Grained Personal Access Token (optional for public read-only)</span>
           <input id="sToken" type="password" placeholder="github_pat_... (needed to add/edit items)" autocomplete="off" />
           <small class="field-hint">
-            Stored only in this browser's localStorage. Grant <strong>Contents: Read &amp; write</strong> (and optionally <strong>Actions: Read &amp; write</strong> for the Check Links button) scoped only to this repo.
+            Stored only in this browser's localStorage. Grant <strong>Contents: Read &amp; write</strong> scoped only to this repo.
           </small>
         </label>
         <div class="preview-actions">
@@ -181,10 +178,6 @@
         <div class="stat-card">
           <span class="stat-label">Purchased</span>
           <strong id="statPurchased" class="stat-value">0</strong>
-        </div>
-        <div class="stat-card">
-          <span class="stat-label">Removed Listings Preserved</span>
-          <strong id="statRemoved" class="stat-value">0</strong>
         </div>
       </section>
 

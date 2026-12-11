@@ -51,7 +51,6 @@ export function createGitHubClient({
   isPrivate = false,
   dataPath = 'data/wishlist.json',
   imagesPrefix = 'images',
-  workflowFile = 'wishlist-bot.yml',
   apiBase = 'https://api.github.com',
 }) {
   if (!owner || !repo) {
@@ -295,27 +294,6 @@ export function createGitHubClient({
     }).catch(() => {});
   }
 
-  async function triggerWorkflow(mode = 'check-links') {
-    const endpoint = `/repos/${encodedOwner}/${encodedRepo}/actions/workflows/${encodeURIComponent(workflowFile)}/dispatches`;
-    const res = await request(endpoint, {
-      method: 'POST',
-      body: {
-        ref: branch,
-        inputs: { mode },
-      },
-    });
-    if (res.status === 204 || res.ok) {
-      return { ok: true };
-    }
-    if (res.status === 403) {
-      throw new Error('Token needs "Actions: Read and write" permission to trigger link checks from the app.');
-    }
-    if (res.status === 404) {
-      throw new Error(`Workflow .github/workflows/${workflowFile} not found in ${owner}/${repo}.`);
-    }
-    throw new Error(`Failed to trigger workflow (${res.status}): ${res.data?.message || 'Unknown error'}`);
-  }
-
   function clearImageCache() {
     for (const { blobUrl } of imageBlobCache.values()) {
       try {
@@ -328,7 +306,7 @@ export function createGitHubClient({
   }
 
   return {
-    config: { owner, repo, branch, dataPath, imagesPrefix, workflowFile },
+    config: { owner, repo, branch, dataPath, imagesPrefix },
     canWrite,
     verifyConnection,
     loadItems,
@@ -339,7 +317,6 @@ export function createGitHubClient({
     getPublicImageUrl,
     getImageObjectUrl,
     deleteImage,
-    triggerWorkflow,
     clearImageCache,
   };
 }

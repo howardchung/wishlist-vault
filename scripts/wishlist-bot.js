@@ -4,7 +4,6 @@ import { fileURLToPath } from 'node:url';
 import {
   fetchAndExtract,
   fetchImageBuffer,
-  checkLinkStatus,
 } from '../src/scraper.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -129,21 +128,6 @@ export async function runWishlistBot({
       item.updatedAt = now;
       changed = true;
     }
-  } else if (mode === 'check-links') {
-    const now = new Date().toISOString();
-    await Promise.all(
-      items.map(async (item) => {
-        processed++;
-        const result = await checkLinkStatus(item.url);
-        if (item.linkStatus !== result.linkStatus) {
-          item.linkStatus = result.linkStatus;
-          item.updatedAt = now;
-          changed = true;
-        }
-        item.lastCheckedAt = now;
-        changed = true;
-      })
-    );
   } else {
     throw new Error(`Unknown mode: ${mode}`);
   }
