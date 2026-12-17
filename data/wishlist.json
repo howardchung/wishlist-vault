@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:50:25.709Z",
+  "updatedAt": "2026-12-17T22:15:56.386Z",
   "items": [
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
@@ -141,8 +141,8 @@
       "imagePath": "images/5328ec1e-425f-4f85-86ae-ea4cfe32178f.jpg",
       "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10025/P11224_72-10558-101_01.jpg",
       "sourceDomain": "pokemoncenter.com",
-      "status": "wanted",
-      "rewardEligible": true,
+      "status": "purchased",
+      "rewardEligible": false,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-09T11:02:02.445Z",
       "needsEnrichment": false,
@@ -159,7 +159,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T11:01:48.081Z",
-      "updatedAt": "2026-12-10T22:48:45.189Z",
+      "updatedAt": "2026-12-17T22:15:55.636Z",
       "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
