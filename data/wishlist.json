@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:15:56.386Z",
+  "updatedAt": "2026-12-17T22:17:26.608Z",
   "items": [
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
@@ -950,7 +950,7 @@
       "imagePath": "images/d383d974-1a6a-4cac-b048-28d7dc2ffc31.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/smiski_moving_01.jpg?v=1754292726",
       "sourceDomain": "otakupopmall.com",
-      "status": "wanted",
+      "status": "purchased",
       "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
@@ -968,7 +968,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:54:01.323Z",
-      "updatedAt": "2026-12-09T02:54:21.799Z",
+      "updatedAt": "2026-12-17T22:16:54.434Z",
       "enrichmentError": null
     },
     {
@@ -982,7 +982,7 @@
       "imagePath": "images/69a9acff-0dd8-43d4-9128-3c54280fe7b0.jpg",
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/smiski-hanging-figure-christmas-style-01.webp?v=1795754354",
       "sourceDomain": "otakupopmall.com",
-      "status": "wanted",
+      "status": "purchased",
       "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
@@ -1000,7 +1000,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:53:35.046Z",
-      "updatedAt": "2026-12-09T02:53:46.192Z",
+      "updatedAt": "2026-12-17T22:16:58.353Z",
       "enrichmentError": null
     },
     {
