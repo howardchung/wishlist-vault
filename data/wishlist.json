@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:17:26.608Z",
+  "updatedAt": "2026-12-18T02:43:07.258Z",
   "items": [
+    {
+      "id": "fdeb1de4-dc1d-4368-9314-0f70a015cdbf",
+      "url": "https://arttoyfamilia.com/products/skullpanda-casa-batllo-figure?srsltid=AY6E963NNXg1uY0M2z3objB80rPHTB80hxGdQDNjlDj6kEtOTtRBdgyU",
+      "title": "arttoyfamilia.com",
+      "titlePlaceholder": true,
+      "description": "",
+      "price": null,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": null,
+      "sourceDomain": "arttoyfamilia.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-18T02:42:59.252Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-18T02:42:59.252Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-18T02:42:59.252Z",
+      "updatedAt": "2026-12-18T02:42:59.252Z"
+    },
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
       "url": "https://www.etsy.com/listing/4501774593/12-pocket-custom-commission-bedazzled?ref=user_profile&logging_key=32128e7493cb3495a718ab0760c6e3434c3d7242%3A4501774593",
