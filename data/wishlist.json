@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:44:21.842Z",
+  "updatedAt": "2026-12-18T02:44:31.062Z",
   "items": [
     {
       "id": "99135914-2a0d-4337-8e49-e5d5262780a6",
@@ -14,7 +14,7 @@
       "originalImageUrl": "https://arttoyfamilia.com/cdn/shop/files/Popmart_Skullpanda_Casa_Batll_Figure_1_1024x1024.jpg?v=1796992466",
       "sourceDomain": "arttoyfamilia.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-18T02:44:21.810Z",
       "needsEnrichment": false,
@@ -31,7 +31,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-18T02:43:43.046Z",
-      "updatedAt": "2026-12-18T02:44:21.810Z",
+      "updatedAt": "2026-12-18T02:44:29.981Z",
       "enrichmentError": null
     },
     {
