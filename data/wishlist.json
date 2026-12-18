@@ -1,30 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:43:45.714Z",
+  "updatedAt": "2026-12-18T02:44:21.842Z",
   "items": [
     {
       "id": "99135914-2a0d-4337-8e49-e5d5262780a6",
       "url": "https://arttoyfamilia.com/products/skullpanda-casa-batllo-figure?srsltid=AY6E963NNXg1uY0M2z3objB80rPHTB80hxGdQDNjlDj6kEtOTtRBdgyU",
-      "title": "arttoyfamilia.com",
-      "titlePlaceholder": true,
-      "description": "",
-      "price": null,
+      "title": "Skullpanda × Casa Batlló Figure",
+      "titlePlaceholder": false,
+      "description": "Skullpanda × Casa Batlló Figure. Photos are for display only - you will receive a figure sealed in box unless otherwise noted. Authenticity Guaranteed: The items that you will be receiving will be authentic POP MART items, or your money back!",
+      "price": 168,
       "currency": "USD",
-      "imagePath": null,
-      "originalImageUrl": null,
+      "imagePath": "images/99135914-2a0d-4337-8e49-e5d5262780a6.jpg",
+      "originalImageUrl": "https://arttoyfamilia.com/cdn/shop/files/Popmart_Skullpanda_Casa_Batll_Figure_1_1024x1024.jpg?v=1796992466",
       "sourceDomain": "arttoyfamilia.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-18T02:43:43.046Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-18T02:44:21.810Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-18T02:43:43.046Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-18T02:44:21.810Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-18T02:44:21.810Z",
+        "statusCode": 200,
+        "finalUrl": "https://arttoyfamilia.com/products/skullpanda-casa-batllo-figure?srsltid=AY6E963NNXg1uY0M2z3objB80rPHTB80hxGdQDNjlDj6kEtOTtRBdgyU",
+        "brand": "POP MART",
+        "schemaCategory": "",
+        "schemaType": "Product",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-18T02:43:43.046Z",
-      "updatedAt": "2026-12-18T02:43:43.046Z"
+      "updatedAt": "2026-12-18T02:44:21.810Z",
+      "enrichmentError": null
     },
     {
       "id": "79061daf-f3d4-4917-a6f2-6c752ea4da2f",
