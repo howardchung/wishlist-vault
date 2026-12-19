@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:44:31.062Z",
+  "updatedAt": "2026-12-19T23:59:19.967Z",
   "items": [
+    {
+      "id": "f88260e3-03e5-4804-9231-acc84a22abb4",
+      "url": "https://us.jellycat.com/heart-dragon/?_gl=1*1fhir8k*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiA85jZBhCrARIsAE592k_ls_A74hpZ5PCbzKUF5X_ShPzP0pMZ4ZYjE0nwmfUh_xM6zu-BMRUaAqObEALw_wcB&gbraid=0AAAAADtxRQCwTDPksdfNuOeW4sU5H-YAy",
+      "title": "Heart Dragon",
+      "titlePlaceholder": false,
+      "description": "Buy Heart Dragon online from the Official Jellycat store. Shop authentic Jellycat stuffed toys and gifts. Free US delivery on orders over $75.",
+      "price": 80,
+      "currency": "USD",
+      "imagePath": null,
+      "originalImageUrl": "https://cdn11.bigcommerce.com/s-23s5gfmhr7/products/1918/images/54790/VAL2DD__76550.1797547588.386.513.png?c=1",
+      "sourceDomain": "us.jellycat.com",
+      "status": "wanted",
+      "rewardEligible": false,
+      "linkStatus": "unknown",
+      "lastCheckedAt": "2026-12-19T23:59:18.694Z",
+      "needsEnrichment": true,
+      "snapshotMeta": {
+        "archivedAt": "2026-12-19T23:59:18.694Z",
+        "imageArchived": false
+      },
+      "notes": "",
+      "createdAt": "2026-12-19T23:59:18.694Z",
+      "updatedAt": "2026-12-19T23:59:18.694Z"
+    },
     {
       "id": "99135914-2a0d-4337-8e49-e5d5262780a6",
       "url": "https://arttoyfamilia.com/products/skullpanda-casa-batllo-figure?srsltid=AY6E963NNXg1uY0M2z3objB80rPHTB80hxGdQDNjlDj6kEtOTtRBdgyU",
