@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T02:49:12.095Z",
+  "updatedAt": "2026-12-21T02:49:42.420Z",
   "items": [
     {
       "id": "8576e211-a2b6-4f20-9aa6-d63b31488a09",
@@ -10,21 +10,29 @@
       "description": "Epoch Sylvanian Families FS-61 sunflower theme Hamster Family set. Known as Calico Critters in the US. Sourced in Japan.",
       "price": 55,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/8576e211-a2b6-4f20-9aa6-d63b31488a09.jpg",
       "originalImageUrl": "http://natsuyama365.com/cdn/shop/files/2025-08-19T171924.816.png?v=1790017942",
       "sourceDomain": "natsuyama365.com",
       "status": "wanted",
       "rewardEligible": false,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-21T02:49:10.644Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2026-12-21T02:49:42.367Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-21T02:49:10.644Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-21T02:49:42.367Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-21T02:49:42.367Z",
+        "statusCode": 200,
+        "finalUrl": "https://natsuyama365.com/products/sylvanian-families-fs-61-sunflower-hamster-family?variant=67824554541360&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gad_source=1&gad_campaignid=24354312854&gbraid=0AAAABE0cKEe7V-RG2PFJAxaWzLlyw5pIx&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwIyDgz03BLcPRjBpfOjBvbhbwqn_M7w8JH21OSBvrK3Lt2MQNTke_gaAglrEALw_wcB",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-21T02:49:10.644Z",
-      "updatedAt": "2026-12-21T02:49:10.644Z"
+      "updatedAt": "2026-12-21T02:49:42.367Z",
+      "enrichmentError": null
     },
     {
       "id": "f88260e3-03e5-4804-9231-acc84a22abb4",
