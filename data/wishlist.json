@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:43:30.783Z",
+  "updatedAt": "2026-12-22T01:43:44.769Z",
   "items": [
     {
       "id": "a6053acd-9ef8-4fd0-b27e-00ace9ac2589",
@@ -10,21 +10,29 @@
       "description": "Cute decor: 2 plants in smiling pots with adjustable arms",
       "price": 22.99,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/a6053acd-9ef8-4fd0-b27e-00ace9ac2589.jpg",
       "originalImageUrl": "https://www.lego.com/cdn/cs/set/assets/blt304f8f789e3011aa/blt5b2fb3bc68725428-11518_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
       "sourceDomain": "lego.com",
       "status": "wanted",
       "rewardEligible": false,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2026-12-22T01:43:29.893Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2026-12-22T01:43:44.701Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2026-12-22T01:43:29.893Z",
-        "imageArchived": false
+        "archivedAt": "2026-12-22T01:43:44.701Z",
+        "imageArchived": true,
+        "fetchedAt": "2026-12-22T01:43:44.701Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.lego.com/en-us/product/lovely-plants-11518?ef_id=CjwKCAiAuaPZBhBXEiwAYNuvuqM09DjaM6vlg7CQXiENA05IrqxrwchGIw7fOatatVAG-zvZ6pKPMRoCmLoQAvD_BwE:G:s&s_kwcid=AL!790!3!!!!x!!!19930801844!&cmp=KAC-INI-GOOGUS-GO-US_GL-EN-RE-SP-BUY-CREATE-MB_ALWAYS_ON-SHOP-BP-PMAX-ALL-CIDNA00000-PMAX-MP&gclsrc=aw.ds&gad_source=1&gad_campaignid=19930807088&gbraid=0AAAAADESMXKHsqMAIBQW82pzwk9iMgFwk&gclid=CjwKCAiAuaPZBhBXEiwAYNuvuqM09DjaM6vlg7CQXiENA05IrqxrwchGIw7fOatatVAG-zvZ6pKPMRoCmLoQAvD_BwE",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2026-12-22T01:43:29.893Z",
-      "updatedAt": "2026-12-22T01:43:29.893Z"
+      "updatedAt": "2026-12-22T01:43:44.701Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "8576e211-a2b6-4f20-9aa6-d63b31488a09",
