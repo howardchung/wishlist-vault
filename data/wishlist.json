@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T23:48:55.402Z",
+  "updatedAt": "2026-12-25T23:49:11.076Z",
   "items": [
     {
       "id": "a6053acd-9ef8-4fd0-b27e-00ace9ac2589",
@@ -1885,7 +1885,7 @@
       "originalImageUrl": "https://pokeunlimited.com/cdn/shop/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-4336253.jpg?v=1793712608",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1906,7 +1906,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:05:47.242Z",
-      "updatedAt": "2026-12-08T08:05:57.530Z",
+      "updatedAt": "2026-12-25T23:49:05.243Z",
       "enrichmentError": null
     },
     {
@@ -1921,7 +1921,7 @@
       "originalImageUrl": "https://pokeunlimited.com/cdn/shop/files/pokemon-tcg-gemstone-volume7-booster-box-simplified-chinese-5979287.jpg?v=1794292392",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1942,7 +1942,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:04:39.617Z",
-      "updatedAt": "2026-12-08T08:04:50.054Z",
+      "updatedAt": "2026-12-25T23:49:06.489Z",
       "enrichmentError": null
     },
     {
