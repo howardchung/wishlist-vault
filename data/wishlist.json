@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T19:03:45.096Z",
+  "updatedAt": "2026-12-25T23:48:55.402Z",
   "items": [
     {
       "id": "a6053acd-9ef8-4fd0-b27e-00ace9ac2589",
@@ -1814,7 +1814,7 @@
       "imagePath": "images/1b9ca055-deda-42a3-994c-86824fcb38d6.jpg",
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pop-mart-pokemon-choose-your-partner-series-figure-blind-box-8403562.jpg?v=1793712487",
       "sourceDomain": "pokeunlimited.com",
-      "status": "wanted",
+      "status": "purchased",
       "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
@@ -1835,7 +1835,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:07:38.953Z",
-      "updatedAt": "2026-12-08T08:07:48.014Z",
+      "updatedAt": "2026-12-25T23:48:54.379Z",
       "enrichmentError": null
     },
     {
