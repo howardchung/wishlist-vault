@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T23:50:00.416Z",
+  "updatedAt": "2026-12-25T23:50:17.327Z",
   "items": [
     {
       "id": "a6053acd-9ef8-4fd0-b27e-00ace9ac2589",
@@ -2361,7 +2361,7 @@
       "originalImageUrl": "https://prod-global-biz.popmart.com/globalAdmin/1793069173334_a510758e66af1cd7b284d7a824e73554.jpg",
       "sourceDomain": "popmart.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2378,7 +2378,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-07T20:28:38.225Z",
-      "updatedAt": "2026-12-08T07:43:06.240Z",
+      "updatedAt": "2026-12-25T23:50:16.262Z",
       "enrichmentError": null,
       "manualCategory": false
     },
