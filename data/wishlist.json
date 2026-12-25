@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:43:44.769Z",
+  "updatedAt": "2026-12-25T19:03:45.096Z",
   "items": [
     {
       "id": "a6053acd-9ef8-4fd0-b27e-00ace9ac2589",
@@ -2211,7 +2211,7 @@
       "imagePath": "images/2eeeb1a0-c1ce-480d-b0d5-54cf85d39197.jpg",
       "originalImageUrl": "https://www.lego.com/cdn/cs/set/assets/blt253c1cfce17d3a48/10371_Prod.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
       "sourceDomain": "lego.com",
-      "status": "wanted",
+      "status": "purchased",
       "rewardEligible": false,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
@@ -2229,7 +2229,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:47:32.600Z",
-      "updatedAt": "2026-12-08T07:47:45.384Z",
+      "updatedAt": "2026-12-25T19:03:43.330Z",
       "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
