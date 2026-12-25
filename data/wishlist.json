@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T23:49:11.076Z",
+  "updatedAt": "2026-12-25T23:50:00.416Z",
   "items": [
     {
       "id": "a6053acd-9ef8-4fd0-b27e-00ace9ac2589",
@@ -1068,38 +1068,6 @@
       "enrichmentError": null
     },
     {
-      "id": "d383d974-1a6a-4cac-b048-28d7dc2ffc31",
-      "url": "https://otakupopmall.com/collections/smiski/products/smiski-blind-box-moving-series",
-      "title": "SMISKI Moving Series | japan online shop OTAKU POP MALL",
-      "titlePlaceholder": false,
-      "description": "Details Official SMISKI© MerchandiseTotal lineup of 6 different kinds + 1 secretSecret figures are distributed randomly and may not always be included in an assorted box.Product Size: Approx. W3.2~5.1xH3.4~6.6xD4.1~7.1/cmPackage Size: Approx. W6 x D5.2 x H8/cm Please note: By ordering this product, you will receive one",
-      "price": 9,
-      "currency": "USD",
-      "imagePath": "images/d383d974-1a6a-4cac-b048-28d7dc2ffc31.jpg",
-      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/smiski_moving_01.jpg?v=1754292726",
-      "sourceDomain": "otakupopmall.com",
-      "status": "purchased",
-      "rewardEligible": false,
-      "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:54:21.799Z",
-        "imageArchived": true,
-        "fetchedAt": "2026-12-09T02:54:21.799Z",
-        "statusCode": 200,
-        "finalUrl": "https://otakupopmall.com/collections/smiski/products/smiski-blind-box-moving-series",
-        "brand": "OtakuPopMall",
-        "schemaCategory": "Doll & Action Figure Accessories",
-        "schemaType": "Product",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-09T02:54:01.323Z",
-      "updatedAt": "2026-12-17T22:16:54.434Z",
-      "enrichmentError": null
-    },
-    {
       "id": "69a9acff-0dd8-43d4-9128-3c54280fe7b0",
       "url": "https://otakupopmall.com/collections/smiski/products/smiski-hanging-figure-christmas-style",
       "title": "SMISKI HANGING FIGURE -Christmas Style- | japan online shop OTAKU POP MALL",
@@ -1430,7 +1398,7 @@
       "imagePath": "images/1505b706-5b72-47fa-9afd-5f584f3d66cf.jpg",
       "originalImageUrl": "https://store.calicocritters.com/on/demandware.static/-/Sites-masterCatalog_EPOCH_US/default/dw79a11844/images/large/020373240971_l_00.jpg",
       "sourceDomain": "store.calicocritters.com",
-      "status": "wanted",
+      "status": "purchased",
       "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
@@ -1448,7 +1416,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:30:18.218Z",
-      "updatedAt": "2026-12-09T02:30:31.636Z",
+      "updatedAt": "2026-12-25T23:49:58.389Z",
       "enrichmentError": null
     },
     {
@@ -1559,7 +1527,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/DM_20260331194817_001.jpg?v=1774968832",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1576,7 +1544,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:15:56.482Z",
-      "updatedAt": "2026-12-08T20:16:08.115Z",
+      "updatedAt": "2026-12-25T23:49:42.323Z",
       "enrichmentError": null
     },
     {
@@ -1591,7 +1559,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/SKU_01_DIMOO.jpg?v=1777397430",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1608,7 +1576,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:15:15.427Z",
-      "updatedAt": "2026-12-08T20:15:27.647Z",
+      "updatedAt": "2026-12-25T23:49:43.586Z",
       "enrichmentError": null
     },
     {
@@ -1623,7 +1591,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/01_b2055971-b866-45ed-acae-7fab08d2c3df.jpg?v=1789470497",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1640,7 +1608,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:14:32.777Z",
-      "updatedAt": "2026-12-08T20:14:55.340Z",
+      "updatedAt": "2026-12-25T23:49:46.179Z",
       "enrichmentError": null
     },
     {
