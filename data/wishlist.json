@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:40:57.544Z",
+  "updatedAt": "2026-12-26T19:41:47.745Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -78,7 +78,7 @@
       "originalImageUrl": "http://natsuyama365.com/cdn/shop/files/2025-08-19T171924.816.png?v=1790017942",
       "sourceDomain": "natsuyama365.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-21T02:49:42.367Z",
       "needsEnrichment": false,
@@ -95,7 +95,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-21T02:49:10.644Z",
-      "updatedAt": "2026-12-25T23:50:26.625Z",
+      "updatedAt": "2026-12-26T19:41:46.148Z",
       "enrichmentError": null
     },
     {
@@ -142,7 +142,7 @@
       "originalImageUrl": "https://arttoyfamilia.com/cdn/shop/files/Popmart_Skullpanda_Casa_Batll_Figure_1_1024x1024.jpg?v=1796992466",
       "sourceDomain": "arttoyfamilia.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-18T02:44:21.810Z",
       "needsEnrichment": false,
@@ -159,7 +159,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-18T02:43:43.046Z",
-      "updatedAt": "2026-12-18T02:44:29.981Z",
+      "updatedAt": "2026-12-26T19:41:43.451Z",
       "enrichmentError": null
     },
     {
@@ -206,7 +206,7 @@
       "originalImageUrl": "https://www.pokemoncenter.com/images/DAMRoot/High/10000/P9671_701E10148_01.jpg",
       "sourceDomain": "pokemoncenter.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-09T11:08:04.937Z",
       "needsEnrichment": false,
@@ -223,7 +223,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T11:07:54.315Z",
-      "updatedAt": "2026-12-10T22:48:50.821Z",
+      "updatedAt": "2026-12-26T19:41:20.936Z",
       "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
@@ -1527,7 +1527,7 @@
       "originalImageUrl": "http://kinokokids.com/cdn/shop/files/IMG_9843_1200x1200.jpg?v=1745331670",
       "sourceDomain": "kinokokids.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1544,7 +1544,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T00:16:16.150Z",
-      "updatedAt": "2026-12-09T00:16:25.467Z",
+      "updatedAt": "2026-12-26T19:41:40.132Z",
       "enrichmentError": null
     },
     {
@@ -1655,7 +1655,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/DM_20261016184211_001.webp?v=1792147898",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1672,7 +1672,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:13:51.067Z",
-      "updatedAt": "2026-12-09T00:13:03.161Z",
+      "updatedAt": "2026-12-26T19:41:19.854Z",
       "enrichmentError": null
     },
     {
@@ -2173,7 +2173,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-mega-30th-celebration-booster-box-m6a-japanese-1526085.jpg?v=1793712728",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2193,7 +2193,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:54:30.760Z",
-      "updatedAt": "2026-12-09T00:12:58.609Z",
+      "updatedAt": "2026-12-26T19:41:02.798Z",
       "enrichmentError": null
     },
     {
