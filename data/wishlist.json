@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:40:30.948Z",
+  "updatedAt": "2026-12-26T19:40:37.547Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -727,7 +727,7 @@
       "originalImageUrl": "https://pickaparty.com/cdn/shop/files/Clover_1_1809x.jpg?v=1789942751",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -744,7 +744,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T08:02:36.541Z",
-      "updatedAt": "2026-12-10T22:49:42.122Z",
+      "updatedAt": "2026-12-26T19:40:35.883Z",
       "enrichmentError": null
     },
     {
@@ -759,7 +759,7 @@
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/SONNYCACTUS1.jpg?v=1762737984",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -776,7 +776,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T07:59:10.944Z",
-      "updatedAt": "2026-12-10T22:49:38.322Z",
+      "updatedAt": "2026-12-26T19:40:36.961Z",
       "enrichmentError": null
     },
     {
