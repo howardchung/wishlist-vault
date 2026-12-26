@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:40:37.547Z",
+  "updatedAt": "2026-12-26T19:40:57.544Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -1993,7 +1993,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-eevee-gx-flareon-premium-gift-box-simplified-chinese-2490619.jpg?v=1793712848",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2014,7 +2014,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:59:13.764Z",
-      "updatedAt": "2026-12-09T00:12:52.983Z",
+      "updatedAt": "2026-12-26T19:40:54.971Z",
       "enrichmentError": null
     },
     {
@@ -2029,7 +2029,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese-3688624.jpg?v=1793712728",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2050,7 +2050,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:58:09.996Z",
-      "updatedAt": "2026-12-09T00:12:54.513Z",
+      "updatedAt": "2026-12-26T19:40:56.982Z",
       "enrichmentError": null
     },
     {
