@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:42:57.597Z",
+  "updatedAt": "2026-12-26T19:43:16.464Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -1719,7 +1719,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704189_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1736,7 +1736,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:11:04.059Z",
-      "updatedAt": "2026-12-09T00:13:05.776Z",
+      "updatedAt": "2026-12-26T19:43:15.725Z",
       "enrichmentError": null
     },
     {
@@ -2065,7 +2065,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese-4919331.jpg?v=1793712547",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2086,7 +2086,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:57:08.410Z",
-      "updatedAt": "2026-12-09T00:12:55.681Z",
+      "updatedAt": "2026-12-26T19:43:13.054Z",
       "enrichmentError": null
     },
     {
