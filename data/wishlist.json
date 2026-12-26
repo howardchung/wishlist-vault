@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:41:47.745Z",
+  "updatedAt": "2026-12-26T19:42:45.593Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -174,7 +174,7 @@
       "originalImageUrl": "https://i.etsystatic.com/64905916/r/il/48de19/8047045803/il_1080xN.8047045803_6sv1.jpg",
       "sourceDomain": "etsy.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "unknown",
       "lastCheckedAt": "2026-12-09T21:49:40.177Z",
       "needsEnrichment": false,
@@ -191,7 +191,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T21:49:26.093Z",
-      "updatedAt": "2026-12-09T21:49:40.177Z",
+      "updatedAt": "2026-12-26T19:42:36.425Z",
       "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
@@ -535,7 +535,7 @@
       "originalImageUrl": "http://pickaparty.com/cdn/shop/files/calicoadvent1.jpg?v=1794266739",
       "sourceDomain": "pickaparty.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -552,7 +552,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T08:07:50.619Z",
-      "updatedAt": "2026-12-10T22:49:48.803Z",
+      "updatedAt": "2026-12-26T19:42:22.432Z",
       "enrichmentError": null
     },
     {
@@ -1271,7 +1271,7 @@
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-the-fun-showtime-at-the-cactus-house01.webp?v=1783565198",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1288,7 +1288,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:34:42.605Z",
-      "updatedAt": "2026-12-10T22:49:06.080Z",
+      "updatedAt": "2026-12-26T19:42:32.818Z",
       "enrichmentError": null
     },
     {
@@ -1303,7 +1303,7 @@
       "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-tiger-adventure-bike01.webp?v=1783570915",
       "sourceDomain": "otakupopmall.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1320,7 +1320,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-09T02:34:08.987Z",
-      "updatedAt": "2026-12-10T22:49:07.581Z",
+      "updatedAt": "2026-12-26T19:42:20.877Z",
       "enrichmentError": null
     },
     {
@@ -1559,7 +1559,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/DM_20260331194817_001.jpg?v=1774968832",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1576,7 +1576,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:15:56.482Z",
-      "updatedAt": "2026-12-25T23:49:42.323Z",
+      "updatedAt": "2026-12-26T19:42:08.856Z",
       "enrichmentError": null
     },
     {
@@ -1591,7 +1591,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/SKU_01_DIMOO.jpg?v=1777397430",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1608,7 +1608,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:15:15.427Z",
-      "updatedAt": "2026-12-25T23:49:43.586Z",
+      "updatedAt": "2026-12-26T19:42:34.462Z",
       "enrichmentError": null
     },
     {
@@ -1623,7 +1623,7 @@
       "originalImageUrl": "http://www.myfunboxs.com/cdn/shop/files/01_b2055971-b866-45ed-acae-7fab08d2c3df.jpg?v=1789470497",
       "sourceDomain": "myfunboxs.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1640,7 +1640,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T20:14:32.777Z",
-      "updatedAt": "2026-12-25T23:49:46.179Z",
+      "updatedAt": "2026-12-26T19:42:19.083Z",
       "enrichmentError": null
     },
     {
@@ -1687,7 +1687,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704143_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1704,7 +1704,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:12:42.061Z",
-      "updatedAt": "2026-12-09T00:13:04.338Z",
+      "updatedAt": "2026-12-26T19:42:05.517Z",
       "enrichmentError": null
     },
     {
@@ -1751,7 +1751,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704191_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1768,7 +1768,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:10:30.980Z",
-      "updatedAt": "2026-12-09T00:13:07.904Z",
+      "updatedAt": "2026-12-26T19:42:17.246Z",
       "enrichmentError": null
     },
     {
@@ -1783,7 +1783,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1800,7 +1800,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:09:25.719Z",
-      "updatedAt": "2026-12-09T00:13:08.979Z",
+      "updatedAt": "2026-12-26T19:42:26.204Z",
       "enrichmentError": null
     },
     {
@@ -1885,7 +1885,7 @@
       "originalImageUrl": "https://pokeunlimited.com/cdn/shop/files/pokemon-tcg-gemstone-volume6-booster-box-cbb6c-simplified-chinese-4336253.jpg?v=1793712608",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1906,7 +1906,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:05:47.242Z",
-      "updatedAt": "2026-12-25T23:49:05.243Z",
+      "updatedAt": "2026-12-26T19:42:02.012Z",
       "enrichmentError": null
     },
     {
@@ -1921,7 +1921,7 @@
       "originalImageUrl": "https://pokeunlimited.com/cdn/shop/files/pokemon-tcg-gemstone-volume7-booster-box-simplified-chinese-5979287.jpg?v=1794292392",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1942,7 +1942,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:04:39.617Z",
-      "updatedAt": "2026-12-25T23:49:06.489Z",
+      "updatedAt": "2026-12-26T19:42:10.753Z",
       "enrichmentError": null
     },
     {
@@ -1957,7 +1957,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-reward-turn-csv4c-jumbo-booster-box-simplified-chinese-2679291.jpg?v=1793712847",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1978,7 +1978,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:00:15.262Z",
-      "updatedAt": "2026-12-09T00:12:51.174Z",
+      "updatedAt": "2026-12-26T19:42:39.214Z",
       "enrichmentError": null
     },
     {
@@ -2283,7 +2283,7 @@
       "originalImageUrl": "https://prod-global-biz.popmart.com/globalAdmin/1796370739373_4910eaa239e7eb27954a0967226ebb6d.jpg",
       "sourceDomain": "popmart.com",
       "status": "wanted",
-      "rewardEligible": true,
+      "rewardEligible": false,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2300,7 +2300,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:41:46.877Z",
-      "updatedAt": "2026-12-08T07:42:48.460Z",
+      "updatedAt": "2026-12-26T19:42:28.582Z",
       "enrichmentError": null,
       "manualCategory": false
     },
