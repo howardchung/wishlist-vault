@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:31:38.819Z",
+  "updatedAt": "2026-12-28T22:31:49.416Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -1751,7 +1751,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704191_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1768,7 +1768,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:10:30.980Z",
-      "updatedAt": "2026-12-26T19:42:17.246Z",
+      "updatedAt": "2026-12-28T22:31:47.172Z",
       "enrichmentError": null
     },
     {
@@ -1783,7 +1783,7 @@
       "originalImageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704190_in_1000x1000.jpg",
       "sourceDomain": "tcgplayer.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1800,7 +1800,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T08:09:25.719Z",
-      "updatedAt": "2026-12-26T19:42:26.204Z",
+      "updatedAt": "2026-12-28T22:31:45.798Z",
       "enrichmentError": null
     },
     {
