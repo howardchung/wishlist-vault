@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:31:49.416Z",
+  "updatedAt": "2026-12-28T22:32:28.446Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -1129,38 +1129,6 @@
       "notes": "",
       "createdAt": "2026-12-09T02:53:35.046Z",
       "updatedAt": "2026-12-17T22:16:58.353Z",
-      "enrichmentError": null
-    },
-    {
-      "id": "b729481b-4cdc-4454-a8c6-5d1b9db9bba0",
-      "url": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-memo-pad-christmas",
-      "title": "Sylvanian Families / Memo Pad (Christmas) | japan online shop OTAKU POP MALL",
-      "titlePlaceholder": false,
-      "description": "Get this official Sylvanian Families Memo Pad from Japan. This Japan-exclusive novelty item is not for sale and features lovely artwork on each page. Perfect for collectors looking for limited-edition releases.",
-      "price": 25,
-      "currency": "USD",
-      "imagePath": "images/b729481b-4cdc-4454-a8c6-5d1b9db9bba0.jpg",
-      "originalImageUrl": "http://otakupopmall.com/cdn/shop/files/sylvanian-families-memo-pad-christmas01.webp?v=1782108144",
-      "sourceDomain": "otakupopmall.com",
-      "status": "wanted",
-      "rewardEligible": false,
-      "linkStatus": "live",
-      "lastCheckedAt": "2026-12-09T08:18:20.624Z",
-      "needsEnrichment": false,
-      "snapshotMeta": {
-        "archivedAt": "2026-12-09T02:52:23.536Z",
-        "imageArchived": true,
-        "fetchedAt": "2026-12-09T02:52:23.535Z",
-        "statusCode": 200,
-        "finalUrl": "https://otakupopmall.com/collections/sylvanian-families/products/sylvanian-families-memo-pad-christmas",
-        "brand": "OtakuPopMall",
-        "schemaCategory": "Dolls, Playsets & Toy Figures",
-        "schemaType": "Product",
-        "breadcrumbs": []
-      },
-      "notes": "",
-      "createdAt": "2026-12-09T02:52:12.462Z",
-      "updatedAt": "2026-12-09T02:52:23.536Z",
       "enrichmentError": null
     },
     {
