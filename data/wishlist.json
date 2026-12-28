@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:32:28.446Z",
+  "updatedAt": "2026-12-28T22:32:52.831Z",
   "items": [
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
@@ -1926,7 +1926,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-eevee-gx-flareon-premium-gift-box-simplified-chinese-2490619.jpg?v=1793712848",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1947,7 +1947,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:59:13.764Z",
-      "updatedAt": "2026-12-26T19:40:54.971Z",
+      "updatedAt": "2026-12-28T22:32:50.824Z",
       "enrichmentError": null
     },
     {
@@ -1962,7 +1962,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-terastal-gathering-jolteon-binder-set-simplified-chinese-3688624.jpg?v=1793712728",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -1983,7 +1983,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:58:09.996Z",
-      "updatedAt": "2026-12-26T19:40:56.982Z",
+      "updatedAt": "2026-12-28T22:32:49.721Z",
       "enrichmentError": null
     },
     {
@@ -1998,7 +1998,7 @@
       "originalImageUrl": "http://pokeunlimited.com/cdn/shop/files/pokemon-tcg-the-30th-celebration-day-night-gift-box-simplified-chinese-4919331.jpg?v=1793712547",
       "sourceDomain": "pokeunlimited.com",
       "status": "wanted",
-      "rewardEligible": false,
+      "rewardEligible": true,
       "linkStatus": "live",
       "lastCheckedAt": "2026-12-09T08:18:20.624Z",
       "needsEnrichment": false,
@@ -2019,7 +2019,7 @@
       },
       "notes": "",
       "createdAt": "2026-12-08T07:57:08.410Z",
-      "updatedAt": "2026-12-26T19:43:13.054Z",
+      "updatedAt": "2026-12-28T22:32:48.002Z",
       "enrichmentError": null
     },
     {
