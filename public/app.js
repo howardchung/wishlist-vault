@@ -8,7 +8,7 @@ const state = {
   allItems: [],
   activeWebsite: 'All',
   search: '',
-  statusFilter: 'all',
+  statusFilter: 'wanted',
   sort: 'newest',
   stagedImage: null, // { bytes: Uint8Array, ext: string, previewUrl: string }
   stagedRemoteImageUrl: null,
@@ -335,7 +335,9 @@ function renderAll() {
   if (items.length === 0) {
     els.itemsGrid.innerHTML = '';
     els.emptyState.classList.remove('hidden');
-    const hasFilters = state.activeWebsite !== 'All' || state.search.trim() || state.statusFilter !== 'all';
+    const hasFilters =
+      state.allItems.length > 0 &&
+      (state.activeWebsite !== 'All' || Boolean(state.search.trim()) || state.statusFilter !== 'all');
     els.emptyTitle.textContent = hasFilters ? 'No matching items' : 'Your vault is empty';
     els.emptyMessage.textContent = hasFilters
       ? 'Try clearing your search or switching website filters.'
