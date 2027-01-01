@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:15:48.637Z",
+  "updatedAt": "2027-01-01T02:16:00.029Z",
   "items": [
     {
       "id": "b489dbbe-0d17-469a-8fe0-396b6c89ee0c",
@@ -10,21 +10,34 @@
       "description": "【Notes】 No shrink wrap: Please note that this item is not shrink-wrapped by default. Condition: Due to the fragile nature of its packaging, the box may have slight creases, minor crushing, small tears, or scratches.   Pokémon Card Game Japanese Version30th Anniversary Limited Release30th CELEBRATION Premium Deck Set: E",
       "price": 96,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/b489dbbe-0d17-469a-8fe0-396b6c89ee0c.jpg",
       "originalImageUrl": "http://fandom.tokyo/cdn/shop/files/MF.png?v=1782174854",
       "sourceDomain": "fandom.tokyo",
       "status": "wanted",
       "rewardEligible": true,
-      "linkStatus": "unknown",
-      "lastCheckedAt": "2027-01-01T02:15:47.341Z",
-      "needsEnrichment": true,
+      "linkStatus": "live",
+      "lastCheckedAt": "2027-01-01T02:15:59.801Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2027-01-01T02:15:47.341Z",
-        "imageArchived": false
+        "archivedAt": "2027-01-01T02:15:59.801Z",
+        "imageArchived": true,
+        "fetchedAt": "2027-01-01T02:15:59.801Z",
+        "statusCode": 200,
+        "finalUrl": "https://fandom.tokyo/products/pokemon-card-30th-celebration-premium-deck-set-espeon-umbreon-mf-japanese-card-accessories",
+        "brand": "POKEMON,inc",
+        "schemaCategory": "Gaming Cards > Fandom Tokyo > Trading Card Games > POKEMON CARD > 【Pokemon Card】30th CELEBRATION Premium Deck Set: Espeon / Umbreon (MF) Japanese Card Accessories",
+        "schemaType": "Product",
+        "breadcrumbs": [
+          "Fandom Tokyo",
+          "Trading Card Games",
+          "POKEMON CARD",
+          "【Pokemon Card】30th CELEBRATION Premium Deck Set: Espeon / Umbreon (MF) Japanese Card Accessories"
+        ]
       },
       "notes": "",
       "createdAt": "2027-01-01T02:15:47.341Z",
-      "updatedAt": "2027-01-01T02:15:47.341Z"
+      "updatedAt": "2027-01-01T02:15:59.801Z",
+      "enrichmentError": null
     },
     {
       "id": "e327c02d-cbd8-43fd-9bf0-ad8b7b2b0725",
