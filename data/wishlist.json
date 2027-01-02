@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T06:13:23.523Z",
+  "updatedAt": "2027-01-02T06:13:35.121Z",
   "items": [
     {
       "id": "50d2e2de-36ec-48cc-b49e-14f8002408f1",
@@ -10,21 +10,29 @@
       "description": "This Faux Taxidermy item by OvercastOddities has 718 favorites from Etsy shoppers. Ships from Gilbert, AZ. Listed on Nov 25, 2026",
       "price": 117,
       "currency": "USD",
-      "imagePath": null,
+      "imagePath": "images/50d2e2de-36ec-48cc-b49e-14f8002408f1.jpg",
       "originalImageUrl": "https://i.etsystatic.com/28029543/r/il/affc59/3694385339/il_1080xN.3694385339_4sag.jpg",
       "sourceDomain": "etsy.com",
       "status": "wanted",
       "rewardEligible": true,
       "linkStatus": "unknown",
-      "lastCheckedAt": "2027-01-02T06:13:22.521Z",
-      "needsEnrichment": true,
+      "lastCheckedAt": "2027-01-02T06:13:35.021Z",
+      "needsEnrichment": false,
       "snapshotMeta": {
-        "archivedAt": "2027-01-02T06:13:22.521Z",
-        "imageArchived": false
+        "archivedAt": "2027-01-02T06:13:35.021Z",
+        "imageArchived": true,
+        "fetchedAt": "2027-01-02T06:13:35.021Z",
+        "statusCode": 403,
+        "finalUrl": "https://www.etsy.com/listing/1173252799/starmie-pokemon-taxidermy-shadowbox?ref=cart",
+        "brand": "",
+        "schemaCategory": "",
+        "schemaType": "",
+        "breadcrumbs": []
       },
       "notes": "",
       "createdAt": "2027-01-02T06:13:22.521Z",
-      "updatedAt": "2027-01-02T06:13:22.521Z"
+      "updatedAt": "2027-01-02T06:13:35.021Z",
+      "enrichmentError": "Site returned HTTP 403 (you can still fill in details manually)"
     },
     {
       "id": "b489dbbe-0d17-469a-8fe0-396b6c89ee0c",
